@@ -4,3 +4,9 @@ Runnable examples for [kgspin-core](https://github.com/kgspin/kgspin-core), the 
 
 It holds one demo, [`extract-demo/`](extract-demo/): a knowledge graph from eight Wikipedia passages, with no LLM, on CPU. The same demo can also run an LLM pipeline on
 the same passages ([`extract-demo/docs/agentic-runs.md`](extract-demo/docs/agentic-runs.md)) and score any graph against an answer key.
+
+The fastest way in is [`extract-demo/PROMPT.md`](extract-demo/PROMPT.md): give it to a coding agent that can run
+commands in a terminal, and it installs everything and runs two passages through KGSpin deterministic twice and
+KGSpin agentic twice (the agentic runs need an LLM provider key). The
+[demo video (2 min 13 s)](https://kgspin.pro/media/demos/deterministic-extract-demo.mp4) shows one such run: the
+same graph from both deterministic runs, a different graph from each agentic run.
