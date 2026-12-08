@@ -1,0 +1,110 @@
+[
+ {
+  "accession": "0000014930-26-000027",
+  "company": "Brunswick Corporation",
+  "ticker": "BC",
+  "cik": 14930,
+  "form": "10-K",
+  "period": "2025-12-31",
+  "filer_names": [
+   "Brunswick",
+   "BRUNSWICK CORP",
+   "Brunswick Corporation"
+  ]
+ },
+ {
+  "accession": "0000050863-26-000011",
+  "company": "Intel Corporation",
+  "ticker": "INTC",
+  "cik": 50863,
+  "form": "10-K",
+  "period": "2025-12-27",
+  "filer_names": [
+   "Intel",
+   "INTEL CORP",
+   "Intel Corporation",
+   "INTEL CORPORATION"
+  ]
+ },
+ {
+  "accession": "0000908255-26-000011",
+  "company": "BorgWarner Inc.",
+  "ticker": "BWA",
+  "cik": 908255,
+  "form": "10-K",
+  "period": "2025-12-31",
+  "filer_names": [
+   "Borgwarner",
+   "BorgWarner",
+   "BORGWARNER INC",
+   "BorgWarner Inc."
+  ]
+ },
+ {
+  "accession": "0001104659-26-036182",
+  "company": "Fennec Pharmaceuticals Inc.",
+  "ticker": "FENC",
+  "cik": 1211583,
+  "form": "10-K",
+  "period": "2025-12-31",
+  "filer_names": [
+   "Fennec",
+   "FENNEC PHARMACEUTICALS INC.",
+   "Fennec Pharmaceuticals Inc.",
+   "Fennec Pharmaceuticals, Inc."
+  ]
+ },
+ {
+  "accession": "0001327811-26-000014",
+  "company": "Workday, Inc.",
+  "ticker": "WDAY",
+  "cik": 1327811,
+  "form": "10-K",
+  "period": "2026-01-31",
+  "filer_names": [
+   "Workday",
+   "Workday, Inc.",
+   "WORKDAY, INC."
+  ]
+ },
+ {
+  "accession": "0001628280-26-011360",
+  "company": "Axon Enterprise, Inc.",
+  "ticker": "AXON",
+  "cik": 1069183,
+  "form": "10-K",
+  "period": "2025-12-31",
+  "filer_names": [
+   "Axon",
+   "AXON ENTERPRISE, INC.",
+   "Axon Enterprise, Inc."
+  ]
+ },
+ {
+  "accession": "0001628280-26-011413",
+  "company": "Ares Management Corporation",
+  "ticker": "ARES",
+  "cik": 1176948,
+  "form": "10-K",
+  "period": "2025-12-31",
+  "filer_names": [
+   "Ares",
+   "Ares Management Corp",
+   "Ares Management Corporation",
+   "ARES MANAGEMENT CORPORATION"
+  ]
+ },
+ {
+  "accession": "0001974640-26-000002",
+  "company": "Apogee Therapeutics, Inc.",
+  "ticker": "APGE",
+  "cik": 1974640,
+  "form": "10-K",
+  "period": "2025-12-31",
+  "filer_names": [
+   "Apogee",
+   "APOGEE THERAPEUTICS",
+   "Apogee Therapeutics, Inc."
+  ]
+ }
+]

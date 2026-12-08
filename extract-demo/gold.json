@@ -1,0 +1,60 @@
+{
+ "seed": 20261202,
+ "split": "2WikiMultihopQA train",
+ "facts": [
+  {
+   "passage": "gary-sinyor.txt",
+   "subject": "Gary Sinyor",
+   "predicate": "educated_at",
+   "object": "National Film and Television School"
+  },
+  {
+   "passage": "lucasarts.txt",
+   "subject": "LucasArts",
+   "predicate": "has_nationality",
+   "object": "American"
+  },
+  {
+   "passage": "pareherwenemef.txt",
+   "subject": "Pareherwenemef",
+   "predicate": "child_of",
+   "object": "Pharaoh Ramesses II"
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "James Barbour",
+   "predicate": "sibling_of",
+   "object": "Philip Pendleton Barbour"
+  },
+  {
+   "passage": "ramesses-ii.txt",
+   "subject": "Ramesses II",
+   "predicate": "buried_in",
+   "object": "a tomb in the Valley of the Kings"
+  },
+  {
+   "passage": "ramesses-ii.txt",
+   "subject": "Ramesses II",
+   "predicate": "child_of",
+   "object": "Seti I"
+  },
+  {
+   "passage": "sextus-barbour.txt",
+   "subject": "Sextus Barbour",
+   "predicate": "child_of",
+   "object": "Philip Pendleton Barbour"
+  },
+  {
+   "passage": "stiff-upper-lips.txt",
+   "subject": "Stiff Upper Lips",
+   "predicate": "directed_by",
+   "object": "Gary Sinyor"
+  },
+  {
+   "passage": "the-adventurer-magazine.txt",
+   "subject": "The Adventurer",
+   "predicate": "published_by",
+   "object": "LucasArts"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "gary-sinyor+stiff-upper-lips": [
+  {
+   "subject": "Gary Sinyor",
+   "subject_aliases": [],
+   "predicate": "born_in",
+   "object": "Manchester",
+   "object_aliases": [],
+   "evidence_id": "g01"
+  },
+  {
+   "subject": "Gary Sinyor",
+   "subject_aliases": [],
+   "predicate": "born_in",
+   "object": "England",
+   "object_aliases": [],
+   "evidence_id": "g02"
+  },
+  {
+   "subject": "Gary Sinyor",
+   "subject_aliases": [],
+   "predicate": "educated_at",
+   "object": "National Film and Television School",
+   "object_aliases": [],
+   "evidence_id": "g03"
+  },
+  {
+   "subject": "Leon the Pig Farmer",
+   "subject_aliases": [],
+   "predicate": "created_by",
+   "object": "Gary Sinyor",
+   "object_aliases": [],
+   "evidence_id": "g04"
+  },
+  {
+   "subject": "Leon the Pig Farmer",
+   "subject_aliases": [],
+   "predicate": "produced_by",
+   "object": "Gary Sinyor",
+   "object_aliases": [],
+   "evidence_id": "g05"
+  },
+  {
+   "subject": "Leon the Pig Farmer",
+   "subject_aliases": [],
+   "predicate": "directed_by",
+   "object": "Gary Sinyor",
+   "object_aliases": [],
+   "evidence_id": "g06"
+  },
+  {
+   "subject": "Gary Sinyor",
+   "subject_aliases": [],
+   "predicate": "received_award",
+   "object": "FIPRESCI International Critics' Prize",
+   "object_aliases": [],
+   "evidence_id": "g07"
+  },
+  {
+   "subject": "Gary Sinyor",
+   "subject_aliases": [],
+   "predicate": "received_award",
+   "object": "Chaplin Award",
+   "object_aliases": [],
+   "evidence_id": "g08"
+  },
+  {
+   "subject": "Gary Sinyor",
+   "subject_aliases": [],
+   "predicate": "received_award",
+   "object": "Best Newcomer award",
+   "object_aliases": [],
+   "evidence_id": "g09"
+  },
+  {
+   "subject": "Gary Sinyor",
+   "subject_aliases": [],
+   "predicate": "received_award",
+   "object": "Most Promising Newcomer",
+   "object_aliases": [],
+   "evidence_id": "g10"
+  },
+  {
+   "subject": "The Unkindest Cut",
+   "subject_aliases": [],
+   "predicate": "created_by",
+   "object": "Gary Sinyor",
+   "object_aliases": [],
+   "evidence_id": "g11"
+  },
+  {
+   "subject": "NotMoses",
+   "subject_aliases": [],
+   "predicate": "created_by",
+   "object": "Gary Sinyor",
+   "object_aliases": [],
+   "evidence_id": "g12"
+  },
+  {
+   "subject": "The Unseen",
+   "subject_aliases": [],
+   "predicate": "created_by",
+   "object": "Gary Sinyor",
+   "object_aliases": [],
+   "evidence_id": "g13"
+  },
+  {
+   "subject": "The Unseen",
+   "subject_aliases": [],
+   "predicate": "directed_by",
+   "object": "Gary Sinyor",
+   "object_aliases": [],
+   "evidence_id": "g14"
+  },
+  {
+   "subject": "The Unseen",
+   "subject_aliases": [],
+   "predicate": "produced_by",
+   "object": "Gary Sinyor",
+   "object_aliases": [],
+   "evidence_id": "g15"
+  },
+  {
+   "subject": "Stiff Upper Lips",
+   "subject_aliases": [],
+   "predicate": "directed_by",
+   "object": "Gary Sinyor",
+   "object_aliases": [],
+   "evidence_id": "g39"
+  },
+  {
+   "subject": "Sean Pertwee",
+   "subject_aliases": [],
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "object_aliases": [],
+   "evidence_id": "g40"
+  },
+  {
+   "subject": "Georgina Cates",
+   "subject_aliases": [],
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "object_aliases": [],
+   "evidence_id": "g41"
+  },
+  {
+   "subject": "Robert Portal",
+   "subject_aliases": [],
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "object_aliases": [],
+   "evidence_id": "g42"
+  },
+  {
+   "subject": "Samuel West",
+   "subject_aliases": [],
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "object_aliases": [],
+   "evidence_id": "g43"
+  },
+  {
+   "subject": "Prunella Scales",
+   "subject_aliases": [],
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "object_aliases": [],
+   "evidence_id": "g44"
+  },
+  {
+   "subject": "Peter Ustinov",
+   "subject_aliases": [],
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "object_aliases": [],
+   "evidence_id": "g45"
+  },
+  {
+   "subject": "Brian Glover",
+   "subject_aliases": [],
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "object_aliases": [],
+   "evidence_id": "g46"
+  }
+ ]
+}

@@ -1,0 +1,5404 @@
+{
+ "0000014930-26-000027": [
+  {
+   "subject": "Brunswick Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Fliteboard Pty Ltd",
+   "object_aliases": [
+    "Fliteboard"
+   ],
+   "evidence_id": "BC-008",
+   "known_issue": null
+  },
+  {
+   "subject": "Aine L. Denari",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Navico Group",
+   "object_aliases": [],
+   "evidence_id": "BC-001",
+   "known_issue": null
+  },
+  {
+   "subject": "Brenna D. Preisser",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Brunswick Boat Group",
+   "object_aliases": [
+    "Boat Group"
+   ],
+   "evidence_id": "BC-002",
+   "known_issue": "possible_past_role"
+  },
+  {
+   "subject": "David M. Foulkes",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Brunswick Corporation",
+   "object_aliases": [
+    "Brunswick"
+   ],
+   "evidence_id": "BC-005",
+   "known_issue": null
+  },
+  {
+   "subject": "John G. Buelow",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Mercury Marine",
+   "object_aliases": [],
+   "evidence_id": "BC-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Randall S. Altman",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Brunswick Corporation",
+   "object_aliases": [
+    "Brunswick"
+   ],
+   "evidence_id": "BC-009",
+   "known_issue": "possible_past_role"
+  },
+  {
+   "subject": "Ryan M. Gwillim",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Brunswick Corporation",
+   "object_aliases": [
+    "Brunswick"
+   ],
+   "evidence_id": "BC-010",
+   "known_issue": "possible_past_role"
+  },
+  {
+   "subject": "BFS",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Brunswick Corporation",
+   "object_aliases": [
+    "Brunswick",
+    "BRUNSWICK CORP",
+    "Brunswick Corporation"
+   ],
+   "evidence_id": "BC-013",
+   "known_issue": null
+  },
+  {
+   "subject": "CDF Joint Ventures, LLC",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Wells Fargo and Company",
+   "object_aliases": [],
+   "evidence_id": "BC-003",
+   "known_issue": null
+  },
+  {
+   "subject": "Bayliner",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "C21",
+   "object_aliases": [],
+   "evidence_id": "BC-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Brunswick Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Garelick",
+   "object_aliases": [],
+   "evidence_id": "BC-012",
+   "known_issue": "arguably_wrong"
+  },
+  {
+   "subject": "Brunswick Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Legend",
+   "object_aliases": [],
+   "evidence_id": "BC-011",
+   "known_issue": null
+  },
+  {
+   "subject": "Brunswick Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Lund",
+   "object_aliases": [],
+   "evidence_id": "BC-006",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Brunswick Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Mercury Marine",
+   "object_aliases": [],
+   "evidence_id": "BC-006",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Brunswick Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Mercury Precision Parts",
+   "object_aliases": [],
+   "evidence_id": "BC-004",
+   "known_issue": null
+  },
+  {
+   "subject": "Brunswick Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Protector",
+   "object_aliases": [],
+   "evidence_id": "BC-011",
+   "known_issue": null
+  },
+  {
+   "subject": "Brunswick Corporation",
+   "subject_aliases": [
+    "Company"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Quicksilver",
+   "object_aliases": [],
+   "evidence_id": "BC-004",
+   "known_issue": null
+  },
+  {
+   "subject": "Brunswick Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Rayglass",
+   "object_aliases": [],
+   "evidence_id": "BC-011",
+   "known_issue": null
+  },
+  {
+   "subject": "Brunswick Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Sea Ray",
+   "object_aliases": [],
+   "evidence_id": "BC-006",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Brunswick Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Seachoice",
+   "object_aliases": [],
+   "evidence_id": "BC-004",
+   "known_issue": null
+  },
+  {
+   "subject": "Brunswick Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Uttern",
+   "object_aliases": [],
+   "evidence_id": "BC-011",
+   "known_issue": null
+  },
+  {
+   "subject": "Lund Boats",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Heavy Gauge",
+   "object_aliases": [],
+   "evidence_id": "BC-015",
+   "known_issue": null
+  }
+ ],
+ "0000050863-26-000011": [
+  {
+   "subject": "Cummins Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "acquired",
+   "object": "Meritor Inc.",
+   "object_aliases": [],
+   "evidence_id": "INTC-004",
+   "known_issue": null
+  },
+  {
+   "subject": "Fortress Investment Group",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "acquired",
+   "object": "Finjan",
+   "object_aliases": [],
+   "evidence_id": "INTC-045",
+   "known_issue": null
+  },
+  {
+   "subject": "Mobileye",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "acquired",
+   "object": "Mentee Robotics",
+   "object_aliases": [],
+   "evidence_id": "INTC-015",
+   "known_issue": null
+  },
+  {
+   "subject": "AMD",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "INTEL CORPORATION",
+   "object_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "evidence_id": "INTC-035",
+   "known_issue": null
+  },
+  {
+   "subject": "Apple",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "INTEL CORPORATION",
+   "object_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "evidence_id": "INTC-044",
+   "known_issue": null
+  },
+  {
+   "subject": "Broadcom",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "INTEL CORPORATION",
+   "object_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "evidence_id": "INTC-042",
+   "known_issue": null
+  },
+  {
+   "subject": "Global Foundries",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Intel Foundry",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": null
+  },
+  {
+   "subject": "Global Foundries",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Samsung",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Global Foundries",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "TSMC",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "GlobalFoundries",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "SMIC",
+   "object_aliases": [],
+   "evidence_id": "INTC-033",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "GlobalFoundries",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "UMC",
+   "object_aliases": [],
+   "evidence_id": "INTC-033",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Global Foundries",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "GlobalFoundries",
+   "object_aliases": [],
+   "evidence_id": "INTC-033",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "MediaTek",
+   "object_aliases": [],
+   "evidence_id": "INTC-044",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Qualcomm",
+   "object_aliases": [],
+   "evidence_id": "INTC-044",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "SMIC",
+   "object_aliases": [],
+   "evidence_id": "INTC-033",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Samsung",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "TSMC",
+   "object_aliases": [],
+   "evidence_id": "INTC-018",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "UMC",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Intel Foundry",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "SMIC",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": null
+  },
+  {
+   "subject": "Intel Foundry",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Samsung",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": null
+  },
+  {
+   "subject": "Intel Foundry",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "TSMC",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": null
+  },
+  {
+   "subject": "Intel Foundry",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "UMC",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": null
+  },
+  {
+   "subject": "SMIC",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "TSMC",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Samsung",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "SMIC",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Samsung",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "TSMC",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Samsung",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "UMC",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "TSMC",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "UMC",
+   "object_aliases": [],
+   "evidence_id": "INTC-003",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "divested",
+   "object": "NAND memory technology and manufacturing business",
+   "object_aliases": [],
+   "evidence_id": "INTC-051",
+   "known_issue": null
+  },
+  {
+   "subject": "Intel Corporation",
+   "subject_aliases": [
+    "Intel",
+    "company",
+    "our",
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "divested",
+   "object": "Altera",
+   "object_aliases": [],
+   "evidence_id": "INTC-032",
+   "known_issue": null
+  },
+  {
+   "subject": "David Zinsner",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "INTEL CORPORATION",
+   "object_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "evidence_id": "INTC-005",
+   "known_issue": null
+  },
+  {
+   "subject": "Lip-Bu Tan",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "INTEL CORPORATION",
+   "object_aliases": [
+    "Intel Corporation",
+    "company",
+    "our"
+   ],
+   "evidence_id": "INTC-022",
+   "known_issue": null
+  },
+  {
+   "subject": "Mr. Chandrasekaran",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Mobileye Global, Inc.",
+   "object_aliases": [],
+   "evidence_id": "INTC-024",
+   "known_issue": null
+  },
+  {
+   "subject": "Mr. Tan",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Cadence Design Systems",
+   "object_aliases": [],
+   "evidence_id": "INTC-026",
+   "known_issue": "possible_past_role"
+  },
+  {
+   "subject": "Mr. Tan",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Celesta Capital",
+   "object_aliases": [],
+   "evidence_id": "INTC-025",
+   "known_issue": null
+  },
+  {
+   "subject": "Mr. Tan",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Intel",
+   "object_aliases": [],
+   "evidence_id": "INTC-027",
+   "known_issue": "possible_past_role"
+  },
+  {
+   "subject": "Mr. Tan",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Walden Catalyst Ventures",
+   "object_aliases": [],
+   "evidence_id": "INTC-025",
+   "known_issue": null
+  },
+  {
+   "subject": "Mr. Tan",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Walden International",
+   "object_aliases": [],
+   "evidence_id": "INTC-025",
+   "known_issue": null
+  },
+  {
+   "subject": "Mr. Zinsner",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Albertsons Companies Inc.",
+   "object_aliases": [],
+   "evidence_id": "INTC-016",
+   "known_issue": null
+  },
+  {
+   "subject": "Mr. Zinsner",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Altera Corporation",
+   "object_aliases": [],
+   "evidence_id": "INTC-016",
+   "known_issue": null
+  },
+  {
+   "subject": "Mr. Zinsner",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Intel",
+   "object_aliases": [],
+   "evidence_id": "INTC-017",
+   "known_issue": null
+  },
+  {
+   "subject": "Mr. Zinsner",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Micron Technology, Inc.",
+   "object_aliases": [],
+   "evidence_id": "INTC-028",
+   "known_issue": "possible_past_role"
+  },
+  {
+   "subject": "Mr. Zinsner",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Mobileye Global Inc.",
+   "object_aliases": [],
+   "evidence_id": "INTC-016",
+   "known_issue": null
+  },
+  {
+   "subject": "Ms. Miller Boise",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Eaton Corp.",
+   "object_aliases": [],
+   "evidence_id": "INTC-038",
+   "known_issue": "possible_past_role"
+  },
+  {
+   "subject": "Ms. Miller Boise",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Intel",
+   "object_aliases": [
+    "our"
+   ],
+   "evidence_id": "INTC-029",
+   "known_issue": null
+  },
+  {
+   "subject": "Naga Chandrasekaran",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "INTEL CORPORATION",
+   "object_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "evidence_id": "INTC-030",
+   "known_issue": null
+  },
+  {
+   "subject": "Altera",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "INTEL CORPORATION",
+   "object_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "evidence_id": "INTC-055",
+   "known_issue": null
+  },
+  {
+   "subject": "Arizona SCIP",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "INTEL CORPORATION",
+   "object_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "evidence_id": "INTC-031",
+   "known_issue": null
+  },
+  {
+   "subject": "IMS",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "INTEL CORPORATION",
+   "object_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "evidence_id": "INTC-001",
+   "known_issue": null
+  },
+  {
+   "subject": "IMS Nanofabrication",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "INTEL CORPORATION",
+   "object_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "evidence_id": "INTC-031",
+   "known_issue": null
+  },
+  {
+   "subject": "Ireland SCIP",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "INTEL CORPORATION",
+   "object_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "evidence_id": "INTC-031",
+   "known_issue": null
+  },
+  {
+   "subject": "Mobileye",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "INTEL CORPORATION",
+   "object_aliases": [
+    "Intel",
+    "INTEL CORP",
+    "Intel Corporation",
+    "INTEL CORPORATION"
+   ],
+   "evidence_id": "INTC-002",
+   "known_issue": null
+  },
+  {
+   "subject": "ASML Holding N.V.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "EUV lithography tools",
+   "object_aliases": [],
+   "evidence_id": "INTC-008",
+   "known_issue": null
+  },
+  {
+   "subject": "Apple",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "M",
+   "object_aliases": [],
+   "evidence_id": "INTC-044",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "3rd Gen Intel Xeon Scalable processors",
+   "object_aliases": [],
+   "evidence_id": "INTC-052",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "4th Gen Intel Xeon Scalable processors",
+   "object_aliases": [],
+   "evidence_id": "INTC-053",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "5th Gen Intel Xeon Scalable processors",
+   "object_aliases": [],
+   "evidence_id": "INTC-054",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Crescent Island",
+   "object_aliases": [],
+   "evidence_id": "INTC-056",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "E600 series",
+   "object_aliases": [],
+   "evidence_id": "INTC-034",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "E800 series",
+   "object_aliases": [],
+   "evidence_id": "INTC-034",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "EMIB",
+   "object_aliases": [
+    "Embedded Multi-die Interconnect Bridge"
+   ],
+   "evidence_id": "INTC-007",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "FlexCore",
+   "object_aliases": [],
+   "evidence_id": "INTC-049",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Foveros",
+   "object_aliases": [],
+   "evidence_id": "INTC-050",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Foveros Direct",
+   "object_aliases": [],
+   "evidence_id": "INTC-043",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Foveros‑B",
+   "object_aliases": [],
+   "evidence_id": "INTC-050",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Foveros‑R",
+   "object_aliases": [],
+   "evidence_id": "INTC-050",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Foveros‑S",
+   "object_aliases": [],
+   "evidence_id": "INTC-050",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Gaudi AI accelerators",
+   "object_aliases": [],
+   "evidence_id": "INTC-036",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel 4",
+   "object_aliases": [],
+   "evidence_id": "INTC-021",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel Arc",
+   "object_aliases": [],
+   "evidence_id": "INTC-010",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel Arc A-Series",
+   "object_aliases": [],
+   "evidence_id": "INTC-010",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel Arc B-Series",
+   "object_aliases": [],
+   "evidence_id": "INTC-010",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel Core 13th and 14th Gen desktop processors",
+   "object_aliases": [],
+   "evidence_id": "INTC-009",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel Core Ultra",
+   "object_aliases": [],
+   "evidence_id": "INTC-048",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel Core Ultra 200V Series",
+   "object_aliases": [],
+   "evidence_id": "INTC-039",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel Core Ultra Series 1",
+   "object_aliases": [],
+   "evidence_id": "INTC-058",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel Core Ultra Series 2",
+   "object_aliases": [],
+   "evidence_id": "INTC-059",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel Core Ultra Series 3",
+   "object_aliases": [],
+   "evidence_id": "INTC-014",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel Ethernet Controllers & Network Adapters",
+   "object_aliases": [],
+   "evidence_id": "INTC-034",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel Xeon",
+   "object_aliases": [],
+   "evidence_id": "INTC-040",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel Xeon 6",
+   "object_aliases": [],
+   "evidence_id": "INTC-057",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Intel vPro Fleet Services",
+   "object_aliases": [],
+   "evidence_id": "INTC-011",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Jaguar Shores",
+   "object_aliases": [],
+   "evidence_id": "INTC-047",
+   "known_issue": null
+  },
+  {
+   "subject": "INTEL CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Panther Lake",
+   "object_aliases": [],
+   "evidence_id": "INTC-012",
+   "known_issue": null
+  },
+  {
+   "subject": "Intel",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Intel CPUs",
+   "object_aliases": [],
+   "evidence_id": "INTC-019",
+   "known_issue": null
+  },
+  {
+   "subject": "Intel",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Intel FPGA",
+   "object_aliases": [],
+   "evidence_id": "INTC-006",
+   "known_issue": null
+  },
+  {
+   "subject": "Intel",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Intel digital video-capable integrated circuits",
+   "object_aliases": [],
+   "evidence_id": "INTC-037",
+   "known_issue": null
+  },
+  {
+   "subject": "Intel Corporation",
+   "subject_aliases": [
+    "Our",
+    "company"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Arc",
+   "object_aliases": [],
+   "evidence_id": "INTC-020",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Intel Corporation",
+   "subject_aliases": [
+    "company",
+    "our",
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "FlexRAN",
+   "object_aliases": [],
+   "evidence_id": "INTC-020",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Intel Corporation",
+   "subject_aliases": [
+    "company",
+    "our"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Gaudi",
+   "object_aliases": [],
+   "evidence_id": "INTC-020",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Intel Corporation",
+   "subject_aliases": [
+    "Intel",
+    "We",
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Intel 14A",
+   "object_aliases": [],
+   "evidence_id": "INTC-046",
+   "known_issue": null
+  },
+  {
+   "subject": "Intel Corporation",
+   "subject_aliases": [
+    "Intel",
+    "our",
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Intel 18A",
+   "object_aliases": [],
+   "evidence_id": "INTC-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Intel Corporation",
+   "subject_aliases": [
+    "company",
+    "our"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Intel Core",
+   "object_aliases": [],
+   "evidence_id": "INTC-020",
+   "known_issue": null
+  },
+  {
+   "subject": "Intel Corporation",
+   "subject_aliases": [
+    "We",
+    "company"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Intel vPro",
+   "object_aliases": [],
+   "evidence_id": "INTC-020",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Intel Corporation",
+   "subject_aliases": [
+    "We",
+    "company"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Thunderbolt",
+   "object_aliases": [],
+   "evidence_id": "INTC-020",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Intel Corporation",
+   "subject_aliases": [
+    "company"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Xeon",
+   "object_aliases": [],
+   "evidence_id": "INTC-020",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "MediaTek",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Kompanio",
+   "object_aliases": [],
+   "evidence_id": "INTC-044",
+   "known_issue": null
+  },
+  {
+   "subject": "Mobileye",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Eye Q®",
+   "object_aliases": [
+    "Eye Q"
+   ],
+   "evidence_id": "INTC-041",
+   "known_issue": null
+  },
+  {
+   "subject": "Mobileye",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "EyeQ®",
+   "object_aliases": [
+    "EyeQ"
+   ],
+   "evidence_id": "INTC-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Qualcomm",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Snapdragon",
+   "object_aliases": [],
+   "evidence_id": "INTC-044",
+   "known_issue": null
+  }
+ ],
+ "0000908255-26-000011": [
+  {
+   "subject": "BorgWarner Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Drivetek AG",
+   "object_aliases": [
+    "Drivetek"
+   ],
+   "evidence_id": "BWA-004",
+   "known_issue": null
+  },
+  {
+   "subject": "BorgWarner Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "SSE",
+   "object_aliases": [],
+   "evidence_id": "BWA-009",
+   "known_issue": null
+  },
+  {
+   "subject": "BorgWarner Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Contemporary Amperex Technology Co., Limited",
+   "object_aliases": [],
+   "evidence_id": "BWA-015",
+   "known_issue": null
+  },
+  {
+   "subject": "BorgWarner Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Denso Corporation",
+   "object_aliases": [],
+   "evidence_id": "BWA-015",
+   "known_issue": null
+  },
+  {
+   "subject": "BorgWarner Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Garrett Motion",
+   "object_aliases": [],
+   "evidence_id": "BWA-015",
+   "known_issue": null
+  },
+  {
+   "subject": "BorgWarner Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Hitachi, Ltd.",
+   "object_aliases": [],
+   "evidence_id": "BWA-015",
+   "known_issue": null
+  },
+  {
+   "subject": "BorgWarner Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Magna Powertrain",
+   "object_aliases": [],
+   "evidence_id": "BWA-015",
+   "known_issue": null
+  },
+  {
+   "subject": "BorgWarner Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Robert Bosch GmbH",
+   "object_aliases": [],
+   "evidence_id": "BWA-015",
+   "known_issue": null
+  },
+  {
+   "subject": "BorgWarner Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Schaeffler Group",
+   "object_aliases": [],
+   "evidence_id": "BWA-015",
+   "known_issue": null
+  },
+  {
+   "subject": "BorgWarner Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Valeo",
+   "object_aliases": [],
+   "evidence_id": "BWA-015",
+   "known_issue": null
+  },
+  {
+   "subject": "BorgWarner",
+   "subject_aliases": [
+    "Company",
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "divested",
+   "object": "PHINIA",
+   "object_aliases": [
+    "PHINIA, Inc."
+   ],
+   "evidence_id": "BWA-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Amy B. Kulikowski",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "BorgWarner Inc.",
+   "object_aliases": [
+    "Company"
+   ],
+   "evidence_id": "BWA-002",
+   "known_issue": null
+  },
+  {
+   "subject": "Amy B. Kulikowski",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Cooper-Standard Holdings Inc.",
+   "object_aliases": [],
+   "evidence_id": "BWA-001",
+   "known_issue": null
+  },
+  {
+   "subject": "Craig D. Aaron",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "BorgWarner Inc.",
+   "object_aliases": [
+    "Borgwarner",
+    "BorgWarner",
+    "BORGWARNER INC",
+    "BorgWarner Inc."
+   ],
+   "evidence_id": "BWA-003",
+   "known_issue": null
+  },
+  {
+   "subject": "Henk Vanthournout",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "BorgWarner Inc.",
+   "object_aliases": [
+    "Borgwarner",
+    "BorgWarner",
+    "BORGWARNER INC",
+    "BorgWarner Inc."
+   ],
+   "evidence_id": "BWA-006",
+   "known_issue": null
+  },
+  {
+   "subject": "Isabelle McKenzie",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "BorgWarner Inc.",
+   "object_aliases": [
+    "Borgwarner",
+    "BorgWarner",
+    "BORGWARNER INC",
+    "BorgWarner Inc."
+   ],
+   "evidence_id": "BWA-008",
+   "known_issue": null
+  },
+  {
+   "subject": "Paul A. Farrell",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "BorgWarner Inc.",
+   "object_aliases": [
+    "Borgwarner",
+    "BorgWarner",
+    "BORGWARNER INC",
+    "BorgWarner Inc."
+   ],
+   "evidence_id": "BWA-010",
+   "known_issue": null
+  },
+  {
+   "subject": "Paul A. Farrell",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Delphi Technologies PLC",
+   "object_aliases": [],
+   "evidence_id": "BWA-011",
+   "known_issue": null
+  },
+  {
+   "subject": "Stefan Demmerle",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "BorgWarner Inc.",
+   "object_aliases": [
+    "Borgwarner",
+    "BorgWarner",
+    "BORGWARNER INC",
+    "BorgWarner Inc."
+   ],
+   "evidence_id": "BWA-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Tania Wingfield",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "BorgWarner Inc.",
+   "object_aliases": [
+    "Borgwarner",
+    "BorgWarner",
+    "BORGWARNER INC",
+    "BorgWarner Inc."
+   ],
+   "evidence_id": "BWA-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Tonit M. Calaway",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Air Products & Chemicals, Inc.",
+   "object_aliases": [],
+   "evidence_id": "BWA-017",
+   "known_issue": null
+  },
+  {
+   "subject": "Tonit M. Calaway",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "BorgWarner Inc.",
+   "object_aliases": [
+    "Borgwarner",
+    "BorgWarner",
+    "BORGWARNER INC",
+    "BorgWarner Inc."
+   ],
+   "evidence_id": "BWA-016",
+   "known_issue": null
+  },
+  {
+   "subject": "Tonit M. Calaway",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "W.P. Carey Inc.",
+   "object_aliases": [],
+   "evidence_id": "BWA-018",
+   "known_issue": null
+  },
+  {
+   "subject": "Volker Weng",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "BorgWarner Inc.",
+   "object_aliases": [
+    "Borgwarner",
+    "BorgWarner",
+    "BORGWARNER INC",
+    "BorgWarner Inc."
+   ],
+   "evidence_id": "BWA-019",
+   "known_issue": null
+  },
+  {
+   "subject": "BorgWarner Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Foundational products",
+   "object_aliases": [],
+   "evidence_id": "BWA-005",
+   "known_issue": null
+  },
+  {
+   "subject": "BorgWarner Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "turbochargers",
+   "object_aliases": [],
+   "evidence_id": "BWA-012",
+   "known_issue": null
+  }
+ ],
+ "0001104659-26-036182": [
+  {
+   "subject": "Jeffrey Hackman",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Fennec Pharmaceuticals Inc.",
+   "object_aliases": [],
+   "evidence_id": "FENC-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Jeffrey S. Hackman",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Fennec Pharmaceuticals, Inc.",
+   "object_aliases": [],
+   "evidence_id": "FENC-001",
+   "known_issue": null
+  },
+  {
+   "subject": "Mr. Andrade",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "FENNEC PHARMACEUTICALS INC.",
+   "object_aliases": [
+    "Fennec",
+    "FENNEC PHARMACEUTICALS INC.",
+    "Fennec Pharmaceuticals Inc.",
+    "Fennec Pharmaceuticals, Inc."
+   ],
+   "evidence_id": "FENC-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Mr. Hackman",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "FENNEC PHARMACEUTICALS INC.",
+   "object_aliases": [
+    "Fennec",
+    "FENNEC PHARMACEUTICALS INC.",
+    "Fennec Pharmaceuticals Inc.",
+    "Fennec Pharmaceuticals, Inc."
+   ],
+   "evidence_id": "FENC-008",
+   "known_issue": null
+  },
+  {
+   "subject": "Robert Andrade",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Fennec Pharmaceuticals Inc.",
+   "object_aliases": [],
+   "evidence_id": "FENC-003",
+   "known_issue": null
+  },
+  {
+   "subject": "Rostislav Raykov",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Fennec Pharmaceuticals Inc.",
+   "object_aliases": [
+    "Fennec Pharmaceuticals, Inc."
+   ],
+   "evidence_id": "FENC-002",
+   "known_issue": null
+  },
+  {
+   "subject": "Cadherin Biomedical Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Fennec",
+   "object_aliases": [],
+   "evidence_id": "FENC-005",
+   "known_issue": null
+  },
+  {
+   "subject": "Fennec Pharmaceuticals (EU) Limited",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Fennec",
+   "object_aliases": [],
+   "evidence_id": "FENC-005",
+   "known_issue": null
+  },
+  {
+   "subject": "Fennec Pharmaceuticals, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Fennec",
+   "object_aliases": [],
+   "evidence_id": "FENC-005",
+   "known_issue": null
+  },
+  {
+   "subject": "Fennec Pharmaceuticals, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "the Company",
+   "object_aliases": [
+    "Company",
+    "We",
+    "company"
+   ],
+   "evidence_id": "FENC-011",
+   "known_issue": "filer_named_as_subsidiary"
+  },
+  {
+   "subject": "Oxiquant, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Fennec",
+   "object_aliases": [],
+   "evidence_id": "FENC-005",
+   "known_issue": null
+  },
+  {
+   "subject": "Decibel Therapeutics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "DB-020",
+   "object_aliases": [],
+   "evidence_id": "FENC-015",
+   "known_issue": null
+  },
+  {
+   "subject": "FENNEC PHARMACEUTICALS INC.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Fennec HEARS®",
+   "object_aliases": [],
+   "evidence_id": "FENC-006",
+   "known_issue": null
+  },
+  {
+   "subject": "Fennec",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "PEDMARK®",
+   "object_aliases": [
+    "PEDMARK"
+   ],
+   "evidence_id": "FENC-009",
+   "known_issue": null
+  },
+  {
+   "subject": "Fennec",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "PEDMARQSI®",
+   "object_aliases": [],
+   "evidence_id": "FENC-004",
+   "known_issue": null
+  },
+  {
+   "subject": "Inpharmus",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "PEDMARK®",
+   "object_aliases": [],
+   "evidence_id": "FENC-010",
+   "known_issue": null
+  },
+  {
+   "subject": "Norgine",
+   "subject_aliases": [
+    "Norgine Pharma UK Limited"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "PEDMARK®",
+   "object_aliases": [],
+   "evidence_id": "FENC-010",
+   "known_issue": null
+  },
+  {
+   "subject": "Norgine Pharma UK Limited",
+   "subject_aliases": [
+    "Norgine"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "PEDMARQSI®",
+   "object_aliases": [
+    "PEDMARQSI"
+   ],
+   "evidence_id": "FENC-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Sound Pharmaceuticals",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "SPI-3005",
+   "object_aliases": [],
+   "evidence_id": "FENC-012",
+   "known_issue": null
+  }
+ ],
+ "0001327811-26-000014": [
+  {
+   "subject": "WORKDAY, INC.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Evisort Inc.",
+   "object_aliases": [],
+   "evidence_id": "WDAY-007",
+   "known_issue": null
+  },
+  {
+   "subject": "WORKDAY, INC.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "FlowiseAI, Inc.",
+   "object_aliases": [],
+   "evidence_id": "WDAY-003",
+   "known_issue": null
+  },
+  {
+   "subject": "WORKDAY, INC.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "HiredScore, Inc.",
+   "object_aliases": [],
+   "evidence_id": "WDAY-006",
+   "known_issue": null
+  },
+  {
+   "subject": "WORKDAY, INC.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Paradox, Inc.",
+   "object_aliases": [
+    "Paradox"
+   ],
+   "evidence_id": "WDAY-003",
+   "known_issue": null
+  },
+  {
+   "subject": "WORKDAY, INC.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Pipedream, Inc.",
+   "object_aliases": [],
+   "evidence_id": "WDAY-003",
+   "known_issue": null
+  },
+  {
+   "subject": "WORKDAY, INC.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Sana Labs AB",
+   "object_aliases": [
+    "Sana"
+   ],
+   "evidence_id": "WDAY-003",
+   "known_issue": null
+  },
+  {
+   "subject": "ADP",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Microsoft",
+   "object_aliases": [],
+   "evidence_id": "WDAY-017",
+   "known_issue": "list_pairs_sampled,vendor_list_filer_missing"
+  },
+  {
+   "subject": "ADP",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "ServiceNow, Inc.",
+   "object_aliases": [],
+   "evidence_id": "WDAY-016",
+   "known_issue": "list_pairs_sampled,vendor_list_filer_missing"
+  },
+  {
+   "subject": "ADP",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "UKG Inc.",
+   "object_aliases": [],
+   "evidence_id": "WDAY-017",
+   "known_issue": "vendor_list_filer_missing"
+  },
+  {
+   "subject": "Anaplan, Inc.",
+   "subject_aliases": [
+    "Anaplan Inc"
+   ],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Dayforce, Inc.",
+   "object_aliases": [],
+   "evidence_id": "WDAY-017",
+   "known_issue": "list_pairs_sampled,vendor_list_filer_missing"
+  },
+  {
+   "subject": "Anaplan, Inc.",
+   "subject_aliases": [
+    "Anaplan Inc"
+   ],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Microsoft",
+   "object_aliases": [],
+   "evidence_id": "WDAY-017",
+   "known_issue": "list_pairs_sampled,vendor_list_filer_missing"
+  },
+  {
+   "subject": "Anaplan, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "UKG Inc.",
+   "object_aliases": [],
+   "evidence_id": "WDAY-017",
+   "known_issue": "vendor_list_filer_missing"
+  },
+  {
+   "subject": "Coupa Software Inc",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "NetSuite",
+   "object_aliases": [],
+   "evidence_id": "WDAY-016",
+   "known_issue": "list_pairs_sampled,vendor_list_filer_missing"
+  },
+  {
+   "subject": "Coupa Software Inc.",
+   "subject_aliases": [
+    "Coupa Software Inc"
+   ],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Microsoft",
+   "object_aliases": [],
+   "evidence_id": "WDAY-017",
+   "known_issue": "list_pairs_sampled,vendor_list_filer_missing"
+  },
+  {
+   "subject": "Coupa Software Inc.",
+   "subject_aliases": [
+    "Coupa Software Inc"
+   ],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "ServiceNow, Inc.",
+   "object_aliases": [],
+   "evidence_id": "WDAY-016",
+   "known_issue": "list_pairs_sampled,vendor_list_filer_missing"
+  },
+  {
+   "subject": "Coupa Software Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "UKG Inc.",
+   "object_aliases": [],
+   "evidence_id": "WDAY-017",
+   "known_issue": "vendor_list_filer_missing"
+  },
+  {
+   "subject": "Dayforce, Inc.",
+   "subject_aliases": [
+    "Dayforce Inc"
+   ],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Microsoft",
+   "object_aliases": [],
+   "evidence_id": "WDAY-016",
+   "known_issue": "list_pairs_sampled,vendor_list_filer_missing"
+  },
+  {
+   "subject": "Dayforce, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "UKG Inc.",
+   "object_aliases": [],
+   "evidence_id": "WDAY-017",
+   "known_issue": "vendor_list_filer_missing"
+  },
+  {
+   "subject": "Microsoft",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "NetSuite",
+   "object_aliases": [],
+   "evidence_id": "WDAY-016",
+   "known_issue": "vendor_list_filer_missing"
+  },
+  {
+   "subject": "Microsoft",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "ServiceNow, Inc.",
+   "object_aliases": [],
+   "evidence_id": "WDAY-016",
+   "known_issue": "list_pairs_sampled,vendor_list_filer_missing"
+  },
+  {
+   "subject": "Microsoft",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "UKG Inc.",
+   "object_aliases": [
+    "UKG Inc"
+   ],
+   "evidence_id": "WDAY-017",
+   "known_issue": "list_pairs_sampled,vendor_list_filer_missing"
+  },
+  {
+   "subject": "Oracle",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "SAP",
+   "object_aliases": [],
+   "evidence_id": "WDAY-015",
+   "known_issue": null
+  },
+  {
+   "subject": "Oracle",
+   "subject_aliases": [
+    "Oracle Corporation"
+   ],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "WORKDAY, INC.",
+   "object_aliases": [
+    "Workday",
+    "Workday, Inc.",
+    "WORKDAY, INC."
+   ],
+   "evidence_id": "WDAY-019",
+   "known_issue": null
+  },
+  {
+   "subject": "Oracle Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "SAP SE",
+   "object_aliases": [],
+   "evidence_id": "WDAY-019",
+   "known_issue": null
+  },
+  {
+   "subject": "SAP",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "WORKDAY, INC.",
+   "object_aliases": [
+    "Workday",
+    "Workday, Inc.",
+    "WORKDAY, INC."
+   ],
+   "evidence_id": "WDAY-019",
+   "known_issue": null
+  },
+  {
+   "subject": "SAP SE",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "WORKDAY, INC.",
+   "object_aliases": [
+    "Workday",
+    "Workday, Inc.",
+    "WORKDAY, INC."
+   ],
+   "evidence_id": "WDAY-019",
+   "known_issue": null
+  },
+  {
+   "subject": "WORKDAY, INC.",
+   "subject_aliases": [
+    "Workday",
+    "Workday, Inc.",
+    "WORKDAY, INC."
+   ],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Oracle Corporation",
+   "object_aliases": [],
+   "evidence_id": "WDAY-019",
+   "known_issue": null
+  },
+  {
+   "subject": "Aneel Bhusri",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Workday",
+   "object_aliases": [
+    "our",
+    "we"
+   ],
+   "evidence_id": "WDAY-002",
+   "known_issue": null
+  },
+  {
+   "subject": "Carl Eschenbach",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Workday",
+   "object_aliases": [
+    "we"
+   ],
+   "evidence_id": "WDAY-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Mr. Bhusri",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Workday",
+   "object_aliases": [
+    "our"
+   ],
+   "evidence_id": "WDAY-008",
+   "known_issue": null
+  },
+  {
+   "subject": "Zane Rowe",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "WORKDAY, INC.",
+   "object_aliases": [
+    "Workday",
+    "Workday, Inc.",
+    "WORKDAY, INC."
+   ],
+   "evidence_id": "WDAY-001",
+   "known_issue": null
+  },
+  {
+   "subject": "WORKDAY, INC.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Career Hub",
+   "object_aliases": [],
+   "evidence_id": "WDAY-005",
+   "known_issue": null
+  },
+  {
+   "subject": "WORKDAY, INC.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Flex Credits",
+   "object_aliases": [],
+   "evidence_id": "WDAY-004",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Workday Extend",
+   "object_aliases": [],
+   "evidence_id": "WDAY-020",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Workday GO Global Payroll",
+   "object_aliases": [],
+   "evidence_id": "WDAY-010",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday",
+   "subject_aliases": [
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "financial management application",
+   "object_aliases": [],
+   "evidence_id": "WDAY-009",
+   "known_issue": "arguably_wrong"
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Adaptive Planning",
+   "object_aliases": [],
+   "evidence_id": "WDAY-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [
+    "Workday"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Candidate Experience Agent",
+   "object_aliases": [],
+   "evidence_id": "WDAY-024",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Conversational ATS",
+   "object_aliases": [],
+   "evidence_id": "WDAY-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Evisort",
+   "object_aliases": [],
+   "evidence_id": "WDAY-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Flowise",
+   "object_aliases": [],
+   "evidence_id": "WDAY-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "HiredScore",
+   "object_aliases": [],
+   "evidence_id": "WDAY-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [
+    "Workday"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "HiredScore AI for Recruiting",
+   "object_aliases": [],
+   "evidence_id": "WDAY-024",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Paradox",
+   "object_aliases": [],
+   "evidence_id": "WDAY-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [
+    "Workday"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Paradox Conversational Applicant Tracking System",
+   "object_aliases": [],
+   "evidence_id": "WDAY-024",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Peakon",
+   "object_aliases": [],
+   "evidence_id": "WDAY-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Pipedream",
+   "object_aliases": [],
+   "evidence_id": "WDAY-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Sana",
+   "object_aliases": [
+    "Sana Labs AB"
+   ],
+   "evidence_id": "WDAY-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "VIBE",
+   "object_aliases": [],
+   "evidence_id": "WDAY-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "VNDLY",
+   "object_aliases": [],
+   "evidence_id": "WDAY-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [
+    "We"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Workday Adaptive Planning",
+   "object_aliases": [],
+   "evidence_id": "WDAY-018",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Workday Build",
+   "object_aliases": [],
+   "evidence_id": "WDAY-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [
+    "our",
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Workday Data Cloud",
+   "object_aliases": [],
+   "evidence_id": "WDAY-012",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Workday Flowise Agent Builder",
+   "object_aliases": [],
+   "evidence_id": "WDAY-021",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [
+    "Workday"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Workday GO",
+   "object_aliases": [],
+   "evidence_id": "WDAY-022",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [
+    "We"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Workday HCM",
+   "object_aliases": [],
+   "evidence_id": "WDAY-018",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [
+    "We",
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Workday Peakon Employee Voice",
+   "object_aliases": [],
+   "evidence_id": "WDAY-018",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [
+    "Workday"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Workday Sana",
+   "object_aliases": [],
+   "evidence_id": "WDAY-011",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [
+    "We"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Workday VNDLY",
+   "object_aliases": [],
+   "evidence_id": "WDAY-018",
+   "known_issue": null
+  },
+  {
+   "subject": "Workday, Inc.",
+   "subject_aliases": [
+    "We"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Workday Wellness",
+   "object_aliases": [],
+   "evidence_id": "WDAY-018",
+   "known_issue": null
+  }
+ ],
+ "0001628280-26-011360": [
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Carbyne Ltd.",
+   "object_aliases": [
+    "Carbyne"
+   ],
+   "evidence_id": "AXON-008",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Dedrone",
+   "object_aliases": [],
+   "evidence_id": "AXON-001",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Fusus, LLC",
+   "object_aliases": [
+    "Fusus"
+   ],
+   "evidence_id": "AXON-010",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Invictus Apps, Inc.",
+   "object_aliases": [],
+   "evidence_id": "AXON-011",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Vievu LLC",
+   "object_aliases": [],
+   "evidence_id": "AXON-003",
+   "known_issue": null
+  },
+  {
+   "subject": "Flock Safety",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "acquired",
+   "object": "Uniform Sierra Aerospace",
+   "object_aliases": [],
+   "evidence_id": "AXON-017",
+   "known_issue": null
+  },
+  {
+   "subject": "ARTSys360",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Adaptive VR",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Axon Enterprise, Inc.",
+   "object_aliases": [
+    "Axon",
+    "AXON ENTERPRISE, INC.",
+    "Axon Enterprise, Inc."
+   ],
+   "evidence_id": "AXON-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Anduril",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Dedrone",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": null
+  },
+  {
+   "subject": "Anduril",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Apex Officer",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Axon Enterprise, Inc.",
+   "object_aliases": [
+    "Axon",
+    "AXON ENTERPRISE, INC.",
+    "Axon Enterprise, Inc."
+   ],
+   "evidence_id": "AXON-013",
+   "known_issue": null
+  },
+  {
+   "subject": "ApolloShield",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Aselsan",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Auterion Ltd.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Axon Enterprise, Inc.",
+   "object_aliases": [
+    "Axon",
+    "AXON ENTERPRISE, INC.",
+    "Axon Enterprise, Inc."
+   ],
+   "evidence_id": "AXON-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "BRINC",
+   "object_aliases": [],
+   "evidence_id": "AXON-017",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "BRINC Drones",
+   "object_aliases": [],
+   "evidence_id": "AXON-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "CentralSquare Technologies",
+   "object_aliases": [],
+   "evidence_id": "AXON-015",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Cleo Robotics",
+   "object_aliases": [],
+   "evidence_id": "AXON-017",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "DJI",
+   "object_aliases": [],
+   "evidence_id": "AXON-017",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Darkhive",
+   "object_aliases": [],
+   "evidence_id": "AXON-017",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Digital Ally",
+   "object_aliases": [],
+   "evidence_id": "AXON-016",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "FLIR",
+   "object_aliases": [],
+   "evidence_id": "AXON-017",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [
+    "Our",
+    "company"
+   ],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Flock Safety",
+   "object_aliases": [],
+   "evidence_id": "AXON-012",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Genetec",
+   "object_aliases": [],
+   "evidence_id": "AXON-016",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Hexagon AB",
+   "object_aliases": [],
+   "evidence_id": "AXON-015",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Hologate",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "InVeris Training Solutions",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Indoor Robotics",
+   "object_aliases": [],
+   "evidence_id": "AXON-017",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Intrado Life & Safety",
+   "object_aliases": [],
+   "evidence_id": "AXON-015",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Laser Shot",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "MILO",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Motorola Solutions",
+   "object_aliases": [],
+   "evidence_id": "AXON-016",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "OperatorXR",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Paladin Drones",
+   "object_aliases": [],
+   "evidence_id": "AXON-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "RapidSOS",
+   "object_aliases": [],
+   "evidence_id": "AXON-015",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Street Smarts VR",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Ti Training Corp",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "V-Armed",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Versaterm",
+   "object_aliases": [],
+   "evidence_id": "AXON-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Vievu LLC",
+   "object_aliases": [],
+   "evidence_id": "AXON-003",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "VirTra",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Votix, LLC",
+   "object_aliases": [],
+   "evidence_id": "AXON-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Wrap Technologies",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "competes_with",
+   "object": "Zetron",
+   "object_aliases": [],
+   "evidence_id": "AXON-015",
+   "known_issue": null
+  },
+  {
+   "subject": "BSS Holland",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Belgian Advanced Technology Systems",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Big Bang Boom Solutions",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Bligther Surveillance Systems",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "BlueHalo",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "CACI",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Dedrone",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": null
+  },
+  {
+   "subject": "CACI",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Cerbair",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Chess Dynamics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "D-Fend",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "D-Fend",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "SAMI Advanced Electronics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "DEFSYS",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "DZYNE Technologies",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Dedrone",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Droneshield",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": null
+  },
+  {
+   "subject": "Dedrone",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Elbit Systems",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": null
+  },
+  {
+   "subject": "Dedrone",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": null
+  },
+  {
+   "subject": "Dedrone",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "L3 Harris",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": null
+  },
+  {
+   "subject": "Dedrone",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Leidos",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": null
+  },
+  {
+   "subject": "Dedrone",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Lockheed Martin",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": null
+  },
+  {
+   "subject": "Dedrone",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Northrop Grumman",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": null
+  },
+  {
+   "subject": "Dedrone",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Raytheon",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": null
+  },
+  {
+   "subject": "Dedrone",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Teledyne FLIR",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": null
+  },
+  {
+   "subject": "Dedrone",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Thales",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": null
+  },
+  {
+   "subject": "Digital Ally",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Motorola Solutions",
+   "object_aliases": [],
+   "evidence_id": "AXON-016",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "DroneDefence",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Droneshield",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Dynamite Global Strategies",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "EDGE",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "ELT Group",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "ESG",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "EdgeSource",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Elbit Systems",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "FN Herstal",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Fortem Technologies",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "General Atomics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Gradiant",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Guardion",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Havelsan",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Hensoldt",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Hertz New Technologies",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "IEC Infrared Systems",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Indra",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "L3 Harris",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Leidos",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Leonardo DRS",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "LiveLink Aerospace",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Lockheed Martin",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "MBDA",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "MC2 Technologies",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "MSI Defense Systems",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Marduk",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Meteksan Savunma",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Metis",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "MyDefence",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "NSO Group",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Northrop Grumman",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Openworks",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "QinetiQ",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Raytheon",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Regulus",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Rheinmetall",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "SAAB",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "SAIC",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "SAMI Advanced Electronics",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "SNC",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "SRC",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Securiton",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Sensofusion",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Sentry View Systems",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Sentrycs",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Skycope",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Skylock",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Skysafe",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Sopra Steria",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "TRD Systems",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Teledyne FLIR",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Terma",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Thales",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "UAVOS",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Unifly",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Vector Solutions",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Vigilant Drone Defense",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Vorpal",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Whitefox Defense",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "General Atomics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Zen Technologies",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Genetec",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Wrap Technologies",
+   "object_aliases": [],
+   "evidence_id": "AXON-016",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Havelsan",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Sensofusion",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "InVeris Training Solutions",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "OperatorXR",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "InVeris Training Solutions",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Ti Training Corp",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "InVeris Training Solutions",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "V-Armed",
+   "object_aliases": [],
+   "evidence_id": "AXON-013",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Motorola Solutions",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Versaterm",
+   "object_aliases": [],
+   "evidence_id": "AXON-016",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Northrop Grumman",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Rheinmetall",
+   "object_aliases": [],
+   "evidence_id": "AXON-029",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "RapidSOS",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "competes_with",
+   "object": "Versaterm",
+   "object_aliases": [],
+   "evidence_id": "AXON-015",
+   "known_issue": null
+  },
+  {
+   "subject": "Brittany Bagley",
+   "subject_aliases": [
+    "BRITTANY BAGLEY"
+   ],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "AXON ENTERPRISE, INC.",
+   "object_aliases": [
+    "Axon Enterprise, Inc.",
+    "company"
+   ],
+   "evidence_id": "AXON-004",
+   "known_issue": null
+  },
+  {
+   "subject": "Cameron Brooks",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Axon Enterprise, Inc.",
+   "object_aliases": [
+    "company"
+   ],
+   "evidence_id": "AXON-005",
+   "known_issue": null
+  },
+  {
+   "subject": "Jeffrey C. Kunins",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Axon Enterprise, Inc.",
+   "object_aliases": [],
+   "evidence_id": "AXON-006",
+   "known_issue": null
+  },
+  {
+   "subject": "Joshua M. Isner",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Axon Enterprise, Inc.",
+   "object_aliases": [],
+   "evidence_id": "AXON-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Patrick Smith",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "Axon Enterprise, Inc.",
+   "object_aliases": [
+    "Axon",
+    "AXON ENTERPRISE, INC.",
+    "Axon Enterprise, Inc."
+   ],
+   "evidence_id": "AXON-019",
+   "known_issue": null
+  },
+  {
+   "subject": "Caliber Public Safety",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Harris Computer Systems",
+   "object_aliases": [],
+   "evidence_id": "AXON-028",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "AB4",
+   "object_aliases": [],
+   "evidence_id": "AXON-021",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Axon Air",
+   "object_aliases": [],
+   "evidence_id": "AXON-002",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [
+    "Our"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Axon Assistant",
+   "object_aliases": [],
+   "evidence_id": "AXON-018",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Axon Body",
+   "object_aliases": [],
+   "evidence_id": "AXON-022",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Axon Body 4",
+   "object_aliases": [],
+   "evidence_id": "AXON-024",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [
+    "Our",
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Axon Evidence",
+   "object_aliases": [],
+   "evidence_id": "AXON-018",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Axon Fleet",
+   "object_aliases": [],
+   "evidence_id": "AXON-031",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [
+    "Our",
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Axon Fusus",
+   "object_aliases": [],
+   "evidence_id": "AXON-018",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [
+    "Our"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Axon Records",
+   "object_aliases": [],
+   "evidence_id": "AXON-018",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Axon Respond",
+   "object_aliases": [],
+   "evidence_id": "AXON-032",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [
+    "Our"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Axon Standards",
+   "object_aliases": [],
+   "evidence_id": "AXON-018",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [
+    "Our",
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Draft One",
+   "object_aliases": [],
+   "evidence_id": "AXON-018",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Platform Solutions",
+   "object_aliases": [],
+   "evidence_id": "AXON-031",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Sky-Hero",
+   "object_aliases": [],
+   "evidence_id": "AXON-017",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "StrikeLight",
+   "object_aliases": [],
+   "evidence_id": "AXON-002",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [
+    "company",
+    "our",
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "TASER",
+   "object_aliases": [],
+   "evidence_id": "AXON-002",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "TASER 10 CED",
+   "object_aliases": [],
+   "evidence_id": "AXON-030",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "TASER 10 CEDs",
+   "object_aliases": [],
+   "evidence_id": "AXON-026",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "TASER CED",
+   "object_aliases": [],
+   "evidence_id": "AXON-027",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "TASER M26 CED",
+   "object_aliases": [],
+   "evidence_id": "AXON-020",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [
+    "we"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "TASER Pulse",
+   "object_aliases": [],
+   "evidence_id": "AXON-002",
+   "known_issue": "list_pairs_sampled"
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "devices, accessories, and related extended warranties",
+   "object_aliases": [],
+   "evidence_id": "AXON-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "integrated hardware products and services",
+   "object_aliases": [],
+   "evidence_id": "AXON-009",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "software-as-a-service (SaaS) offerings",
+   "object_aliases": [],
+   "evidence_id": "AXON-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Axon Enterprise, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "training, professional services and other services",
+   "object_aliases": [],
+   "evidence_id": "AXON-025",
+   "known_issue": null
+  }
+ ],
+ "0001628280-26-011413": [
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "GCP International",
+   "object_aliases": [],
+   "evidence_id": "ARES-021",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Landmark Partners, LLC",
+   "object_aliases": [],
+   "evidence_id": "ARES-012",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "WSM",
+   "object_aliases": [],
+   "evidence_id": "ARES-013",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "acquired",
+   "object": "Walton Street Capital Mexico S. de R.L. de C.V.",
+   "object_aliases": [],
+   "evidence_id": "ARES-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Antony P. Ressler",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "ARES MANAGEMENT CORPORATION",
+   "object_aliases": [
+    "Ares",
+    "Ares Management Corp",
+    "Ares Management Corporation",
+    "ARES MANAGEMENT CORPORATION"
+   ],
+   "evidence_id": "ARES-020",
+   "known_issue": null
+  },
+  {
+   "subject": "Michael J Arougheti",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "holds_position_at",
+   "object": "ARES MANAGEMENT CORPORATION",
+   "object_aliases": [
+    "AMC",
+    "AML"
+   ],
+   "evidence_id": "ARES-006",
+   "known_issue": null
+  },
+  {
+   "subject": "AM Lux",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Ares",
+   "object_aliases": [],
+   "evidence_id": "ARES-015",
+   "known_issue": null
+  },
+  {
+   "subject": "AMCM",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "ARES MANAGEMENT CORPORATION",
+   "object_aliases": [
+    "Ares",
+    "Ares Management Corp",
+    "Ares Management Corporation",
+    "ARES MANAGEMENT CORPORATION"
+   ],
+   "evidence_id": "ARES-026",
+   "known_issue": null
+  },
+  {
+   "subject": "AMUKL",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Ares",
+   "object_aliases": [],
+   "evidence_id": "ARES-005",
+   "known_issue": null
+  },
+  {
+   "subject": "Ares Finance Co. II LLC",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "ARES MANAGEMENT CORPORATION",
+   "object_aliases": [
+    "Ares",
+    "Ares Management Corp",
+    "Ares Management Corporation",
+    "ARES MANAGEMENT CORPORATION"
+   ],
+   "evidence_id": "ARES-002",
+   "known_issue": null
+  },
+  {
+   "subject": "Ares Finance Co. III LLC",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "ARES MANAGEMENT CORPORATION",
+   "object_aliases": [
+    "Ares",
+    "Ares Management Corp",
+    "Ares Management Corporation",
+    "ARES MANAGEMENT CORPORATION"
+   ],
+   "evidence_id": "ARES-004",
+   "known_issue": null
+  },
+  {
+   "subject": "Ares Finance Co. IV LLC",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "ARES MANAGEMENT CORPORATION",
+   "object_aliases": [
+    "Ares",
+    "Ares Management Corp",
+    "Ares Management Corporation",
+    "ARES MANAGEMENT CORPORATION"
+   ],
+   "evidence_id": "ARES-003",
+   "known_issue": null
+  },
+  {
+   "subject": "Ares Holdco LLC",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Ares Management Corporation",
+   "object_aliases": [
+    "Company",
+    "AMC",
+    "AML"
+   ],
+   "evidence_id": "ARES-023",
+   "known_issue": null
+  },
+  {
+   "subject": "Ares Management Capital Markets LLC",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Ares Management Corporation",
+   "object_aliases": [
+    "our",
+    "AMC",
+    "AML"
+   ],
+   "evidence_id": "ARES-026",
+   "known_issue": null
+  },
+  {
+   "subject": "Ares Management GP LLC",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Ares Partners Holdco LLC",
+   "object_aliases": [],
+   "evidence_id": "ARES-008",
+   "known_issue": null
+  },
+  {
+   "subject": "Ares Operating Group",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Ares Management Corporation",
+   "object_aliases": [
+    "AMC",
+    "AML"
+   ],
+   "evidence_id": "ARES-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Ares Voting LLC",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Ares Partners Holdco LLC",
+   "object_aliases": [],
+   "evidence_id": "ARES-008",
+   "known_issue": null
+  },
+  {
+   "subject": "Ares Wealth Management Solutions, LLC",
+   "subject_aliases": [
+    "AWMS"
+   ],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "ARES MANAGEMENT CORPORATION",
+   "object_aliases": [
+    "Ares",
+    "Ares Management Corp",
+    "Ares Management Corporation",
+    "ARES MANAGEMENT CORPORATION"
+   ],
+   "evidence_id": "ARES-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Aspida",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "ARES MANAGEMENT CORPORATION",
+   "object_aliases": [
+    "Ares",
+    "Ares Management Corp",
+    "Ares Management Corporation",
+    "ARES MANAGEMENT CORPORATION"
+   ],
+   "evidence_id": "ARES-011",
+   "known_issue": null
+  },
+  {
+   "subject": "Aspida Re",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "ARES MANAGEMENT CORPORATION",
+   "object_aliases": [
+    "Ares",
+    "Ares Management Corp",
+    "Ares Management Corporation",
+    "ARES MANAGEMENT CORPORATION"
+   ],
+   "evidence_id": "ARES-011",
+   "known_issue": null
+  },
+  {
+   "subject": "Capital Solutions Group",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "ARES MANAGEMENT CORPORATION",
+   "object_aliases": [
+    "Ares",
+    "Ares Management Corp",
+    "Ares Management Corporation",
+    "ARES MANAGEMENT CORPORATION"
+   ],
+   "evidence_id": "ARES-024",
+   "known_issue": "arguably_wrong"
+  },
+  {
+   "subject": "GCP International",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "ARES MANAGEMENT CORPORATION",
+   "object_aliases": [
+    "Ares",
+    "Ares Management Corp",
+    "Ares Management Corporation",
+    "ARES MANAGEMENT CORPORATION"
+   ],
+   "evidence_id": "ARES-021",
+   "known_issue": null
+  },
+  {
+   "subject": "IHAM",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "ARCC",
+   "object_aliases": [],
+   "evidence_id": "ARES-001",
+   "known_issue": null
+  },
+  {
+   "subject": "Ivy Hill Asset Management, L.P.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "ARCC",
+   "object_aliases": [],
+   "evidence_id": "ARES-018",
+   "known_issue": null
+  },
+  {
+   "subject": "Ivy Hill Asset Management, L.P.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Ares Capital Corporation",
+   "object_aliases": [],
+   "evidence_id": "ARES-018",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "ACE IV",
+   "object_aliases": [],
+   "evidence_id": "ARES-028",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "ACE V",
+   "object_aliases": [],
+   "evidence_id": "ARES-028",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "ACE VI",
+   "object_aliases": [],
+   "evidence_id": "ARES-028",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "ASIF",
+   "object_aliases": [
+    "Ares Strategic Income Fund"
+   ],
+   "evidence_id": "ARES-022",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "ASOF II",
+   "object_aliases": [],
+   "evidence_id": "ARES-029",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Marq Logistics",
+   "object_aliases": [],
+   "evidence_id": "ARES-019",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "Pathfinder I",
+   "object_aliases": [],
+   "evidence_id": "ARES-027",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "U.S. open-ended industrial real estate fund",
+   "object_aliases": [],
+   "evidence_id": "ARES-010",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "closed-end sports, media and entertainment fund",
+   "object_aliases": [],
+   "evidence_id": "ARES-017",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "funds",
+   "object_aliases": [],
+   "evidence_id": "ARES-009",
+   "known_issue": null
+  },
+  {
+   "subject": "ARES MANAGEMENT CORPORATION",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "open-ended European direct lending fund",
+   "object_aliases": [],
+   "evidence_id": "ARES-025",
+   "known_issue": null
+  },
+  {
+   "subject": "Ares Management Corporation",
+   "subject_aliases": [
+    "Company",
+    "our",
+    "we",
+    "AMC",
+    "AML"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "AWMS",
+   "object_aliases": [
+    "Ares Wealth Management Solutions"
+   ],
+   "evidence_id": "ARES-016",
+   "known_issue": null
+  }
+ ],
+ "0001974640-26-000002": [
+  {
+   "subject": "Apogee Biologics, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Apogee Therapeutics, Inc.",
+   "object_aliases": [
+    "Apogee Therapeutics, LLC"
+   ],
+   "evidence_id": "APGE-011",
+   "known_issue": null
+  },
+  {
+   "subject": "Apogee Therapeutics Securities Corporation",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "is_subsidiary_of",
+   "object": "Apogee Therapeutics, Inc.",
+   "object_aliases": [],
+   "evidence_id": "APGE-012",
+   "known_issue": null
+  },
+  {
+   "subject": "AbbVie",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "RINVOQ",
+   "object_aliases": [],
+   "evidence_id": "APGE-016",
+   "known_issue": null
+  },
+  {
+   "subject": "Amgen",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "TEZSPIRE",
+   "object_aliases": [],
+   "evidence_id": "APGE-019",
+   "known_issue": null
+  },
+  {
+   "subject": "Amgen",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "rocatinlimab",
+   "object_aliases": [],
+   "evidence_id": "APGE-006",
+   "known_issue": null
+  },
+  {
+   "subject": "Amgen",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "tezepelumab",
+   "object_aliases": [],
+   "evidence_id": "APGE-010",
+   "known_issue": null
+  },
+  {
+   "subject": "Apogee Therapeutics, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "APG273",
+   "object_aliases": [],
+   "evidence_id": "APGE-005",
+   "known_issue": null
+  },
+  {
+   "subject": "Apogee Therapeutics, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "APG279",
+   "object_aliases": [],
+   "evidence_id": "APGE-005",
+   "known_issue": null
+  },
+  {
+   "subject": "Apogee Therapeutics, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "APG333",
+   "object_aliases": [],
+   "evidence_id": "APGE-017",
+   "known_issue": null
+  },
+  {
+   "subject": "Apogee Therapeutics, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "APG777",
+   "object_aliases": [],
+   "evidence_id": "APGE-005",
+   "known_issue": null
+  },
+  {
+   "subject": "Apogee Therapeutics, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "APG808",
+   "object_aliases": [],
+   "evidence_id": "APGE-005",
+   "known_issue": null
+  },
+  {
+   "subject": "Apogee Therapeutics, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "APG990",
+   "object_aliases": [],
+   "evidence_id": "APGE-018",
+   "known_issue": null
+  },
+  {
+   "subject": "Apogee Therapeutics, Inc.",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "zumilokibart",
+   "object_aliases": [],
+   "evidence_id": "APGE-005",
+   "known_issue": null
+  },
+  {
+   "subject": "Apollo",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "camoteskimab",
+   "object_aliases": [],
+   "evidence_id": "APGE-007",
+   "known_issue": null
+  },
+  {
+   "subject": "AstraZeneca",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "FASENRA",
+   "object_aliases": [],
+   "evidence_id": "APGE-015",
+   "known_issue": null
+  },
+  {
+   "subject": "AstraZeneca",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "TEZSPIRE",
+   "object_aliases": [],
+   "evidence_id": "APGE-019",
+   "known_issue": null
+  },
+  {
+   "subject": "AstraZeneca",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "atuliflapon",
+   "object_aliases": [],
+   "evidence_id": "APGE-006",
+   "known_issue": null
+  },
+  {
+   "subject": "AstraZeneca",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "benralizumab",
+   "object_aliases": [],
+   "evidence_id": "APGE-010",
+   "known_issue": null
+  },
+  {
+   "subject": "AstraZeneca",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "tezepelumab",
+   "object_aliases": [],
+   "evidence_id": "APGE-010",
+   "known_issue": null
+  },
+  {
+   "subject": "AstraZeneca",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "tozorakimab",
+   "object_aliases": [],
+   "evidence_id": "APGE-010",
+   "known_issue": null
+  },
+  {
+   "subject": "Bellenos Bio",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "BEL512",
+   "object_aliases": [],
+   "evidence_id": "APGE-006",
+   "known_issue": null
+  },
+  {
+   "subject": "Connect Bio",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "rademikibart",
+   "object_aliases": [],
+   "evidence_id": "APGE-006",
+   "known_issue": null
+  },
+  {
+   "subject": "Evommune",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "EVO301",
+   "object_aliases": [],
+   "evidence_id": "APGE-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Evommune",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "EVO756",
+   "object_aliases": [],
+   "evidence_id": "APGE-007",
+   "known_issue": null
+  },
+  {
+   "subject": "GSK",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "EXDENSUR",
+   "object_aliases": [],
+   "evidence_id": "APGE-019",
+   "known_issue": null
+  },
+  {
+   "subject": "GSK",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "NUCALA",
+   "object_aliases": [],
+   "evidence_id": "APGE-015",
+   "known_issue": null
+  },
+  {
+   "subject": "GSK",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "mepolizumab",
+   "object_aliases": [],
+   "evidence_id": "APGE-010",
+   "known_issue": null
+  },
+  {
+   "subject": "Galderma",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "NEMLUVIO",
+   "object_aliases": [],
+   "evidence_id": "APGE-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Genentech",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "XOLAIR",
+   "object_aliases": [],
+   "evidence_id": "APGE-015",
+   "known_issue": null
+  },
+  {
+   "subject": "Generate Bio",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "GB-0895",
+   "object_aliases": [],
+   "evidence_id": "APGE-009",
+   "known_issue": null
+  },
+  {
+   "subject": "Incyte",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "povorcitinib",
+   "object_aliases": [],
+   "evidence_id": "APGE-006",
+   "known_issue": null
+  },
+  {
+   "subject": "InmageneBio",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "IMG-007",
+   "object_aliases": [],
+   "evidence_id": "APGE-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Kymera",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "KT-621",
+   "object_aliases": [],
+   "evidence_id": "APGE-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Kymera Therapeutics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "KT-621",
+   "object_aliases": [],
+   "evidence_id": "APGE-006",
+   "known_issue": null
+  },
+  {
+   "subject": "Kyowa Kirin Co., Ltd.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "rocatinlimab",
+   "object_aliases": [],
+   "evidence_id": "APGE-008",
+   "known_issue": null
+  },
+  {
+   "subject": "LEO Pharma",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "temptokibart",
+   "object_aliases": [],
+   "evidence_id": "APGE-007",
+   "known_issue": null
+  },
+  {
+   "subject": "LEO Pharmaceuticals",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "ADBRY",
+   "object_aliases": [],
+   "evidence_id": "APGE-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Lilly",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "EBGLYSS",
+   "object_aliases": [],
+   "evidence_id": "APGE-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Maruho Co., Ltd.",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "MITCHGA",
+   "object_aliases": [],
+   "evidence_id": "APGE-014",
+   "known_issue": null
+  },
+  {
+   "subject": "NEKTAR",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "rezpegaldesleukin",
+   "object_aliases": [],
+   "evidence_id": "APGE-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Novartis",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "GHZ339",
+   "object_aliases": [],
+   "evidence_id": "APGE-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Novartis",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "XOLAIR",
+   "object_aliases": [],
+   "evidence_id": "APGE-015",
+   "known_issue": null
+  },
+  {
+   "subject": "Pfizer",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "CIBINQO",
+   "object_aliases": [],
+   "evidence_id": "APGE-016",
+   "known_issue": null
+  },
+  {
+   "subject": "Pfizer",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "PF-07275315",
+   "object_aliases": [],
+   "evidence_id": "APGE-006",
+   "known_issue": null
+  },
+  {
+   "subject": "Pfizer",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "PF-08049820",
+   "object_aliases": [],
+   "evidence_id": "APGE-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Regeneron",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "DUPIXENT",
+   "object_aliases": [],
+   "evidence_id": "APGE-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Regeneron",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "itepekimab",
+   "object_aliases": [],
+   "evidence_id": "APGE-010",
+   "known_issue": null
+  },
+  {
+   "subject": "Roche",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "astegolimab",
+   "object_aliases": [],
+   "evidence_id": "APGE-010",
+   "known_issue": null
+  },
+  {
+   "subject": "Samsung",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "zumilokibart",
+   "object_aliases": [],
+   "evidence_id": "APGE-003",
+   "known_issue": null
+  },
+  {
+   "subject": "Samsung Biologics",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "zumilokibart (APG777) drug substance",
+   "object_aliases": [],
+   "evidence_id": "APGE-001",
+   "known_issue": null
+  },
+  {
+   "subject": "Samsung Biologics Co., Ltd.",
+   "subject_aliases": [
+    "Samsung Biologics"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "APG777",
+   "object_aliases": [],
+   "evidence_id": "APGE-004",
+   "known_issue": null
+  },
+  {
+   "subject": "Samsung Biologics Co., Ltd.",
+   "subject_aliases": [
+    "Samsung Biologics"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Samsung Biologics Product",
+   "object_aliases": [],
+   "evidence_id": "APGE-004",
+   "known_issue": "arguably_wrong"
+  },
+  {
+   "subject": "Samsung Biologics Co., Ltd.",
+   "subject_aliases": [
+    "Samsung Biologics"
+   ],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "zumilokibart",
+   "object_aliases": [],
+   "evidence_id": "APGE-004",
+   "known_issue": null
+  },
+  {
+   "subject": "Sanofi",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "Amlitelimab",
+   "object_aliases": [
+    "amlitelimab"
+   ],
+   "evidence_id": "APGE-008",
+   "known_issue": null
+  },
+  {
+   "subject": "Sanofi",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "DUPIXENT",
+   "object_aliases": [],
+   "evidence_id": "APGE-014",
+   "known_issue": null
+  },
+  {
+   "subject": "Sanofi",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "itepekimab",
+   "object_aliases": [],
+   "evidence_id": "APGE-010",
+   "known_issue": null
+  },
+  {
+   "subject": "Sanofi",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "lunsekimig",
+   "object_aliases": [],
+   "evidence_id": "APGE-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Teva",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "CINQAIR",
+   "object_aliases": [],
+   "evidence_id": "APGE-015",
+   "known_issue": null
+  },
+  {
+   "subject": "UCB",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "donzakimig",
+   "object_aliases": [],
+   "evidence_id": "APGE-007",
+   "known_issue": null
+  },
+  {
+   "subject": "UCB",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "galvokimig",
+   "object_aliases": [],
+   "evidence_id": "APGE-007",
+   "known_issue": null
+  },
+  {
+   "subject": "Uniquity",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "solrikitug",
+   "object_aliases": [],
+   "evidence_id": "APGE-006",
+   "known_issue": null
+  },
+  {
+   "subject": "Upstream Bio",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "verekitug",
+   "object_aliases": [],
+   "evidence_id": "APGE-006",
+   "known_issue": null
+  },
+  {
+   "subject": "Verona Pharma",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "OHTUVAYRE",
+   "object_aliases": [],
+   "evidence_id": "APGE-013",
+   "known_issue": null
+  },
+  {
+   "subject": "Winward Bio",
+   "subject_aliases": [],
+   "subject_is_filer": false,
+   "predicate": "offers",
+   "object": "WIN378",
+   "object_aliases": [],
+   "evidence_id": "APGE-006",
+   "known_issue": null
+  },
+  {
+   "subject": "we",
+   "subject_aliases": [],
+   "subject_is_filer": true,
+   "predicate": "offers",
+   "object": "APOGEE THERAPEUTICS",
+   "object_aliases": [],
+   "evidence_id": "APGE-002",
+   "known_issue": null
+  }
+ ]
+}

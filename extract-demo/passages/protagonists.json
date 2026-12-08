@@ -1,0 +1,42 @@
+{
+ "gary-sinyor.txt": {
+  "main_entity": "Gary Sinyor",
+  "aliases": [
+   "Sinyor"
+  ]
+ },
+ "lucasarts.txt": {
+  "main_entity": "LucasArts",
+  "aliases": []
+ },
+ "pareherwenemef.txt": {
+  "main_entity": "Pareherwenemef",
+  "aliases": []
+ },
+ "philip-pendleton-barbour.txt": {
+  "main_entity": "Philip Pendleton Barbour",
+  "aliases": [
+   "Barbour"
+  ]
+ },
+ "ramesses-ii.txt": {
+  "main_entity": "Ramesses II",
+  "aliases": [
+   "II"
+  ]
+ },
+ "sextus-barbour.txt": {
+  "main_entity": "Sextus Barbour",
+  "aliases": [
+   "Barbour"
+  ]
+ },
+ "stiff-upper-lips.txt": {
+  "main_entity": "Stiff Upper Lips",
+  "aliases": []
+ },
+ "the-adventurer-magazine.txt": {
+  "main_entity": "The Adventurer",
+  "aliases": []
+ }
+}

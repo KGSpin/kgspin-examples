@@ -1,0 +1,850 @@
+{
+ "BC-001": {
+  "kind": "sentence",
+  "text": "Aine L. Denari was named Executive Vice President and President – Navico Group and Chief Technology Officer in August 2024."
+ },
+ "BC-002": {
+  "kind": "sentence",
+  "text": "Brenna D. Preisser has served in her role as Executive Vice President and President – Brunswick Boat Group since August 2024."
+ },
+ "BC-003": {
+  "kind": "sentence",
+  "text": "CDF Joint Ventures, LLC, a subsidiary of Wells Fargo and Company, owns the remaining 51 percent."
+ },
+ "BC-004": {
+  "kind": "list row",
+  "text": "Company-branded products include consumables, such as engine oils and lubricants, and are sold under the Mercury, Mercury Precision Parts, Quicksilver and Seachoice brands."
+ },
+ "BC-005": {
+  "kind": "sentence",
+  "text": "David M. Foulkes was named Chief Executive Officer of Brunswick in 2019 and appointed Chairman of the Board of Directors in March 2025."
+ },
+ "BC-006": {
+  "kind": "list row",
+  "text": "In addition to \"Brunswick,\" our primary trademarks include Mercury Marine, Boston Whaler, Lund, and Sea Ray."
+ },
+ "BC-007": {
+  "kind": "sentence",
+  "text": "John G. Buelow was named Executive Vice President and President – Mercury Marine in February 2023."
+ },
+ "BC-008": {
+  "kind": "sentence",
+  "text": "On September 1, 2023, the Company acquired all of the issued and outstanding shares of Fliteboard Pty Ltd (Fliteboard) for $88.3 million net cash consideration."
+ },
+ "BC-009": {
+  "kind": "sentence",
+  "text": "Randall S. Altman was named Brunswick's Senior Vice President and Controller in 2022 and served as Vice President and Controller since June 2019."
+ },
+ "BC-010": {
+  "kind": "sentence",
+  "text": "Ryan M. Gwillim has served as Executive Vice President and Chief Financial Officer of Brunswick since June 2020."
+ },
+ "BC-011": {
+  "kind": "sentence",
+  "text": "The Boat segment also includes Brunswick boat brands based in Europe and Asia-Pacific, which include Quicksilver, Rayglass (including Protector and Legend) and Uttern."
+ },
+ "BC-012": {
+  "kind": "sentence",
+  "text": "The Company recorded $16.6 million of impairment charges during the year ended December 31, 2023, including a $13.0 million impairment of its Navico trade name as a result of declines in forecasted revenues primarily driven by macroeconomic factors and a decline in market conditions and a $3.0 million impairment associated with the decision to no longer go to market under the Garelick trade name."
+ },
+ "BC-013": {
+  "kind": "sentence",
+  "text": "The Company, through its Brunswick Financial Services Corporation (BFS) subsidiary, owns a 49 percent interest in a joint venture, Brunswick Acceptance Company, LLC (BAC)."
+ },
+ "BC-014": {
+  "kind": "list row",
+  "text": "•Bayliner introduced its latest innovation, the all-new C21, which won the Moteur Boat of the Year Award in the under 7-meter category, and the Best of Boats Award in the Best for Beginners category."
+ },
+ "BC-015": {
+  "kind": "sentence",
+  "text": "•Lund Boats unveiled its all-new Heavy Gauge series, a rugged, purpose-built line of aluminum fishing boats engineered to perform in the most demanding conditions."
+ },
+ "INTC-001": {
+  "kind": "sentence",
+  "text": "As of December 27, 2025, we continued to consolidate IMS and held equity interests representing a 68% ownership interest in IMS; and"
+ },
+ "INTC-002": {
+  "kind": "sentence",
+  "text": "As of December 27, 2025, we continued to consolidate Mobileye and held equity interests representing an 80% ownership interest in Mobileye;"
+ },
+ "INTC-003": {
+  "kind": "list row",
+  "text": "As we pursue our strategy to establish Intel Foundry as a major provider of foundry capacity to manufacture semiconductors for others, we face intense competition from well-established competitors such as TSMC, Samsung, Global Foundries, UMC and SMIC."
+ },
+ "INTC-004": {
+  "kind": "sentence",
+  "text": "Before joining Eaton in 2020, she was Senior Vice President, Chief Legal Officer, and Corporate Secretary at Meritor Inc., a manufacturer of powertrain solutions for commercial vehicles, later acquired by Cummins Inc."
+ },
+ "INTC-005": {
+  "kind": "sentence",
+  "text": "David Zinsner has been our Executive Vice President and Chief Financial Officer (CFO) since January 2022."
+ },
+ "INTC-006": {
+  "kind": "list row",
+  "text": "District Court for the Northern District of California alleging that various Intel FPGA and processor products infringe eight patents VLSI acquired from NXP Semiconductors, N.V."
+ },
+ "INTC-007": {
+  "kind": "sentence",
+  "text": "EMIB, which entered high‑volume manufacturing in 2017, supports high‑density 2.5D integration, and we introduced EMIB‑T in 2025, with adoption expected to scale beginning in 2026."
+ },
+ "INTC-008": {
+  "kind": "sentence",
+  "text": "For example, ASML Holding N.V. (ASML) is currently the sole supplier of EUV lithography tools that we are deploying in our Intel 4, Intel 3, Intel 18A and planned future leading-edge manufacturing process nodes."
+ },
+ "INTC-009": {
+  "kind": "sentence",
+  "text": "For example, during 2024, some of our customers experienced instability issues when using Intel Core 13th and 14th Gen desktop processors, which required us to undertake an investigation and deploy corrective actions."
+ },
+ "INTC-010": {
+  "kind": "sentence",
+  "text": "In 2024, we launched the Intel Arc B-Series based on the latest Xe2 GPU architecture, delivering significantly improved performance and power efficiency over our Intel Arc A-Series."
+ },
+ "INTC-011": {
+  "kind": "list row",
+  "text": "In 2025, we introduced Intel vPro Fleet Services, a new remote manageability capability that provides increased resilience and automation, helping minimize downtime and enhance proactive control over PC fleets."
+ },
+ "INTC-012": {
+  "kind": "sentence",
+  "text": "In 2025, we introduced new x86 solutions tailored to client and data center platforms, including our next generation client CPU code named Panther Lake, which is designed to combine improved power efficiency and performance to support next-generation AI-enabled workloads at the edge."
+ },
+ "INTC-013": {
+  "kind": "sentence",
+  "text": "In 2025, we ramped Intel 18A into high-volume production and are seeking to establish it as our first significant node for government and enterprise foundry customers."
+ },
+ "INTC-014": {
+  "kind": "sentence",
+  "text": "In 2025, we released our initial Intel Core Ultra Series 3 processors, the first products to be manufactured using our new Intel 18A process technology."
+ },
+ "INTC-015": {
+  "kind": "sentence",
+  "text": "In January 2026, Mobileye entered into a definitive agreement to acquire Mentee Robotics for an aggregate purchase price of approximately $900 million, subject to customary adjustments and closing conditions."
+ },
+ "INTC-016": {
+  "kind": "list row",
+  "text": "In addition to his work with Intel, Mr. Zinsner serves on the boards of Albertsons Companies Inc., Mobileye Global Inc., and Altera Corporation."
+ },
+ "INTC-017": {
+  "kind": "sentence",
+  "text": "In this capacity, Mr. Zinsner leads Intel’s global finance organization, overseeing finance, accounting and reporting, tax, treasury, internal audit, and investor relations."
+ },
+ "INTC-018": {
+  "kind": "sentence",
+  "text": "Intel Foundry competitors include semiconductor foundries that deliver wafers and packaging technologies from fabrication plants located primarily in Asia. Our primary competitor in leading-edge semiconductor process technology is TSMC, which holds a leading position in manufacturing at scale for the most advanced nodes."
+ },
+ "INTC-019": {
+  "kind": "sentence",
+  "text": "Intel is indemnifying Acer, Amazon Web Services (AWS), Cisco, Dell, HPE, HPI, IBM, Lenovo, and Oracle in connection with Intel CPUs accused of infringing four patents."
+ },
+ "INTC-020": {
+  "kind": "list row",
+  "text": "Intel, Arc, Intel Core, FlexRAN, Gaudi, the Intel logo, Thunderbolt and the Thunderbolt logo, Intel vPro and Xeon are trademarks of Intel Corporation or its subsidiaries."
+ },
+ "INTC-021": {
+  "kind": "list row",
+  "text": "Intersegment revenue was $17.5 billion, up $361 million from 2024, primarily due to higher back-end services revenue and higher wafer volume from our Intel 3, Intel 4 and Intel 18A process nodes, partially offset by lower intersegment samples revenue."
+ },
+ "INTC-022": {
+  "kind": "sentence",
+  "text": "Lip-Bu Tan has been our Chief Executive Officer since March 2025 and serves on the company’s Board of Directors."
+ },
+ "INTC-023": {
+  "kind": "sentence",
+  "text": "Mobileye revenue was $1.7 billion, down $425 million from 2023, as customers tempered purchases to reduce existing inventories of EyeQ® products."
+ },
+ "INTC-024": {
+  "kind": "sentence",
+  "text": "Mr. Chandrasekaran is a member of the Board of Directors of Mobileye Global, Inc."
+ },
+ "INTC-025": {
+  "kind": "list row",
+  "text": "Mr. Tan is the chairman of Walden International, an international venture capital firm he founded in 1987, and the founding managing partner of two other funds, Celesta Capital and Walden Catalyst Ventures."
+ },
+ "INTC-026": {
+  "kind": "sentence",
+  "text": "Mr. Tan previously served as Chief Executive Officer of Cadence Design Systems, a computational software company, from 2009 to December 2021, and as Executive Board Chair at Cadence from December 2021 to May 2023."
+ },
+ "INTC-027": {
+  "kind": "sentence",
+  "text": "Mr. Tan was previously a director of Intel from September 2022 until August 2024."
+ },
+ "INTC-028": {
+  "kind": "sentence",
+  "text": "Mr. Zinsner was previously executive vice president and CFO at Micron Technology, Inc., where he served on the executive leadership team and directed the global finance organization from 2018 to 2022."
+ },
+ "INTC-029": {
+  "kind": "sentence",
+  "text": "Ms. Miller Boise has been our Executive Vice President and Chief Legal Officer since July 2022 and Corporate Secretary since August 2022."
+ },
+ "INTC-030": {
+  "kind": "sentence",
+  "text": "Naga Chandrasekaran has been our Executive Vice President, Chief Technology and Operations Officer, and General Manager of Intel Foundry since September 2025."
+ },
+ "INTC-031": {
+  "kind": "sentence",
+  "text": "Net income (loss) attributable to non-controlling interests is comprised of net income or loss attributable to the non-controlling interests in Mobileye, IMS Nanofabrication, Ireland SCIP and Arizona SCIP, all of which are our majority owned subsidiaries that we consolidate."
+ },
+ "INTC-032": {
+  "kind": "sentence",
+  "text": "On September 12, 2025, we completed the divestiture of 51% of Altera."
+ },
+ "INTC-033": {
+  "kind": "list row",
+  "text": "Other Intel Foundry competitors include GlobalFoundries, UMC and SMIC, which primarily focus on mature process technologies."
+ },
+ "INTC-034": {
+  "kind": "sentence",
+  "text": "Our Ethernet product lines, including Intel Ethernet Controllers & Network Adapters of E800 series and E600 series, support advanced features like RDMA, precision timing, hardware-based security and programmable packet processing for Network Functions Virtualization, storage, HPC and AI workloads."
+ },
+ "INTC-035": {
+  "kind": "sentence",
+  "text": "Our competitors include companies offering platform products, such as AMD and Qualcomm; accelerator products such as GPUs, including those offered by NVIDIA and AMD; other accelerator products such as ASICs, application-specific standard products and FPGAs; memory and storage products; connectivity and networking products; and other semiconductor products."
+ },
+ "INTC-036": {
+  "kind": "sentence",
+  "text": "Our most recent efforts to compete in the accelerator market with our Gaudi AI accelerators was unsuccessful, as a result of which we recognized Gaudi AI accelerator inventory-related charges of $375 million in 2025 and $922 million in 2024."
+ },
+ "INTC-037": {
+  "kind": "sentence",
+  "text": "Philips alleged that certain Intel digital video-capable integrated circuits and associated firmware infringed two of its patents, including integrated circuits and associated firmware incorporated into products sold by Dell Technologies, Inc., HP Inc., Lenovo Group Ltd., and LG Electronics Inc."
+ },
+ "INTC-038": {
+  "kind": "sentence",
+  "text": "Prior to joining Intel, Ms. Miller Boise was Executive Vice President and Chief Legal Officer at Eaton Corp., an intelligent power management company, from January 2020 to July 2022."
+ },
+ "INTC-039": {
+  "kind": "sentence",
+  "text": "The Intel Core Ultra 200V Series leverages our Xe2 GPU architecture, bringing improved efficiency, second-generation ray tracing units and XMX AI acceleration to the premium market for thin and light notebooks."
+ },
+ "INTC-040": {
+  "kind": "sentence",
+  "text": "The Intel Xeon installed base represents a significant portion of global server infrastructure, and this scale, combined with our broader portfolio of accelerators, networking solutions and software, positions Intel Xeon processors as a central category to enable AI and other data-intensive workloads from cloud to edge."
+ },
+ "INTC-041": {
+  "kind": "sentence",
+  "text": "This 2025 decrease was substantially offset by higher 2025 Mobileye revenue, which totaled $1.9 billion, up $240 million from 2024 due to improved customer inventory levels and higher demand for Eye Q® products."
+ },
+ "INTC-042": {
+  "kind": "sentence",
+  "text": "We also compete with Broadcom in the custom ASICs development market."
+ },
+ "INTC-043": {
+  "kind": "sentence",
+  "text": "We also continued development of Foveros Direct, announced in 2025, with hybrid‑bonding support planned on our Intel 18A‑PT process in 2028, aimed at enabling higher interconnect density and lower energy usage."
+ },
+ "INTC-044": {
+  "kind": "sentence",
+  "text": "We also face significant competition from companies that design processors based on the ARM architecture, such as Apple with its M series products, Qualcomm with its Snapdragon products and MediaTek with its Kompanio products."
+ },
+ "INTC-045": {
+  "kind": "sentence",
+  "text": "We appealed the judgment to the Federal Circuit Court of Appeals, including the court's rejection of Intel's claim to have a license from Fortress Investment Group's acquisition of Finjan."
+ },
+ "INTC-046": {
+  "kind": "sentence",
+  "text": "We are also continuing development of Intel 14A, our next-generation node, which has been designed from inception as an offering to external customers."
+ },
+ "INTC-047": {
+  "kind": "sentence",
+  "text": "We are also continuing to develop our next-generation GPU architecture, Jaguar Shores, which is designed to further enhance AI workload capabilities."
+ },
+ "INTC-048": {
+  "kind": "sentence",
+  "text": "We believe AI integration will remain a key differentiator, and we are aiming to address these trends through our latest and future generations of Intel Core Ultra processors designed to enable advanced AI capabilities and high performance."
+ },
+ "INTC-049": {
+  "kind": "sentence",
+  "text": "We continue to drive the transformation from fixed-function networks onto Intel Xeon processors coupled with our FlexCore and FlexRAN™ software."
+ },
+ "INTC-050": {
+  "kind": "list row",
+  "text": "We continued to invest in Foveros, our three‑dimensional die‑stacking technology first introduced in 2019, which has expanded to include Foveros‑B and Foveros‑R, both targeted for high‑volume manufacturing in 2027, as well as Foveros‑S for high‑speed I/O disaggregation."
+ },
+ "INTC-051": {
+  "kind": "sentence",
+  "text": "We sold our NAND memory technology and manufacturing business to SK hynix, which we deconsolidated upon closing the first phase of the transaction on December 29, 2021."
+ },
+ "INTC-052": {
+  "kind": "sentence",
+  "text": "▪3rd Gen. The 3rd Gen Intel Xeon Scalable processors, introduced in 2021, incorporate enhanced security features such as Intel® Software Guard Extensions (SGX) for confidential computing and Intel® Crypto Acceleration for faster encryption."
+ },
+ "INTC-053": {
+  "kind": "sentence",
+  "text": "▪4th Gen. The 4th Gen Intel Xeon Scalable processors, introduced in early 2023, incorporate a multi-die design connected using Embedded Multi-die Interconnect Bridge (EMIB) technology."
+ },
+ "INTC-054": {
+  "kind": "sentence",
+  "text": "▪5th Gen. The 5th Gen Intel Xeon Scalable processors, introduced in late 2023, utilize the same platform as the 4th Gen processors but provide improved overall performance and performance per watt with faster DDR5 memory, larger last-level cache, and faster chip-to-chip communication."
+ },
+ "INTC-055": {
+  "kind": "sentence",
+  "text": "▪Altera, which was previously a wholly-owned subsidiary, was deconsolidated from our Consolidated Financial Statements effective September 12, 2025 following the closing of our sale of 51% of Altera's issued and outstanding common stock."
+ },
+ "INTC-056": {
+  "kind": "list row",
+  "text": "▪Discrete GPUs: In 2025, as part of our revised AI strategy to develop successive generations of inference-optimized GPUs on a targeted annual cadence featuring enhanced bandwidth and memory to meet enterprise needs, we announced our development of Crescent Island, our first GPU to be built on the advanced Xe3P architecture."
+ },
+ "INTC-057": {
+  "kind": "sentence",
+  "text": "▪Intel Xeon 6. Introduced in 2024 with higher core counts, these latest generation processors are designed to excel in both performance and efficiency to meet the evolving demands of modern data centers."
+ },
+ "INTC-058": {
+  "kind": "sentence",
+  "text": "▪Series 1. The Intel Core Ultra Series 1 products, manufactured using our Intel 4 process, introduced the first AI PCs to the market in 2023."
+ },
+ "INTC-059": {
+  "kind": "sentence",
+  "text": "▪Series 2. Our first Intel Core Ultra Series 2 products, the 200V Series, were brought to market in 2024."
+ },
+ "BWA-001": {
+  "kind": "table row",
+  "text": "Amy B. Kulikowski (49)\nVice President, Chief Accounting Officer of the Company (2024)\n•Cooper-Standard Holdings Inc., Vice President, Chief Accounting Officer (2022 – 2024)"
+ },
+ "BWA-002": {
+  "kind": "table row",
+  "text": "Amy B. Kulikowski (49)\nVice President, Chief Accounting Officer of the Company (2024)\n•Cooper-Standard Holdings Inc., Vice President, Chief Accounting Officer (2022 – 2024)\n•Cooper-Standard Holdings Inc., Vice President, Global Internal Audit and Compliance (2021 – 2022)\n•BorgWarner Inc., Assistant Controller, Delphi Accounting and Integration (2020 – 2021)"
+ },
+ "BWA-003": {
+  "kind": "table row",
+  "text": "Craig D. Aaron (48)\nExecutive Vice President and Chief Financial Officer of the Company (2024)"
+ },
+ "BWA-004": {
+  "kind": "sentence",
+  "text": "During the year ended December 31, 2024, the Company recorded merger and acquisition expense, net of $2 million, primarily due to professional fees associated with specific acquisition initiatives, mostly offset by a gain of $6 million related to the revision of its expected earn-out-related to the Drivetek acquisition."
+ },
+ "BWA-005": {
+  "kind": "sentence",
+  "text": "During the years ended December 31, 2025, 2024 and 2023, the Company’s revenue from eProducts, which include all products utilized on or for electric vehicles (“EVs”) plus those same products and components that are included in hybrid powertrains whose underlying technologies are adaptable or applicable to those used in or for EVs, was approximately $2.6 billion, $2.3 billion and $2.0 billion, respectively, or 18%, 17% and 14% of its total revenue, respectively, and the Company’s revenue from Foundational products, which include all products utilized on internal combustion engines plus those same products and components that are also included in hybrid powertrains, was approximately $11.7 billion, $11.8 billion and $12.2 billion, respectively, or 82%, 83% and 86% of its total revenue, respectively."
+ },
+ "BWA-006": {
+  "kind": "table row",
+  "text": "Henk Vanthournout (52)\nVice President of the Company and President and General Manager, Battery & Charging Systems (2024)"
+ },
+ "BWA-007": {
+  "kind": "sentence",
+  "text": "In connection with the spin-off, we entered into a separation and distribution agreement and related agreements with PHINIA to govern the spin-off and the relationship between the two companies following the completion of the spin-off."
+ },
+ "BWA-008": {
+  "kind": "table row",
+  "text": "Isabelle McKenzie (56)\nVice President of the Company and President and General Manager, Drivetrain & Morse Systems (2024)"
+ },
+ "BWA-009": {
+  "kind": "sentence",
+  "text": "On March 1, 2023, the Company completed its acquisition of 100% of the electric vehicle solution, smart grid and smart energy businesses (“SSE”) of Hubei Surpass Sun Electric, pursuant to an Equity Transfer Agreement."
+ },
+ "BWA-010": {
+  "kind": "table row",
+  "text": "Paul A. Farrell (59)\nExecutive Vice President and Chief Strategy Officer of the Company (2022)"
+ },
+ "BWA-011": {
+  "kind": "table row",
+  "text": "Paul A. Farrell (59)\nExecutive Vice President and Chief Strategy Officer of the Company (2022)\n•Vice President and Chief Strategy Officer of the Company (2020 – 2021)\n•Delphi Technologies PLC, Senior Vice President Strategy, Sales and Corporate Development (2020)"
+ },
+ "BWA-012": {
+  "kind": "sentence",
+  "text": "Sales of turbochargers for light vehicles represented approximately 21%, 21% and 22% of the Company’s net sales for the years ended December 31, 2025, 2024 and 2023, respectively."
+ },
+ "BWA-013": {
+  "kind": "table row",
+  "text": "Stefan Demmerle (61)\nVice President of the Company and President and General Manager, PowerDrive Systems (2015)"
+ },
+ "BWA-014": {
+  "kind": "table row",
+  "text": "Tania Wingfield (59)\nExecutive Vice President, Chief Human Resources Officer of the Company (2022)"
+ },
+ "BWA-015": {
+  "kind": "sentence",
+  "text": "The Company’s major non-OEM competitors are Robert Bosch GmbH, Denso Corporation, Garrett Motion, Hitachi, Ltd., Magna Powertrain (an operating unit of Magna International Inc.), Valeo, Schaeffler Group and Contemporary Amperex Technology Co., Limited."
+ },
+ "BWA-016": {
+  "kind": "table row",
+  "text": "Tonit M. Calaway (58)\nExecutive Vice President, Chief Administrative Officer, General Counsel and Secretary of the Company (2020)"
+ },
+ "BWA-017": {
+  "kind": "table row",
+  "text": "Tonit M. Calaway (58)\nExecutive Vice President, Chief Administrative Officer, General Counsel and Secretary of the Company (2020)\n•Executive Vice President, Chief Legal Officer and Secretary of the Company (2018 – 2020)\n•Air Products & Chemicals, Inc., Member of Board of Directors (2022 – Present)"
+ },
+ "BWA-018": {
+  "kind": "table row",
+  "text": "Tonit M. Calaway (58)\nExecutive Vice President, Chief Administrative Officer, General Counsel and Secretary of the Company (2020)\n•Executive Vice President, Chief Legal Officer and Secretary of the Company (2018 – 2020)\n•Air Products & Chemicals, Inc., Member of Board of Directors (2022 – Present)\n•W.P. Carey Inc., Member of Board of Directors     (2020 – Present)"
+ },
+ "BWA-019": {
+  "kind": "table row",
+  "text": "Volker Weng (55)\nVice President of the Company and President and General Manager, Turbos & Thermal Technologies (2024)"
+ },
+ "FENC-001": {
+  "kind": "sentence",
+  "text": "Executive Employment Agreement between Fennec Pharmaceuticals, Inc. and Jeffrey S. Hackman, dated August 5, 2024*"
+ },
+ "FENC-002": {
+  "kind": "sentence",
+  "text": "Executive Employment Agreement dated May 3, 2010 by and between Fennec Pharmaceuticals Inc. and Rostislav Raykov*"
+ },
+ "FENC-003": {
+  "kind": "sentence",
+  "text": "Executive Employment Agreement dated November 12, 2015 by and between Fennec Pharmaceuticals Inc. and Robert Andrade*"
+ },
+ "FENC-004": {
+  "kind": "sentence",
+  "text": "Fennec is a commercial stage specialty pharmaceutical company dedicated to preventing cisplatin-induced ototoxicity (“CIO”), a serious and often irreversible side effect of cancer treatment, with one FDA approved and European Commission approved product, PEDMARK® in the U.S. and PEDMARQSI®, which is the branded name for PEDMARK® outside of the U.S. (collectively, “PEDMARK”), developed to reduce the risk of ototoxicity associated with cisplatin in pediatric patients one month of age and older with localized, non-metastatic solid tumors."
+ },
+ "FENC-005": {
+  "kind": "list row",
+  "text": "Fennec, together with its wholly owned subsidiaries Oxiquant, Inc. and Fennec Pharmaceuticals, Inc., both Delaware corporations, Cadherin Biomedical Inc., a Canadian corporation, and Fennec Pharmaceuticals (EU) Limited, an Ireland company (“Fennec Limited”), collectively referred to herein as the “Company,” is a biopharmaceutical company with one FDA approved product developed to reduce the risk of ototoxicity associated with cisplatin in pediatric patients one month of age and older with localized, non-metastatic solid tumors."
+ },
+ "FENC-006": {
+  "kind": "list row",
+  "text": "Further, we have established Fennec HEARS®, a comprehensive single source program designed to connect PEDMARK® patients to both patient financial and product access support."
+ },
+ "FENC-007": {
+  "kind": "sentence",
+  "text": "In the event of termination of Mr. Andrade’s (Chief Financial Officer) employment with the Company other than for cause, the Company will be obligated to pay him a one-time severance payment equal to nine months of salary which is equivalent to $362."
+ },
+ "FENC-008": {
+  "kind": "sentence",
+  "text": "In the event of termination of Mr. Hackman's (Chief Executive Officer) employment with the Company other than for cause, the Company will be obligated to pay him a one-time severance payment equal to twelve months of salary (currently $586)."
+ },
+ "FENC-009": {
+  "kind": "sentence",
+  "text": "On March 16, 2026, Fennec announced that it has entered into an agreement with Cipla Limited and Cipla USA, Inc. to settle the litigation between them regarding Cipla’s application to FDA for approval to market a generic version of Fennec’s PEDMARK® (sodium thiosulfate injection) product."
+ },
+ "FENC-010": {
+  "kind": "sentence",
+  "text": "Our strategy depends in part on the efforts of third party development partners to obtain regulatory approvals and commercialize PEDMARK® outside the United States, including Norgine Pharma UK Limited (“Norgine”) in Europe and Inpharmus (formerly TRPharm İlaç Sanayi Ticaret A.Ş. and TRPharm FZ-LLC) (“Inpharmus”) in Turkey and Gulf Cooperation Council (“GCC”) countries."
+ },
+ "FENC-011": {
+  "kind": "sentence",
+  "text": "The Company has four wholly owned subsidiaries: Oxiquant, Inc. and Fennec Pharmaceuticals, Inc., both Delaware corporations, Cadherin Biomedical Inc., a Canadian corporation, and Fennec Pharmaceuticals (EU) Limited, an Ireland company (“Fennec Limited”)."
+ },
+ "FENC-012": {
+  "kind": "list row",
+  "text": "These include: D-methionine, an amino acid that has been shown to protect against hearing loss in experimental settings but was demonstrated to be inferior to PEDMARK® in comparative studies; SPI-3005, an oral agent primarily being developed by Sound Pharmaceuticals for noise and age-related hearing loss but in early Phase II trials for chemotherapy related hearing loss, which mimics glutathione peroxidase and induces the intracellular induction of glutathione; N-acetylcysteine and amifostine, which have shown effectiveness (but less than PEDMARK®) in experimental systems; and Vitamin E, salicylate and tiopronin, which have all demonstrated moderate activity in rat models to protect against cisplatin-induced ototoxicity, but no clinical trials"
+ },
+ "FENC-013": {
+  "kind": "sentence",
+  "text": "This is an exclusive licensing agreement under which Norgine will commercialize PEDMARQSI® in Europe, Australia and New Zealand."
+ },
+ "FENC-014": {
+  "kind": "sentence",
+  "text": "We, the undersigned directors and officers of Fennec Pharmaceuticals Inc., do hereby constitute and appoint Jeffrey Hackman, as our true and lawful attorney-in-fact and agent with power of substitution, to do any and all acts and things in our name and behalf in our capacities as directors and officers and to execute any and all instruments for us and in our names in the capacities indicated below, which such attorney-in-fact and agent may deem necessary or advisable to enable said corporation to comply with the Securities Exchange Act of 1934, as amended, and any rules, regulations and requirements of the Securities and Exchange Commission, in connection with this Annual Report on Form 10-K, including specifically but without limitation, power and authority to sign for us or any of us in our names in the capacities indicated below, any and all amendments hereto; and we do hereby ratify and confirm all that said attorney-in-fact and agent, shall do or cause to be done by virtue hereof."
+ },
+ "FENC-015": {
+  "kind": "sentence",
+  "text": "have been completed, and DB-020, a clinical stage candidate completed a Phase1b trial by Decibel Therapeutics with future development unclear."
+ },
+ "WDAY-001": {
+  "kind": "sentence",
+  "text": "/s/ Zane Rowe\nZane Rowe\nChief Financial Officer (Principal Financial Officer)"
+ },
+ "WDAY-002": {
+  "kind": "sentence",
+  "text": "As of January 31, 2026, our Co-Founder, CEO, and Chair of our Board of Directors, Aneel Bhusri, together with his affiliates, held voting rights with respect to approximately 8 million shares of Class B common stock and 0.4 million shares of Class A common stock."
+ },
+ "WDAY-003": {
+  "kind": "sentence",
+  "text": "During fiscal 2026, we expanded our AI capabilities through the acquisitions of FlowiseAI, Inc. (“Flowise”), a low-code platform that makes it easy to build AI agents; Paradox, Inc. (“Paradox”), a candidate experience agent that uses conversational AI to simplify every step of the job application journey; Sana Labs AB (“Sana”), a leading AI company building the next generation of enterprise knowledge tools; and Pipedream, Inc. (“Pipedream”), a leading integration platform for AI agents."
+ },
+ "WDAY-004": {
+  "kind": "list row",
+  "text": "For example, in fiscal 2026, we introduced Flex Credits, a new subscription-based flexible pricing model for certain AI solutions and platform capabilities, designed to make AI use simple, flexible, and scalable for our customers."
+ },
+ "WDAY-005": {
+  "kind": "sentence",
+  "text": "For example, we developed Career Hub which helps our employees share skills and interests and receive relevant connections, curated learning content, and recommended jobs to help them on their career journeys."
+ },
+ "WDAY-006": {
+  "kind": "sentence",
+  "text": "In March 2024, we acquired all outstanding stock of HiredScore, Inc."
+ },
+ "WDAY-007": {
+  "kind": "sentence",
+  "text": "In October 2024, we acquired all outstanding stock of Evisort Inc."
+ },
+ "WDAY-008": {
+  "kind": "list row",
+  "text": "In addition, Mr. Bhusri has the ability to significantly influence the management and affairs of our company as a result of his position as a member of our Board of Directors and an officer of Workday."
+ },
+ "WDAY-009": {
+  "kind": "sentence",
+  "text": "In addition, because we use Workday’s financial management application, any problems that we experience with financial reporting and compliance could be negatively perceived by prospective or current customers and negatively impact demand for our applications."
+ },
+ "WDAY-010": {
+  "kind": "sentence",
+  "text": "In fiscal 2026, Workday also introduced a new Deployment Agent for Workday GO to help customers get up and running quickly and Workday GO Global Payroll to help customers pay workers worldwide."
+ },
+ "WDAY-011": {
+  "kind": "sentence",
+  "text": "In fiscal 2026, Workday introduced Workday Sana, the AI experience platform for enterprise knowledge, agents, and automation across the Workday ecosystem and beyond."
+ },
+ "WDAY-012": {
+  "kind": "list row",
+  "text": "In fiscal 2026, we also announced Workday Data Cloud, a new data service based on an open architecture and industry standards, such as Apache Iceberg, designed to enable organizations to gain greater strategic value from their HCM and finance data by connecting to their existing analytics platforms and operational systems with bidirectional, zero-copy access."
+ },
+ "WDAY-013": {
+  "kind": "sentence",
+  "text": "In fiscal 2026, we announced Workday Build, a new open developer platform that will give customers and our partners the ability to create and share AI-powered solutions directly on the Workday platform."
+ },
+ "WDAY-014": {
+  "kind": "sentence",
+  "text": "Mr. Bhusri succeeds Carl Eschenbach, who ceased to serve as CEO and resigned as a member of Workday’s Board of Directors effective on the same date."
+ },
+ "WDAY-015": {
+  "kind": "list row",
+  "text": "Our primary competitors are Oracle and SAP, well-established providers of financial management and HCM applications, which have long-standing relationships with customers and partners."
+ },
+ "WDAY-016": {
+  "kind": "list row",
+  "text": "These vendors include, without limitation, Anaplan, Inc.; ADP; Coupa Software Inc.; Dayforce, Inc.; Microsoft; NetSuite; ServiceNow, Inc.; and UKG Inc."
+ },
+ "WDAY-017": {
+  "kind": "list row",
+  "text": "These vendors include, without limitation: Anaplan, Inc., ADP, Coupa Software Inc., Dayforce, Inc., Microsoft, ServiceNow, Inc., and UKG Inc."
+ },
+ "WDAY-018": {
+  "kind": "list row",
+  "text": "We are helping organizations manage their total workforce in one seamless experience on Workday through our solutions, including Workday Adaptive Planning, Workday Wellness, Workday Peakon Employee Voice, Workday VNDLY, and Workday HCM."
+ },
+ "WDAY-019": {
+  "kind": "sentence",
+  "text": "We currently compete with large, well-established, enterprise software vendors, such as Oracle Corporation (“Oracle”) and SAP SE (“SAP”)."
+ },
+ "WDAY-020": {
+  "kind": "sentence",
+  "text": "With Workday Extend, customers can build custom applications that can accommodate their unique industry business needs, complete with the same experience, security model, and reliability of the native applications offered by Workday."
+ },
+ "WDAY-021": {
+  "kind": "sentence",
+  "text": "Workday Build will feature Workday Flowise Agent Builder, a low-code tool designed to simplify building, deploying, and managing custom AI agents within Workday that is expected to be available to early adopter customers in fiscal 2027."
+ },
+ "WDAY-022": {
+  "kind": "sentence",
+  "text": "Workday offers Workday GO, a simple and scalable HCM and finance solution designed and priced for the specific needs of medium-sized organizations."
+ },
+ "WDAY-023": {
+  "kind": "list row",
+  "text": "Workday, the Workday logo, Flowise, Paradox, Sana, Pipedream, Adaptive Planning, Peakon, VNDLY, HiredScore, Conversational ATS, VIBE, and Evisort are trademarks of Workday, Inc., which may be registered in the U.S. and elsewhere."
+ },
+ "WDAY-024": {
+  "kind": "sentence",
+  "text": "Workday’s AI-powered talent acquisition solutions, including HiredScore AI for Recruiting, Candidate Experience Agent, and Paradox Conversational Applicant Tracking System, help streamline the recruiting and hiring process."
+ },
+ "AXON-001": {
+  "kind": "sentence",
+  "text": "After we acquired Dedrone on October 1, 2024, Airspace amended its complaint and added us as a defendant."
+ },
+ "AXON-002": {
+  "kind": "list row",
+  "text": "Axon Air, Axon Evidence, Axon Fusus, Dedrone, Draft One, TASER, TASER Bolt, TASER Pulse, and StrikeLight are trademarks of Axon Enterprise, Inc., some of which are registered in the U.S. and other countries."
+ },
+ "AXON-003": {
+  "kind": "sentence",
+  "text": "Despite the Federal Trade Commission’s (“FTC”) dismissal of its administrative enforcement complaint against us without consent decree or other condition in October 2023, other parties continue to allege that our May 2018 acquisition of an insolvent body camera competitor, Vievu LLC, was anticompetitive."
+ },
+ "AXON-004": {
+  "kind": "sentence",
+  "text": "Executive Employment Agreement by and between Axon Enterprise, Inc. and Brittany Bagley (incorporated by reference to Exhibit 10.1 to the Quarterly Report on Form 10-Q, filed November 9, 2022)"
+ },
+ "AXON-005": {
+  "kind": "sentence",
+  "text": "Executive Employment Agreement by and between Axon Enterprise, Inc. and Cameron Brooks, dated April 12, 2024"
+ },
+ "AXON-006": {
+  "kind": "sentence",
+  "text": "Executive Employment Agreement by and between Axon Enterprise, Inc. and Jeffrey C. Kunins, dated September 23, 2019 (incorporated by reference to Exhibit 10.16 to the Annual Report on Form 10-K, filed February 28, 2020)"
+ },
+ "AXON-007": {
+  "kind": "sentence",
+  "text": "Executive Employment Agreement by and between Axon Enterprise, Inc. and Joshua M. Isner (incorporated by reference to Exhibit 10.3 to the Current Report on Form 8-K, filed June 4, 2019)"
+ },
+ "AXON-008": {
+  "kind": "sentence",
+  "text": "Furthermore, our acquisition of Carbyne, a provider of cloud-native emergency communications platforms that combine NG911 call-handling, location and multimedia capabilities with AI and rich data integrations, extends our offerings more deeply into the core call-handling layer of the NG911 workflow."
+ },
+ "AXON-009": {
+  "kind": "sentence",
+  "text": "In general, the Company sells its integrated hardware products and services together in a single transaction."
+ },
+ "AXON-010": {
+  "kind": "sentence",
+  "text": "On January 31, 2024, we acquired the remaining 79.7% equity interests in Fusus, LLC (“Fusus”) for incremental consideration transferred of approximately $241.3 million."
+ },
+ "AXON-011": {
+  "kind": "sentence",
+  "text": "On October 1, 2025, we acquired the remaining 99.2% interest in Invictus Apps, Inc."
+ },
+ "AXON-012": {
+  "kind": "sentence",
+  "text": "Our competition in this area includes Flock Safety, Genetec (AutoVu), Jenoptik, Motorola Solutions (including its Vigilant and fixed LPR solutions), Neology (including its PIPS Technology business), NDI Recognition Systems, PlateSmart Technologies, and Rekor Systems."
+ },
+ "AXON-013": {
+  "kind": "list row",
+  "text": "Our competition in this space includes Adaptive VR, Apex Officer, Hologate, InVeris Training Solutions, Laser Shot, MILO, OperatorXR, Street Smarts VR, Ti Training Corp, V-Armed, VirTra and Wrap Technologies, among others."
+ },
+ "AXON-014": {
+  "kind": "sentence",
+  "text": "Our competition in this space includes Auterion Ltd., BRINC Drones’ LiveOps, Flock Safety’s Aerodome, Motorola Solutions’ CAPE, Paladin Drones’ Watchtower, Versaterm’s DroneSense, and Votix, LLC."
+ },
+ "AXON-015": {
+  "kind": "sentence",
+  "text": "Our competition in this space includes CentralSquare Technologies (Vertex NG911 Call Handling), Hexagon AB (call-handling capabilities within its public safety platforms such as I/CAD and OnCall), Intrado Life & Safety (including its VIPER and Power 911 offerings), Motorola Solutions (including its VESTA 9-1-1, its other NG911 call-handling solutions and its Rave 911 suite), RapidSOS, Versaterm, and Zetron (MAX Call Taking), among other providers of NG911 call-handling, data and analytics platforms."
+ },
+ "AXON-016": {
+  "kind": "list row",
+  "text": "Our competition includes 10-8 Video Systems, 365Labs, Applied Concepts, Axis Communications, Coreforce, Digital Ally, Duress, Genetec, Getac, HALOS Body Cameras, Hikvision, Hytera, Insight LPR, IONODES, i-PRO, Kustom Signals, LensLock, Motorola Solutions, Tait Communications, Oracle, PatrolEyes, Pinnacle Response, Pro-Vision, Recoda, Reveal Media, Safe Fleet, Versaterm, Wireless CCTV, Wolfcom Enterprises, Wrap Technologies and Zepcam."
+ },
+ "AXON-017": {
+  "kind": "sentence",
+  "text": "Our indoor tactical drone hardware platform, Sky-Hero, competes with several companies in the space, including BRINC, Cleo Robotics, Darkhive, DJI, Indoor Robotics, XTEND, FLIR and Flock Safety (through its acquisition of Uniform Sierra Aerospace)."
+ },
+ "AXON-018": {
+  "kind": "list row",
+  "text": "Our offerings include Axon Evidence, Draft One, Axon Records, Axon Standards, Axon Fusus, and Axon Assistant, among others."
+ },
+ "AXON-019": {
+  "kind": "sentence",
+  "text": "Our success depends upon the continued service of our key management personnel, including Patrick Smith, our Chief Executive Officer."
+ },
+ "AXON-020": {
+  "kind": "sentence",
+  "text": "Patents for older technologies, such as those first introduced in our TASER M26 CED and TASER X26 CED, have expired or will expire due to statutory limits on patent terms."
+ },
+ "AXON-021": {
+  "kind": "sentence",
+  "text": "Personal Sensors increased $80.1 million, which was primarily driven by the continued adoption of our newest body camera, AB4, and higher warranty revenue from more devices in the field."
+ },
+ "AXON-022": {
+  "kind": "sentence",
+  "text": "Product categories within personal sensors include Axon Body cameras and accessories."
+ },
+ "AXON-023": {
+  "kind": "sentence",
+  "text": "The Company derives revenue from two primary sources: software-as-a-service (SaaS) offerings and the sale of devices, accessories, and related extended warranties across the Company’s product portfolio."
+ },
+ "AXON-024": {
+  "kind": "list row",
+  "text": "The change in operating assets and liabilities includes $505.6 million of receivables and contract assets primarily driven by increased sales and the timing of invoicing and cash collections, $204.9 million of inventory and accounts payable primarily driven by advanced raw material purchases for Axon Body 4 and TASER 10 CEDs to support future sales, third party product costs and future interest payments on our Senior Notes, $264.6 million of prepaid expenses and other assets primarily driven by supplier prepayments, receivables for income tax, and commissions as bookings continue to grow, and $83.5 million of deferred revenue."
+ },
+ "AXON-025": {
+  "kind": "sentence",
+  "text": "To a lesser extent, the Company also recognizes revenue from training, professional services and other services ancillary to the Company’s core offerings."
+ },
+ "AXON-026": {
+  "kind": "sentence",
+  "text": "We also purchase raw materials for TASER 10 CEDs from a limited number of suppliers, some of which may be subject to market price fluctuations that we may be unable to pass through to our customers."
+ },
+ "AXON-027": {
+  "kind": "sentence",
+  "text": "We are currently named as a defendant in three such lawsuits in which the plaintiffs allege either wrongful death or personal injury in situations in which a TASER CED was used by law enforcement officers in connection with arrests or training."
+ },
+ "AXON-028": {
+  "kind": "sentence",
+  "text": "We have identified more than 50 software providers, including 365Labs, Beacon Software Solutions, Caliber Public Safety (parent, Harris Computer Systems), Central Square Technologies, CivicEye, Coreforce, Core Technology Corporation, CSI Technology Group, EForce Software, Executive Information Services, Hexagon, LawSoft, Mark43, Motorola Solutions, Niche Technology, Oracle, Saab, SmartCop, Sopra Steria, Southern Software, Sun Ridge Systems, Tyler Technologies and Versaterm."
+ },
+ "AXON-029": {
+  "kind": "list row",
+  "text": "Within it, Dedrone competes with Advanced Protection Systems, Anduril, ApolloShield, ARTSys360, Aselsan, Belgian Advanced Technology Systems, Big Bang Boom Solutions, Bligther Surveillance Systems, BlueHalo, BSS Holland, CACI, Cerbair, Chess Dynamics, DEFSYS, Department 13, D-Fend, DroneDefence, Droneshield, Dynamite Global Strategies, DZYNE Technologies, EDGE, EdgeSource, Elbit Systems, ELT Group, ESG, Fortem Technologies, FN Herstal, General Atomics, Gradiant, Guardion, Havelsan, Hensoldt, Hertz New Technologies, IEC Infrared Systems, Indra, L3 Harris, Leidos, Leonardo DRS, LiveLink Aerospace, Lockheed Martin, Marduk, MBDA, MC2 Technologies, Meteksan Savunma, Metis, MSI Defense Systems, MyDefence, Northrop Grumman, NSO Group, Openworks, QinetiQ, Raytheon, Regulus, Rheinmetall, SAAB, SAIC, SAMI Advanced Electronics, Securiton, Sensofusion, Sentrycs, Sentry View Systems, Skycope, Skylock, Skysafe, SNC, Sopra Steria, SRC, Teledyne FLIR, Terma, Thales, TRD Systems, UAVOS, Unifly, Vector Solutions, Vigilant Drone Defense, Vorpal, Whitefox Defense, and Zen Technologies, among others."
+ },
+ "AXON-030": {
+  "kind": "sentence",
+  "text": "•Failure to comply with federal, state, or local regulations applicable to our firearm product, the TASER 10 CED, could result in governmental actions or litigation, potentially harming our business prospects, operating results and financial condition."
+ },
+ "AXON-031": {
+  "kind": "sentence",
+  "text": "•Platform Solutions: Platform Solutions include Axon Fleet in-car video systems, fixed cameras, drone and counter-drone technology, virtual reality (“VR”) training hardware, and other devices that support operational awareness."
+ },
+ "AXON-032": {
+  "kind": "sentence",
+  "text": "•Real-time Operations: Our real-time operations capabilities, which include Axon Respond, integrates location data, signal alerts and video feeds to provide a complete picture of evolving situations as they occur."
+ },
+ "ARES-001": {
+  "kind": "list row",
+  "text": "(1)As of December 31, 2025, AUM amounts include vehicles managed by Ivy Hill Asset Management, L.P., a wholly owned portfolio company of ARCC and an SEC-registered investment adviser (“IHAM”)."
+ },
+ "ARES-002": {
+  "kind": "sentence",
+  "text": "(4)The senior notes were issued by Ares Finance Co. II LLC, an indirect subsidiary of the Company, at 99.77% of the face amount with interest paid semi-annually."
+ },
+ "ARES-003": {
+  "kind": "sentence",
+  "text": "(5)The senior notes were issued by Ares Finance Co. IV LLC, an indirect subsidiary of the Company, at 97.78% of the face amount with interest paid semi-annually."
+ },
+ "ARES-004": {
+  "kind": "sentence",
+  "text": "(7)The subordinated notes were issued by Ares Finance Co. III LLC, an indirect subsidiary of the Company with interest paid semi-annually at a fixed rate of 4.125%."
+ },
+ "ARES-005": {
+  "kind": "sentence",
+  "text": "AIFMD II imposes a range of requirements on AIFMs which may increase the cost of doing business for AM Lux and Ares’ non-EEA AIFMs (including AMUKL) to the extent they market funds in the EEA and potentially disadvantages our funds as investors in private companies located in EEA member states compared to non-AIF/AIFM competitors that may not be subject to such requirements."
+ },
+ "ARES-006": {
+  "kind": "sentence",
+  "text": "ARES MANAGEMENT CORPORATION\nDated: February 25, 2026\nBy:\n/s/ Michael J Arougheti\nName:\nMichael J Arougheti\nTitle:\nCo-Founder & Chief Executive Officer"
+ },
+ "ARES-007": {
+  "kind": "sentence",
+  "text": "Ares Management Corporation (“AMC”) is a holding company and through subsidiaries is the general partner of the Ares Operating Group entity and operates and controls the business and affairs of the Ares Operating Group."
+ },
+ "ARES-008": {
+  "kind": "sentence",
+  "text": "Ares Management GP LLC and Ares Voting LLC are both wholly owned by Ares Partners Holdco LLC."
+ },
+ "ARES-009": {
+  "kind": "sentence",
+  "text": "As we have a significant number of public pension plans that are investors in our funds, these rules could impose significant economic sanctions on our businesses if we or one of the other persons covered by the rules make any such contribution or payment, whether or not material or with an intent to secure an investment from a public pension plan."
+ },
+ "ARES-010": {
+  "kind": "sentence",
+  "text": "Base management fees from our open-ended core infrastructure fund, our diversified non-traded REIT and our U.S. open-ended industrial real estate fund, driven by additional capital raised"
+ },
+ "ARES-011": {
+  "kind": "sentence",
+  "text": "Because these requirements are primarily designed to protect policyholders, regulatory authorities often have wide discretion in applying restrictions and regulations, which may indirectly affect Aspida, Aspida Life, Aspida Re and other parts of our business that operate within or offer products or services to insurance industry."
+ },
+ "ARES-012": {
+  "kind": "sentence",
+  "text": "During the year ended December 31, 2023, the Company recorded a non-cash impairment charge of $78.7 million primarily related to the value of client relationships from the acquisition of Landmark Partners, LLC (the “Landmark Acquisition”)."
+ },
+ "ARES-013": {
+  "kind": "sentence",
+  "text": "For example, in connection with the acquisition of Walton Street Capital Mexico S. de R.L. de C.V. and certain of its affiliates (“WSM”) (the “WSM Acquisition”) in 2024, we expanded our real estate capabilities into Mexico."
+ },
+ "ARES-014": {
+  "kind": "sentence",
+  "text": "In January 2026, our wholly owned subsidiary, Ares Wealth Management Solutions, LLC, was consolidated with and into AMCM."
+ },
+ "ARES-015": {
+  "kind": "sentence",
+  "text": "In Luxembourg, Ares Management Luxembourg (“AM Lux”) is subject to authorization and regulation by the Commission de Surveillance du Secteur Financier (“CSSF”)."
+ },
+ "ARES-016": {
+  "kind": "sentence",
+  "text": "In addition to our expansive relationships with institutional investors, we have further diversified our investor base through our publicly-traded vehicles and through our wealth distribution platform, AWMS."
+ },
+ "ARES-017": {
+  "kind": "sentence",
+  "text": "In addition, incentive fees from our closed-end sports, media and entertainment fund were recognized as fee related performance revenues in 2025 as this fund converted from having a finite term to a perpetual capital vehicle in 2025."
+ },
+ "ARES-018": {
+  "kind": "sentence",
+  "text": "It also includes funds managed by Ivy Hill Asset Management, L.P., a wholly owned portfolio company of Ares Capital Corporation (NASDAQ: ARCC) (“ARCC”) and an SEC-registered investment adviser;"
+ },
+ "ARES-019": {
+  "kind": "sentence",
+  "text": "Marq Logistics represents the brand of our vertically-integrated global logistics real estate platform that we use to manage our portfolio of logistics properties."
+ },
+ "ARES-020": {
+  "kind": "sentence",
+  "text": "Mr. Antony P. Ressler, a Holdco Member, is the only Class I director and will continue to be a Class I director until his ownership of our common stock decreases below certain specified thresholds."
+ },
+ "ARES-021": {
+  "kind": "sentence",
+  "text": "On March 1, 2025, we completed the acquisition of the international business of GLP Capital Partners Limited and certain of its affiliates, excluding its operations in Greater China (“GCP International”), and existing capital commitments to certain managed funds (such acquisition of GCP International and the capital commitments, the “GCP Acquisition”)."
+ },
+ "ARES-022": {
+  "kind": "sentence",
+  "text": "Primary areas of focus for our U.S. direct lending teams include our publicly-traded business development company (“BDC”), ARCC, our non-traded BDC, Ares Strategic Income Fund (“ASIF”) and a number of U.S."
+ },
+ "ARES-023": {
+  "kind": "sentence",
+  "text": "The Company, indirectly through its wholly owned subsidiary, Ares Holdco LLC, is the general partner of the Ares Operating Group entity."
+ },
+ "ARES-024": {
+  "kind": "sentence",
+  "text": "The capital markets services that our Capital Solutions Group and AMCM provide serve as one of our sources of revenue."
+ },
+ "ARES-025": {
+  "kind": "sentence",
+  "text": "The increase in Part I Fees were primarily attributable to ASIF, our open-ended European direct lending fund, our open-ended core infrastructure fund and CADC driven by increase in net investment income from their growing portfolio of investments."
+ },
+ "ARES-026": {
+  "kind": "sentence",
+  "text": "Through our registered broker-dealer subsidiary, Ares Management Capital Markets LLC (“AMCM”), AWMS facilitates the product development, distribution, marketing and client management activities for investment offerings in the global wealth management channel."
+ },
+ "ARES-027": {
+  "kind": "sentence",
+  "text": "◦Within our alternative credit funds, Pathfinder I and Pathfinder II generated carried interest allocation of $62.6 million and $39.1 million, respectively, driven by market appreciation of certain investments and net investment income during the period"
+ },
+ "ARES-028": {
+  "kind": "list row",
+  "text": "◦Within our direct lending funds, ACE V, PCS II, ACE IV, ACE VI and Ares Private Credit Solutions, L.P. (“PCS I”) generated carried interest allocation of $153.2 million, $131.1 million, $57.0 million, $54.5 million and $22.9 million, respectively, driven by net investment income during the period"
+ },
+ "ARES-029": {
+  "kind": "sentence",
+  "text": "◦Within our opportunistic credit funds, ASOF II generated carried interest allocation of $177.3 million, driven by improved operating performance metrics from portfolio companies that operate in the services and retail industries"
+ },
+ "APGE-001": {
+  "kind": "sentence",
+  "text": "(“Samsung Biologics”), pursuant to which Samsung Biologics will manufacture and supply the Company with zumilokibart (APG777) drug substance (the “Samsung Biologics Product”) for clinical development and commercial sale, if approved."
+ },
+ "APGE-002": {
+  "kind": "sentence",
+  "text": "As of January 31, 2025, we own a U.S. trademark registration for the Apogee logo and the mark APOGEE THERAPEUTICS for research and development services of new pharmaceutical products."
+ },
+ "APGE-003": {
+  "kind": "sentence",
+  "text": "In February 2026, the Company entered into a separate PSA with Samsung that would provide for the commercial manufacture of zumilokibart drug substance should the program eventually receive regulatory approval."
+ },
+ "APGE-004": {
+  "kind": "sentence",
+  "text": "In March 2025, we entered into a Master Services Agreement (the “Samsung Biologics MSA”), made effective as of February 28, 2025, with Samsung Biologics Co., Ltd. (“Samsung Biologics”), pursuant to which Samsung Biologics will manufacture and supply us with zumilokibart (APG777) drug substance (the “Samsung Biologics Product”) for clinical development and commercial sale, if approved."
+ },
+ "APGE-005": {
+  "kind": "sentence",
+  "text": "Our pipeline comprises multiple antibody programs being developed initially for the treatment of I&I indications as monotherapies and combinations, including zumilokibart (APG777), APG279 (zumilokibart + APG990), APG273 (zumilokibart + APG333), and APG808 (each, a “program” or “product candidate”)."
+ },
+ "APGE-006": {
+  "kind": "sentence",
+  "text": "Phase 2: Lunsekimig, a IL-13/TSLP nanobody, by Sanofi, PF-07275315, an anti-IL-4/IL-13/TSLP multispecific, by Pfizer, amlitelimab, an anti-OX40L mAb, by Sanofi, verekitug, an anti-TSLPR mAb, by Upstream Bio, rocatinlimab, an anti-OX40 mAb, by Amgen, BEL512, an anti-IL-13/TSLP bispecific, by Bellenos Bio, WIN378, an anti-TSLP mAb, by Winward Bio, solrikitug, a anti-TSLP mAb, by Uniquity, KT-621, an oral STAT6 degrader, by Kymera Therapeutics, rademikibart, an anti-IL-4Rα mAb, by Connect Bio, atuliflapon, an oral FLAP inhibitor, by AstraZeneca, povorcitinib, an oral JAK1 inhibitor, by Incyte."
+ },
+ "APGE-007": {
+  "kind": "sentence",
+  "text": "Phase 2: rezpegaldesleukin, an anti-IL-2, by NEKTAR; temptokibart, an anti-IL-22R, by LEO Pharma; KT-621, an oral STAT6 degrader, by Kymera; GHZ339, an anti-IL-13/IL-18, by Novartis; EVO756, an MRGPRX2 inhibitor, by Evommune; PF-08049820, a STAT6 inhibitor, by Pfizer; lunsekimig, an anti-IL-13/TSLP nanobody, by Sanofi; IMG-007, an anti-OX40, by InmageneBio; and galvokimig an anti-IL-13/IL-17AF, by UCB; EVO301, an anti-IL-18 fusion protein, by Evommune; camoteskimab, an anti-IL-18, by Apollo; donzakimig, an anti-IL-13/IL-22, by UCB."
+ },
+ "APGE-008": {
+  "kind": "sentence",
+  "text": "Phase 3: Amlitelimab, an OX40L mAb, by Sanofi; and rocatinlimab, a T-cell rebalancing mAb that targets the OX40 receptor, by Kyowa Kirin Co., Ltd.; and"
+ },
+ "APGE-009": {
+  "kind": "sentence",
+  "text": "Phase 3: GB-0895, a TSLP mAb, by Generate Bio; and"
+ },
+ "APGE-010": {
+  "kind": "sentence",
+  "text": "Phase 3: mepolizumab, an anti-IL-5 mAb from GSK; itepekimab, an anti-IL-33 mAb from Sanofi/Regeneron; tozorakimab, an anti-IL-33 mAb from AstraZeneca; benralizumab, an anti-IL-5R mAb, from AstraZeneca; tezepelumab, a anti-TSLP mAb from AstraZeneca/Amgen; and astegolimab, an anti-ST2 mAb from Roche."
+ },
+ "APGE-011": {
+  "kind": "sentence",
+  "text": "The consolidated financial statements prior to the Reorganization include the accounts of Apogee Therapeutics, LLC and its wholly-owned subsidiary, Apogee Biologics, Inc."
+ },
+ "APGE-012": {
+  "kind": "sentence",
+  "text": "The consolidated financial statements subsequent to the Reorganization include the accounts of Apogee Therapeutics, Inc. and its wholly-owned subsidiaries, Apogee Therapeutics Securities Corporation, formed as a Massachusetts security corporation in September 2024, and Apogee Biologics, Inc. until December 31, 2024, when Apogee Biologics, Inc. merged with and into Apogee Therapeutics, Inc. with Apogee Therapeutics, Inc. surviving the merger."
+ },
+ "APGE-013": {
+  "kind": "sentence",
+  "text": "There are several approved products for COPD, including DUPIXENT, NUCALA and OHTUVAYRE (ensifentrine), a PDE3/PDE4 inhibitor from Verona Pharma."
+ },
+ "APGE-014": {
+  "kind": "sentence",
+  "text": "There are several approved products for moderate-to-severe AD, such as dupilumab, an IL-4Rα mAb marketed as DUPIXENT by Sanofi/Regeneron, lebrikizumab, an IL-13 mAb marketed as EBGLYSS by Lilly, tralokinumab-ldrm, an IL-13 mAb marketed as ADBRY by LEO Pharmaceuticals, and nemolizumab, an anti-IL-31Rα mAb marketed as NEMLUVIO in the U.S. and the European Union (“EU”) by Galderma and MITCHGA in Japan by Maruho Co., Ltd."
+ },
+ "APGE-015": {
+  "kind": "sentence",
+  "text": "There are several approved products for the treatment of asthma, including dupilumab, an IL-4Rα mAb marketed as DUPIXENT by Sanofi/Regeneron, omalizumab, an anti-IgE mAb marketed as XOLAIR by Genentech/Novartis, mepolizumab, an anti-IL-5 mAb marketed as NUCALA by GSK, reslizumab, an anti-IL-5 mAb marketed as CINQAIR by Teva, benralizumab, an anti-IL-5Rα mAb marketed as FASENRA by AstraZeneca,"
+ },
+ "APGE-016": {
+  "kind": "sentence",
+  "text": "There are several approved treatments that target JAK1 and/or JAK2 to treat AD, including abrocitinib, marketed as CIBINQO by Pfizer, and upadacitinib, marketed as RINVOQ by AbbVie."
+ },
+ "APGE-017": {
+  "kind": "sentence",
+  "text": "We are developing zumilokibart and APG333 together as APG273, a potential quarterly or less frequently dosed co-formulation for the treatment of asthma and COPD."
+ },
+ "APGE-018": {
+  "kind": "list row",
+  "text": "We are developing zumilokibart and APG990 together as APG279, a potential first-in-class coformulation for the treatment of AD by combining deep and sustained inhibition of Type 2 inflammation via zumilokibart’s inhibition of IL-13 with broader inhibition of Type 1-3 inflammation through APG990’s inhibition of OX40L."
+ },
+ "APGE-019": {
+  "kind": "sentence",
+  "text": "tezepelumab, an anti-TSLP mAb marketed as TEZSPIRE by Amgen/AstraZeneca, and depemokimab, an anti-IL-5 mAb marketed as EXDENSUR by GSK."
+ }
+}

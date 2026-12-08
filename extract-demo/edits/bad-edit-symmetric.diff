@@ -1,0 +1,10 @@
+--- twowiki-sr.v6.3.48.yaml
++++ twowiki-sr.v6.3.48.yaml
+@@ -1281,6 +1281,7 @@
+     negation: []
+     model_label: child of
+   spouse_of:
++    symmetric: false
+     definition: When a person is a spouse of another person, it means they are married
+       to each other.
+     subject_types:

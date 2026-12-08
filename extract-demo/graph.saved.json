@@ -1,0 +1,3124 @@
+{
+ "format": "deterministic-extract-demo-graph/1",
+ "content_sha256": "c50e25e27d1aa556319ac14e8da7979cadb2cc6fe206d2e9fb35e52cfacdea9e",
+ "bundle_sha256": "8bc156abe20d053e1481bbe02ef6016ebf42e3eaaf9acfbc6e672122d65a3387",
+ "bundle_label": "native-6.3.48",
+ "engine": {
+  "package": "kgspin-core",
+  "version": "0.3.0",
+  "commit": null
+ },
+ "flows": [
+  "discovery_deep",
+  "fan_out_deep"
+ ],
+ "flow_sha256": {
+  "discovery_deep": [
+   "d94ad8a25e20e052"
+  ],
+  "fan_out_deep": [
+   "db0324408821d4bf"
+  ]
+ },
+ "passages": [
+  {
+   "name": "gary-sinyor.txt",
+   "chars": 1149,
+   "sha256": "48eae232a2155cd220dedbb215f9dea46e92a5cbe0bd24134196f9011b14ee7a",
+   "subject": {
+    "main_entity": "Gary Sinyor",
+    "aliases": [
+     "Sinyor"
+    ],
+    "mode": "title"
+   }
+  },
+  {
+   "name": "lucasarts.txt",
+   "chars": 1344,
+   "sha256": "dce49056c823c168286a11b9a09d3094a05923b494414b9c841d2749c257dfe1",
+   "subject": {
+    "main_entity": "LucasArts",
+    "aliases": [],
+    "mode": "title"
+   }
+  },
+  {
+   "name": "pareherwenemef.txt",
+   "chars": 181,
+   "sha256": "deff71372c9b6413af6e0df3c8c2e63d1ef575f3f4b3ca75e729d16bfe7c48bf",
+   "subject": {
+    "main_entity": "Pareherwenemef",
+    "aliases": [],
+    "mode": "title"
+   }
+  },
+  {
+   "name": "philip-pendleton-barbour.txt",
+   "chars": 1253,
+   "sha256": "baea559833a78f450ed1ea19cd45e17a7c6fe208407e06b15a71470c062e139c",
+   "subject": {
+    "main_entity": "Philip Pendleton Barbour",
+    "aliases": [
+     "Barbour"
+    ],
+    "mode": "title"
+   }
+  },
+  {
+   "name": "ramesses-ii.txt",
+   "chars": 1831,
+   "sha256": "545f3b7b911e762ffe3144e6ec355a0bef1f1baf55d109a939442c9012ec99f7",
+   "subject": {
+    "main_entity": "Ramesses II",
+    "aliases": [],
+    "mode": "title"
+   }
+  },
+  {
+   "name": "sextus-barbour.txt",
+   "chars": 319,
+   "sha256": "2649ea07f2da7120ff54064e3b3df697e0eba5217eb625afebd8524f82a42614",
+   "subject": {
+    "main_entity": "Sextus Barbour",
+    "aliases": [
+     "Barbour"
+    ],
+    "mode": "title"
+   }
+  },
+  {
+   "name": "stiff-upper-lips.txt",
+   "chars": 671,
+   "sha256": "db893e57430d377c301e9e01503e0fe09bac073a14dd2b6f761fbd8e24e63863",
+   "subject": {
+    "main_entity": "Stiff Upper Lips",
+    "aliases": [],
+    "mode": "title"
+   }
+  },
+  {
+   "name": "the-adventurer-magazine.txt",
+   "chars": 557,
+   "sha256": "a3763efa2a9453765b8bbed7ebe8965b634ce501b68cd2cfdf94863c4472e731",
+   "subject": {
+    "main_entity": "The Adventurer",
+    "aliases": [],
+    "mode": "title"
+   }
+  }
+ ],
+ "entities": [
+  {
+   "passage": "gary-sinyor.txt",
+   "name": "arts theatre",
+   "surface": "Arts Theatre",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "discovery_deep"
+   ]
+  },
+  {
+   "passage": "gary-sinyor.txt",
+   "name": "england",
+   "surface": "England",
+   "types": [
+    "NATIONALITY_WORD"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "gary-sinyor.txt",
+   "name": "gary sinyor",
+   "surface": "Gary Sinyor",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "gary-sinyor.txt",
+   "name": "leon the pig farmer",
+   "surface": "Leon the Pig Farmer",
+   "types": [
+    "WORK_OF_ART"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "gary-sinyor.txt",
+   "name": "london",
+   "surface": "London",
+   "types": [
+    "GPE"
+   ],
+   "flows": [
+    "discovery_deep"
+   ]
+  },
+  {
+   "passage": "gary-sinyor.txt",
+   "name": "london critics circle",
+   "surface": "London Critics' Circle",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "gary-sinyor.txt",
+   "name": "manchester",
+   "surface": "Manchester",
+   "types": [
+    "GPE"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "gary-sinyor.txt",
+   "name": "national film and television school",
+   "surface": "National Film and Television School",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "gary-sinyor.txt",
+   "name": "notmoses",
+   "surface": "NotMoses",
+   "types": [
+    "WORK_OF_ART"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "gary-sinyor.txt",
+   "name": "the unkindest cut",
+   "surface": "The Unkindest Cut",
+   "types": [
+    "WORK_OF_ART"
+   ],
+   "flows": [
+    "discovery_deep"
+   ]
+  },
+  {
+   "passage": "gary-sinyor.txt",
+   "name": "the unseen",
+   "surface": "The Unseen",
+   "types": [
+    "WORK_OF_ART"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "lucasarts.txt",
+   "name": "george lucas",
+   "surface": "George Lucas",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "lucasarts.txt",
+   "name": "lucas",
+   "surface": "Lucas",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "lucasarts.txt",
+   "name": "lucasarts",
+   "surface": "LucasArts",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "lucasarts.txt",
+   "name": "lucasfilm",
+   "surface": "Lucasfilm",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "lucasarts.txt",
+   "name": "lucasfilm games",
+   "surface": "Lucasfilm Games",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "pareherwenemef.txt",
+   "name": "pareherwenemef",
+   "surface": "Pareherwenemef",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "pareherwenemef.txt",
+   "name": "pharaoh ramesses ii",
+   "surface": "Pharaoh Ramesses II",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "pareherwenemef.txt",
+   "name": "queen nefertari",
+   "surface": "Queen Nefertari",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "name": "andrew jackson",
+   "surface": "Andrew Jackson",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "name": "college of william mary",
+   "surface": "College of William & Mary",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "name": "congress",
+   "surface": "Congress",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "name": "court",
+   "surface": "Court",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "name": "democratic republican party",
+   "surface": "Democratic-Republican Party",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "name": "gordonsville",
+   "surface": "Gordonsville",
+   "types": [
+    "GPE"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "name": "philip pendleton barbour",
+   "surface": "Philip Pendleton Barbour",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "name": "supreme court",
+   "surface": "Supreme Court",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "name": "supreme court of the united states",
+   "surface": "Supreme Court of the United States",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "discovery_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "name": "united states district court for the eastern district of virginia",
+   "surface": "United States District Court for the Eastern District of Virginia",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "name": "united states house of representatives",
+   "surface": "United States House of Representatives",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "discovery_deep"
+   ]
+  },
+  {
+   "passage": "ramesses-ii.txt",
+   "name": "egypt",
+   "surface": "Egypt",
+   "types": [
+    "NATIONALITY_WORD"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "ramesses-ii.txt",
+   "name": "egyptian",
+   "surface": "Egyptian",
+   "types": [
+    "NATIONALITY_WORD"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "ramesses-ii.txt",
+   "name": "egyptologists",
+   "surface": "Egyptologists",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "ramesses-ii.txt",
+   "name": "new kingdom",
+   "surface": "New Kingdom",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "ramesses-ii.txt",
+   "name": "nineteenth dynasty of egypt",
+   "surface": "Nineteenth Dynasty of Egypt",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "ramesses-ii.txt",
+   "name": "ramesses ii",
+   "surface": "Ramesses II",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "ramesses-ii.txt",
+   "name": "ramesses the great",
+   "surface": "Ramesses the Great",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "sextus-barbour.txt",
+   "name": "american",
+   "surface": "American",
+   "types": [
+    "NATIONALITY_WORD"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "sextus-barbour.txt",
+   "name": "barbour political family",
+   "surface": "Barbour political family",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "discovery_deep"
+   ]
+  },
+  {
+   "passage": "sextus-barbour.txt",
+   "name": "dr sextus barbour",
+   "surface": "Dr. Sextus Barbour",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "sextus-barbour.txt",
+   "name": "philip pendleton barbour",
+   "surface": "Philip Pendleton Barbour",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep"
+   ]
+  },
+  {
+   "passage": "sextus-barbour.txt",
+   "name": "sextus barbour",
+   "surface": "Sextus Barbour",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep"
+   ]
+  },
+  {
+   "passage": "sextus-barbour.txt",
+   "name": "united states supreme court",
+   "surface": "United States Supreme Court",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "discovery_deep"
+   ]
+  },
+  {
+   "passage": "stiff-upper-lips.txt",
+   "name": "brian glover",
+   "surface": "Brian Glover",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "stiff-upper-lips.txt",
+   "name": "british",
+   "surface": "British",
+   "types": [
+    "NATIONALITY_WORD"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "stiff-upper-lips.txt",
+   "name": "gary sinyor",
+   "surface": "Gary Sinyor",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "stiff-upper-lips.txt",
+   "name": "georgina cates",
+   "surface": "Georgina Cates",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "stiff-upper-lips.txt",
+   "name": "merchant ivory",
+   "surface": "Merchant-Ivory",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "stiff-upper-lips.txt",
+   "name": "peter ustinov",
+   "surface": "Peter Ustinov",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "stiff-upper-lips.txt",
+   "name": "prunella scales",
+   "surface": "Prunella Scales",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "stiff-upper-lips.txt",
+   "name": "robert portal",
+   "surface": "Robert Portal",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "stiff-upper-lips.txt",
+   "name": "samuel west",
+   "surface": "Samuel West",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "stiff-upper-lips.txt",
+   "name": "sean pertwee",
+   "surface": "Sean Pertwee",
+   "types": [
+    "INDIVIDUAL_PERSON"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "stiff-upper-lips.txt",
+   "name": "stiff upper lips",
+   "surface": "Stiff Upper Lips",
+   "types": [
+    "WORK_OF_ART"
+   ],
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "id": "36bc8b340e",
+   "passage": "gary-sinyor.txt",
+   "subject": "arts theatre",
+   "predicate": "based_in",
+   "object": "london",
+   "sentence": "His first play NotMoses opened in London's West End in March 2016 at the Arts Theatre.",
+   "span": {
+    "char_start": 947,
+    "char_end": 1033,
+    "surface_start": 34,
+    "surface_end": 85
+   },
+   "flows": [
+    "discovery_deep"
+   ],
+   "confidence": 0.62,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.62
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.372,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.62,
+      "weight": 0.6,
+      "mass": 0.372
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "347ef68850119dcd",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "347ef68850119dcd"
+  },
+  {
+   "id": "b404ee1986",
+   "passage": "gary-sinyor.txt",
+   "subject": "gary sinyor",
+   "predicate": "born_in",
+   "object": "manchester",
+   "sentence": "Gary Sinyor (born Manchester, England, 1962) is an award-winning film director, producer, and writer.",
+   "span": {
+    "char_start": 0,
+    "char_end": 101,
+    "surface_start": 0,
+    "surface_end": 28
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.9928,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9928
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5957,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9928,
+      "weight": 0.6,
+      "mass": 0.5957
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "f45412b27a332f56",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "f45412b27a332f56"
+  },
+  {
+   "id": "5549e1c652",
+   "passage": "gary-sinyor.txt",
+   "subject": "gary sinyor",
+   "predicate": "educated_at",
+   "object": "national film and television school",
+   "sentence": "Sinyor was raised in a Sephardic Jewish upbringing, before going on to the National Film and Television School.",
+   "span": {
+    "char_start": 102,
+    "char_end": 213,
+    "surface_start": 75,
+    "surface_end": 110
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.9747,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9747
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5848,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9747,
+      "weight": 0.6,
+      "mass": 0.5848
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "7745bfa43c6afa77",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "7745bfa43c6afa77"
+  },
+  {
+   "id": "93ab73a35e",
+   "passage": "gary-sinyor.txt",
+   "subject": "gary sinyor",
+   "predicate": "has_nationality",
+   "object": "england",
+   "sentence": "Gary Sinyor (born Manchester, England, 1962) is an award-winning film director, producer, and writer.",
+   "span": {
+    "char_start": 0,
+    "char_end": 101,
+    "surface_start": 0,
+    "surface_end": 37
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.9607,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9607
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5764,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9607,
+      "weight": 0.6,
+      "mass": 0.5764
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "0a7499b4040f1a6d",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "0a7499b4040f1a6d"
+  },
+  {
+   "id": "3f36c002f8",
+   "passage": "gary-sinyor.txt",
+   "subject": "gary sinyor",
+   "predicate": "member_of",
+   "object": "london critics circle",
+   "sentence": "As the co-writer, co-producer, and co-director of \"Leon the Pig Farmer\" he shared the FIPRESCI International Critics' Prize at the 1992 Venice Film Festival, the Chaplin Award for the best first feature from the 1992 Edinburgh International Film Festival, the 1994 Best Newcomer award from the London",
+   "span": {
+    "char_start": 214,
+    "char_end": 514,
+    "surface_start": null,
+    "surface_end": null
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.723,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.723
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.4338,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.723,
+      "weight": 0.6,
+      "mass": 0.4338
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "aa20f807b8dca742",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "aa20f807b8dca742"
+  },
+  {
+   "id": "82f11da9f0",
+   "passage": "gary-sinyor.txt",
+   "subject": "leon the pig farmer",
+   "predicate": "directed_by",
+   "object": "gary sinyor",
+   "sentence": "The 2002 DVD release of \"Leon the Pig Farmer\" also included Sinyor's writing debut \"The Unkindest Cut\", which had been nominated for a BAFTA as Best Short Film in 1989.",
+   "span": {
+    "char_start": 778,
+    "char_end": 946,
+    "surface_start": 25,
+    "surface_end": 44
+   },
+   "flows": [
+    "discovery_deep"
+   ],
+   "confidence": 0.5118,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.5118
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.3071,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.5118,
+      "weight": 0.6,
+      "mass": 0.3071
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "c32542a6284b2535",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "c32542a6284b2535"
+  },
+  {
+   "id": "4e87d51b4d",
+   "passage": "gary-sinyor.txt",
+   "subject": "leon the pig farmer",
+   "predicate": "produced_by",
+   "object": "gary sinyor",
+   "sentence": "As the co-writer, co-producer, and co-director of \"Leon the Pig Farmer\" he shared the FIPRESCI International Critics' Prize at the 1992 Venice Film Festival, the Chaplin Award for the best first feature from the 1992 Edinburgh International Film Festival, the 1994 Best Newcomer award from the London",
+   "span": {
+    "char_start": 214,
+    "char_end": 514,
+    "surface_start": 51,
+    "surface_end": 70
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.6018,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.6018
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.3611,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.6018,
+      "weight": 0.6,
+      "mass": 0.3611
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "00b770899ce7fda7",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "00b770899ce7fda7"
+  },
+  {
+   "id": "7eb26f8f62",
+   "passage": "gary-sinyor.txt",
+   "subject": "notmoses",
+   "predicate": "created_by",
+   "object": "gary sinyor",
+   "sentence": "His first play NotMoses opened in London's West End in March 2016 at the Arts Theatre.",
+   "span": {
+    "char_start": 947,
+    "char_end": 1033,
+    "surface_start": 15,
+    "surface_end": 23
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.8778,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.8778
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5267,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.8778,
+      "weight": 0.6,
+      "mass": 0.5267
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "aa55cd2653b32dfc",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "aa55cd2653b32dfc"
+  },
+  {
+   "id": "876bd98b25",
+   "passage": "gary-sinyor.txt",
+   "subject": "the unkindest cut",
+   "predicate": "created_by",
+   "object": "gary sinyor",
+   "sentence": "The 2002 DVD release of \"Leon the Pig Farmer\" also included Sinyor's writing debut \"The Unkindest Cut\", which had been nominated for a BAFTA as Best Short Film in 1989.",
+   "span": {
+    "char_start": 778,
+    "char_end": 946,
+    "surface_start": 84,
+    "surface_end": 101
+   },
+   "flows": [
+    "discovery_deep"
+   ],
+   "confidence": 0.9263,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9263
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5558,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9263,
+      "weight": 0.6,
+      "mass": 0.5558
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "9fabcf9ee334447a",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "9fabcf9ee334447a"
+  },
+  {
+   "id": "c3cba0c823",
+   "passage": "gary-sinyor.txt",
+   "subject": "the unseen",
+   "predicate": "created_by",
+   "object": "gary sinyor",
+   "sentence": "In 2017 he wrote, directed and produced a psychological thriller \"The Unseen\".",
+   "span": {
+    "char_start": 1034,
+    "char_end": 1112,
+    "surface_start": 66,
+    "surface_end": 76
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.8799,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.8799
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5279,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.8799,
+      "weight": 0.6,
+      "mass": 0.5279
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "86eaaf2e0ad0cf6c",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "86eaaf2e0ad0cf6c"
+  },
+  {
+   "id": "6b78974c2f",
+   "passage": "lucasarts.txt",
+   "subject": "george lucas",
+   "predicate": "employed_by",
+   "object": "lucasfilm",
+   "sentence": "It was founded in May 1982 by George Lucas as Lucasfilm Games, the video game development group of his film company, Lucasfilm.",
+   "span": {
+    "char_start": 317,
+    "char_end": 444,
+    "surface_start": 30,
+    "surface_end": 55
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.6303,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.6303
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.3782,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.6303,
+      "weight": 0.6,
+      "mass": 0.3782
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "8e843465bf98fa5c",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "8e843465bf98fa5c"
+  },
+  {
+   "id": "740cd13f7b",
+   "passage": "lucasarts.txt",
+   "subject": "lucas",
+   "predicate": "employed_by",
+   "object": "lucasarts",
+   "sentence": "Lucas initially served as the company's chairman.",
+   "span": {
+    "char_start": 445,
+    "char_end": 494,
+    "surface_start": 0,
+    "surface_end": 5
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.9183,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9183
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.551,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9183,
+      "weight": 0.6,
+      "mass": 0.551
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "30ecda5e3c107d91",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "30ecda5e3c107d91"
+  },
+  {
+   "id": "5ffb7f1f79",
+   "passage": "lucasarts.txt",
+   "subject": "lucasarts",
+   "predicate": "founded_by",
+   "object": "lucas",
+   "sentence": "During a 1990 reorganization of Lucas companies, the Lucasfilm Games division was renamed LucasArts.",
+   "span": {
+    "char_start": 495,
+    "char_end": 595,
+    "surface_start": 32,
+    "surface_end": 99
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.8927,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.8927
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5356,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.8927,
+      "weight": 0.6,
+      "mass": 0.5356
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "7d69fc66d2766adc",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "7d69fc66d2766adc"
+  },
+  {
+   "id": "b5a8b5072c",
+   "passage": "lucasarts.txt",
+   "subject": "lucasfilm",
+   "predicate": "founded_by",
+   "object": "george lucas",
+   "sentence": "It was founded in May 1982 by George Lucas as Lucasfilm Games, the video game development group of his film company, Lucasfilm.",
+   "span": {
+    "char_start": 317,
+    "char_end": 444,
+    "surface_start": 30,
+    "surface_end": 55
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.8986,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.8986
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5391,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.8986,
+      "weight": 0.6,
+      "mass": 0.5391
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "010177cbd77b7143",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "010177cbd77b7143"
+  },
+  {
+   "id": "b7cf39564d",
+   "passage": "lucasarts.txt",
+   "subject": "lucasfilm games",
+   "predicate": "founded_by",
+   "object": "george lucas",
+   "sentence": "It was founded in May 1982 by George Lucas as Lucasfilm Games, the video game development group of his film company, Lucasfilm.",
+   "span": {
+    "char_start": 317,
+    "char_end": 444,
+    "surface_start": 30,
+    "surface_end": 61
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.9373,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9373
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5624,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9373,
+      "weight": 0.6,
+      "mass": 0.5624
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "3dc436d026b5830b",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "3dc436d026b5830b"
+  },
+  {
+   "id": "107b6026fc",
+   "passage": "lucasarts.txt",
+   "subject": "lucasfilm games",
+   "predicate": "founded_by",
+   "object": "lucas",
+   "sentence": "During a 1990 reorganization of Lucas companies, the Lucasfilm Games division was renamed LucasArts.",
+   "span": {
+    "char_start": 495,
+    "char_end": 595,
+    "surface_start": 32,
+    "surface_end": 68
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.5174,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.5174
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.3105,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.5174,
+      "weight": 0.6,
+      "mass": 0.3105
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "b3e275b7ed827307",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "b3e275b7ed827307"
+  },
+  {
+   "id": "6967327275",
+   "passage": "pareherwenemef.txt",
+   "subject": "pareherwenemef",
+   "predicate": "child_of",
+   "object": "pharaoh ramesses ii",
+   "sentence": "Pareherwenemef (Pre-hir-wonmef, Prehirwenemef, Rehirwenemef) was an ancient Egyptian prince of the 19th dynasty, the third son of Pharaoh Ramesses II, the second by Queen Nefertari.",
+   "span": {
+    "char_start": 0,
+    "char_end": 181,
+    "surface_start": 0,
+    "surface_end": 149
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.9672,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9672
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5803,
+     "floor": 0.05,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9672,
+      "weight": 0.6,
+      "mass": 0.5803
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "74201832ddcc41f6",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "74201832ddcc41f6"
+  },
+  {
+   "id": "d31b467a91",
+   "passage": "pareherwenemef.txt",
+   "subject": "pareherwenemef",
+   "predicate": "child_of",
+   "object": "queen nefertari",
+   "sentence": "Pareherwenemef (Pre-hir-wonmef, Prehirwenemef, Rehirwenemef) was an ancient Egyptian prince of the 19th dynasty, the third son of Pharaoh Ramesses II, the second by Queen Nefertari.",
+   "span": {
+    "char_start": 0,
+    "char_end": 181,
+    "surface_start": 0,
+    "surface_end": 180
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.4327,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.4327
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.2596,
+     "floor": 0.05,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.4327,
+      "weight": 0.6,
+      "mass": 0.2596
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "d9b442f574683432",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "d9b442f574683432"
+  },
+  {
+   "id": "92492be90a",
+   "passage": "pareherwenemef.txt",
+   "subject": "pareherwenemef",
+   "predicate": "spouse_of",
+   "object": "queen nefertari",
+   "sentence": "Pareherwenemef (Pre-hir-wonmef, Prehirwenemef, Rehirwenemef) was an ancient Egyptian prince of the 19th dynasty, the third son of Pharaoh Ramesses II, the second by Queen Nefertari.",
+   "span": {
+    "char_start": 0,
+    "char_end": 181,
+    "surface_start": 0,
+    "surface_end": 180
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.6209,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.6209
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.3726,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.6209,
+      "weight": 0.6,
+      "mass": 0.3726
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "a29f8204bbd3fdd2",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "a29f8204bbd3fdd2"
+  },
+  {
+   "id": "e836fc38b6",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "andrew jackson",
+   "predicate": "member_of",
+   "object": "congress",
+   "sentence": "Barbour returned to Congress in 1827 as an ally of Andrew Jackson.",
+   "span": {
+    "char_start": 725,
+    "char_end": 791,
+    "surface_start": 20,
+    "surface_end": 65
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.8609,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.8609
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5166,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.8609,
+      "weight": 0.6,
+      "mass": 0.5166
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "363b1f309adf3967",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "363b1f309adf3967"
+  },
+  {
+   "id": "74a44a956e",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "congress",
+   "predicate": "founded_by",
+   "object": "andrew jackson",
+   "sentence": "Barbour returned to Congress in 1827 as an ally of Andrew Jackson.",
+   "span": {
+    "char_start": 725,
+    "char_end": 791,
+    "surface_start": 20,
+    "surface_end": 65
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.3842,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.3842
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.2305,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.3842,
+      "weight": 0.6,
+      "mass": 0.2305
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "5e2b2f5e05da9bef",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "5e2b2f5e05da9bef"
+  },
+  {
+   "id": "ba37d23c8f",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "congress",
+   "predicate": "founded_by",
+   "object": "philip pendleton barbour",
+   "sentence": "Barbour returned to Congress in 1827 as an ally of Andrew Jackson.",
+   "span": {
+    "char_start": 725,
+    "char_end": 791,
+    "surface_start": 20,
+    "surface_end": 28
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.3988,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.3988
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.2393,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.3988,
+      "weight": 0.6,
+      "mass": 0.2393
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "802a4c34fe8ef2bf",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "802a4c34fe8ef2bf"
+  },
+  {
+   "id": "c53428139b",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "born_in",
+   "object": "gordonsville",
+   "sentence": "Born in Gordonsville, Virginia, Barbour established a legal career in Gordonsville after studying at the College of William & Mary.",
+   "span": {
+    "char_start": 250,
+    "char_end": 381,
+    "surface_start": 8,
+    "surface_end": 20
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.9801,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9801
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.588,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9801,
+      "weight": 0.6,
+      "mass": 0.588
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "8c487ab391faff60",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "8c487ab391faff60"
+  },
+  {
+   "id": "edf2d121fe",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "educated_at",
+   "object": "college of william mary",
+   "sentence": "Born in Gordonsville, Virginia, Barbour established a legal career in Gordonsville after studying at the College of William & Mary.",
+   "span": {
+    "char_start": 250,
+    "char_end": 381,
+    "surface_start": 101,
+    "surface_end": 130
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.9858,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9858
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5915,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9858,
+      "weight": 0.6,
+      "mass": 0.5915
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "a2336f43b0bdae39",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "a2336f43b0bdae39"
+  },
+  {
+   "id": "694a4779cf",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "employed_by",
+   "object": "court",
+   "sentence": "Barbour served on the Court until his death in 1841.",
+   "span": {
+    "char_start": 1117,
+    "char_end": 1169,
+    "surface_start": 22,
+    "surface_end": 27
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.9227,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9227
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5536,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9227,
+      "weight": 0.6,
+      "mass": 0.5536
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "d937e39c6ecbb3c7",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "d937e39c6ecbb3c7"
+  },
+  {
+   "id": "dfbdf55b83",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "employed_by",
+   "object": "supreme court",
+   "sentence": "President Jackson appointed Barbour to the Supreme Court in 1835 to fill a vacancy caused by the resignation in 1835 of Gabriel Duvall (December 6, 1752 – March 6, 1844) .",
+   "span": {
+    "char_start": 945,
+    "char_end": 1116,
+    "surface_start": 43,
+    "surface_end": 56
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.7847,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.7847
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.4708,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.7847,
+      "weight": 0.6,
+      "mass": 0.4708
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "40cc7f4548c3558b",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "40cc7f4548c3558b"
+  },
+  {
+   "id": "8f1b5bf10d",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "employed_by",
+   "object": "united states district court for the eastern district of virginia",
+   "sentence": "Barbour served in Congress until 1830, when he accepted appointment as a judge of the United States District Court for the Eastern District of Virginia.",
+   "span": {
+    "char_start": 792,
+    "char_end": 944,
+    "surface_start": 86,
+    "surface_end": 151
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.7121,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.7121
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.4273,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.7121,
+      "weight": 0.6,
+      "mass": 0.4273
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "f97341f5adf114b3",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "f97341f5adf114b3"
+  },
+  {
+   "id": "b7b51c906b",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "member_of",
+   "object": "congress",
+   "sentence": "He served a single term as Speaker from 1821 to 1823 and declined to seek re-election to Congress in 1824.",
+   "span": {
+    "char_start": 618,
+    "char_end": 724,
+    "surface_start": 89,
+    "surface_end": 97
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.9253,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9253
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5552,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9253,
+      "weight": 0.6,
+      "mass": 0.5552
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "f95d3efebef86f95",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "f95d3efebef86f95"
+  },
+  {
+   "id": "64cd487cc3",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "member_of",
+   "object": "democratic republican party",
+   "sentence": "Barbour won election to the House of Representatives in 1814 as a member of the Democratic-Republican Party.",
+   "span": {
+    "char_start": 509,
+    "char_end": 617,
+    "surface_start": 80,
+    "surface_end": 107
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.968,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.968
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5808,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.968,
+      "weight": 0.6,
+      "mass": 0.5808
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "7d85325701396c5f",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "7d85325701396c5f"
+  },
+  {
+   "id": "9e40cf98c5",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "member_of",
+   "object": "supreme court of the united states",
+   "sentence": "Philip Pendleton Barbour (May 25, 1783 – February 25, 1841) was the tenth Speaker of the United States House of Representatives and an Associate Justice of the Supreme Court of the United States.",
+   "span": {
+    "char_start": 0,
+    "char_end": 195,
+    "surface_start": 0,
+    "surface_end": 194
+   },
+   "flows": [
+    "discovery_deep"
+   ],
+   "confidence": 0.6086,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.6086
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.3652,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.6086,
+      "weight": 0.6,
+      "mass": 0.3652
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "a85ad26865bbad38",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "a85ad26865bbad38"
+  },
+  {
+   "id": "cf2134da8d",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "member_of",
+   "object": "united states house of representatives",
+   "sentence": "Philip Pendleton Barbour (May 25, 1783 – February 25, 1841) was the tenth Speaker of the United States House of Representatives and an Associate Justice of the Supreme Court of the United States.",
+   "span": {
+    "char_start": 0,
+    "char_end": 195,
+    "surface_start": 0,
+    "surface_end": 127
+   },
+   "flows": [
+    "discovery_deep"
+   ],
+   "confidence": 0.8849,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.8849
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.531,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.8849,
+      "weight": 0.6,
+      "mass": 0.531
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "b42847517a16ee93",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "b42847517a16ee93"
+  },
+  {
+   "id": "a6b03e0b61",
+   "passage": "ramesses-ii.txt",
+   "subject": "new kingdom",
+   "predicate": "founded_by",
+   "object": "ramesses ii",
+   "sentence": "He is often regarded as the greatest, most celebrated, and most powerful pharaoh of the New Kingdom.",
+   "span": {
+    "char_start": 224,
+    "char_end": 324,
+    "surface_start": 88,
+    "surface_end": 99
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.4372,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.4372
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.2623,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.4372,
+      "weight": 0.6,
+      "mass": 0.2623
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "6c7c64b1d2ed28de",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "6c7c64b1d2ed28de"
+  },
+  {
+   "id": "4a0d11f2dd",
+   "passage": "ramesses-ii.txt",
+   "subject": "nineteenth dynasty of egypt",
+   "predicate": "founded_by",
+   "object": "ramesses ii",
+   "sentence": "Ramesses II (variously also spelt Rameses or Ramses (\"Ra is the one who bore him\" >); – July or August 1213; reigned 1279–1213 BC), also known as Ramesses the Great, was the third pharaoh of the Nineteenth Dynasty of Egypt.",
+   "span": {
+    "char_start": 0,
+    "char_end": 223,
+    "surface_start": 0,
+    "surface_end": 222
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.7355,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.7355
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.4413,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.7355,
+      "weight": 0.6,
+      "mass": 0.4413
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "8e60c20bf34f5d79",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "8e60c20bf34f5d79"
+  },
+  {
+   "id": "ae0a3bc803",
+   "passage": "ramesses-ii.txt",
+   "subject": "nineteenth dynasty of egypt",
+   "predicate": "founded_by",
+   "object": "ramesses the great",
+   "sentence": "Ramesses II (variously also spelt Rameses or Ramses (\"Ra is the one who bore him\" >); – July or August 1213; reigned 1279–1213 BC), also known as Ramesses the Great, was the third pharaoh of the Nineteenth Dynasty of Egypt.",
+   "span": {
+    "char_start": 0,
+    "char_end": 223,
+    "surface_start": 146,
+    "surface_end": 222
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.5853,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.5853
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.3512,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.5853,
+      "weight": 0.6,
+      "mass": 0.3512
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "5f81b3b572a5eea2",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "5f81b3b572a5eea2"
+  },
+  {
+   "id": "774a35d56b",
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses ii",
+   "predicate": "has_nationality",
+   "object": "egypt",
+   "sentence": "At fourteen, he was appointed prince regent by his father, Seti I. He is believed to have taken the throne in his late teens and is known to have ruled Egypt from 1279 to 1213 BC.",
+   "span": {
+    "char_start": 978,
+    "char_end": 1157,
+    "surface_start": 152,
+    "surface_end": 157
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.6979,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.6979
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.4188,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.6979,
+      "weight": 0.6,
+      "mass": 0.4188
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "b25808ff3e90c2f7",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "b25808ff3e90c2f7"
+  },
+  {
+   "id": "6c0362d8ba",
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses ii",
+   "predicate": "has_nationality",
+   "object": "egyptian",
+   "sentence": "Ramesses II led several military expeditions into the Levant, reasserting Egyptian control over Canaan.",
+   "span": {
+    "char_start": 544,
+    "char_end": 647,
+    "surface_start": 0,
+    "surface_end": 82
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.9873,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9873
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5924,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9873,
+      "weight": 0.6,
+      "mass": 0.5924
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "a50e5de2e279e669",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "a50e5de2e279e669"
+  },
+  {
+   "id": "5b54eea32a",
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses ii",
+   "predicate": "member_of",
+   "object": "egyptologists",
+   "sentence": "Manetho attributes Ramesses II a reign of 66 years and 2 months; most Egyptologists today believe he assumed the throne on May 31, 1279 BC, based on his known accession date of III Season of the Harvest, day 27.",
+   "span": {
+    "char_start": 1158,
+    "char_end": 1369,
+    "surface_start": 19,
+    "surface_end": 83
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.8058,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.8058
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.4835,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.8058,
+      "weight": 0.6,
+      "mass": 0.4835
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "b47db5dca11c1d6d",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "b47db5dca11c1d6d"
+  },
+  {
+   "id": "58c9c6c7bd",
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses ii",
+   "predicate": "member_of",
+   "object": "new kingdom",
+   "sentence": "He is often regarded as the greatest, most celebrated, and most powerful pharaoh of the New Kingdom.",
+   "span": {
+    "char_start": 224,
+    "char_end": 324,
+    "surface_start": 88,
+    "surface_end": 99
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.5018,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.5018
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.3011,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.5018,
+      "weight": 0.6,
+      "mass": 0.3011
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "1b45ac3815e52f18",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "1b45ac3815e52f18"
+  },
+  {
+   "id": "5cf0e0a4ee",
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses ii",
+   "predicate": "member_of",
+   "object": "nineteenth dynasty of egypt",
+   "sentence": "Ramesses II (variously also spelt Rameses or Ramses (\"Ra is the one who bore him\" >); – July or August 1213; reigned 1279–1213 BC), also known as Ramesses the Great, was the third pharaoh of the Nineteenth Dynasty of Egypt.",
+   "span": {
+    "char_start": 0,
+    "char_end": 223,
+    "surface_start": 0,
+    "surface_end": 222
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.9429,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9429
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5657,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9429,
+      "weight": 0.6,
+      "mass": 0.5657
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "bcd40c20adbf75c9",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "bcd40c20adbf75c9"
+  },
+  {
+   "id": "2ae4681b3b",
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses the great",
+   "predicate": "member_of",
+   "object": "nineteenth dynasty of egypt",
+   "sentence": "Ramesses II (variously also spelt Rameses or Ramses (\"Ra is the one who bore him\" >); – July or August 1213; reigned 1279–1213 BC), also known as Ramesses the Great, was the third pharaoh of the Nineteenth Dynasty of Egypt.",
+   "span": {
+    "char_start": 0,
+    "char_end": 223,
+    "surface_start": 146,
+    "surface_end": 222
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.7548,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.7548
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.4529,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.7548,
+      "weight": 0.6,
+      "mass": 0.4529
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "395d312f51982097",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "395d312f51982097"
+  },
+  {
+   "id": "3a37ed2897",
+   "passage": "sextus-barbour.txt",
+   "subject": "dr sextus barbour",
+   "predicate": "has_nationality",
+   "object": "american",
+   "sentence": "Dr. Sextus Barbour (July 26, 1813 – December 20, 1848) was a prominent American physician and planter.",
+   "span": {
+    "char_start": 0,
+    "char_end": 102,
+    "surface_start": 0,
+    "surface_end": 79
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.9722,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9722
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5833,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9722,
+      "weight": 0.6,
+      "mass": 0.5833
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "85853d32de0a4678",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "85853d32de0a4678"
+  },
+  {
+   "id": "67dbd38acc",
+   "passage": "sextus-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "employed_by",
+   "object": "united states supreme court",
+   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family.",
+   "span": {
+    "char_start": 103,
+    "char_end": 319,
+    "surface_start": 14,
+    "surface_end": 162
+   },
+   "flows": [
+    "discovery_deep"
+   ],
+   "confidence": 0.7869,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.7869
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.4721,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.7869,
+      "weight": 0.6,
+      "mass": 0.4721
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "0e18b865402d2153",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "0e18b865402d2153"
+  },
+  {
+   "id": "cc5de4e14a",
+   "passage": "sextus-barbour.txt",
+   "subject": "sextus barbour",
+   "predicate": "employed_by",
+   "object": "united states supreme court",
+   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family.",
+   "span": {
+    "char_start": 103,
+    "char_end": 319,
+    "surface_start": 131,
+    "surface_end": 162
+   },
+   "flows": [
+    "discovery_deep"
+   ],
+   "confidence": 0.7705,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.7705
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.4623,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.7705,
+      "weight": 0.6,
+      "mass": 0.4623
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "61f21d8a29e8e19b",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "61f21d8a29e8e19b"
+  },
+  {
+   "id": "5ec39a025e",
+   "passage": "sextus-barbour.txt",
+   "subject": "sextus barbour",
+   "predicate": "has_nationality",
+   "object": "american",
+   "sentence": "Dr. Sextus Barbour (July 26, 1813 – December 20, 1848) was a prominent American physician and planter.",
+   "span": {
+    "char_start": 0,
+    "char_end": 102,
+    "surface_start": 0,
+    "surface_end": 79
+   },
+   "flows": [
+    "discovery_deep"
+   ],
+   "confidence": 0.9565,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9565
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5739,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9565,
+      "weight": 0.6,
+      "mass": 0.5739
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "437a2cb7329d9a62",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "437a2cb7329d9a62"
+  },
+  {
+   "id": "96c0a1c438",
+   "passage": "sextus-barbour.txt",
+   "subject": "sextus barbour",
+   "predicate": "member_of",
+   "object": "barbour political family",
+   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family.",
+   "span": {
+    "char_start": 103,
+    "char_end": 319,
+    "surface_start": 191,
+    "surface_end": 215
+   },
+   "flows": [
+    "discovery_deep"
+   ],
+   "confidence": 0.8645,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.8645
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5187,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.8645,
+      "weight": 0.6,
+      "mass": 0.5187
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "5ecf0120316122f8",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "5ecf0120316122f8"
+  },
+  {
+   "id": "f2f3c0ecd2",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "brian glover",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role.",
+   "span": {
+    "char_start": 0,
+    "char_end": 199,
+    "surface_start": 0,
+    "surface_end": 175
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.9071,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9071
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5442,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9071,
+      "weight": 0.6,
+      "mass": 0.5442
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "4b6a9a50a0abf0a4",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "4b6a9a50a0abf0a4"
+  },
+  {
+   "id": "00f27bc837",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "georgina cates",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role.",
+   "span": {
+    "char_start": 0,
+    "char_end": 199,
+    "surface_start": 0,
+    "surface_end": 97
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.949,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.949
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5694,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.949,
+      "weight": 0.6,
+      "mass": 0.5694
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "c74f719b9e334a28",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "c74f719b9e334a28"
+  },
+  {
+   "id": "0ebbd21f03",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "merchant ivory",
+   "predicate": "has_nationality",
+   "object": "british",
+   "sentence": "It is a broad parody of British period films, especially the lavish Merchant-Ivory productions of the 1980s and early 1990s.",
+   "span": {
+    "char_start": 200,
+    "char_end": 324,
+    "surface_start": 24,
+    "surface_end": 82
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.7097,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.7097
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.4258,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.7097,
+      "weight": 0.6,
+      "mass": 0.4258
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "cf6e19eb02a17b23",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "cf6e19eb02a17b23"
+  },
+  {
+   "id": "3ae49b6e51",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "peter ustinov",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role.",
+   "span": {
+    "char_start": 0,
+    "char_end": 199,
+    "surface_start": 0,
+    "surface_end": 157
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.9224,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9224
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5534,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9224,
+      "weight": 0.6,
+      "mass": 0.5534
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "35d7b9abbf424054",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "35d7b9abbf424054"
+  },
+  {
+   "id": "1303b14cff",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "prunella scales",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role.",
+   "span": {
+    "char_start": 0,
+    "char_end": 199,
+    "surface_start": 0,
+    "surface_end": 142
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.9281,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9281
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5568,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9281,
+      "weight": 0.6,
+      "mass": 0.5568
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "06f7df4ef87dcf98",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "06f7df4ef87dcf98"
+  },
+  {
+   "id": "6c54f66a33",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "robert portal",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role.",
+   "span": {
+    "char_start": 0,
+    "char_end": 199,
+    "surface_start": 0,
+    "surface_end": 112
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.9447,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9447
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5668,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9447,
+      "weight": 0.6,
+      "mass": 0.5668
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "7e15d46fdad72e37",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "7e15d46fdad72e37"
+  },
+  {
+   "id": "fb7eb4ac79",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "samuel west",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role.",
+   "span": {
+    "char_start": 0,
+    "char_end": 199,
+    "surface_start": 0,
+    "surface_end": 125
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.9334,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9334
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5601,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9334,
+      "weight": 0.6,
+      "mass": 0.5601
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "91587a062f094957",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "91587a062f094957"
+  },
+  {
+   "id": "2b760c93a3",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "sean pertwee",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role.",
+   "span": {
+    "char_start": 0,
+    "char_end": 199,
+    "surface_start": 0,
+    "surface_end": 81
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.9413,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9413
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5648,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9413,
+      "weight": 0.6,
+      "mass": 0.5648
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "1126e128405029ff",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "1126e128405029ff"
+  },
+  {
+   "id": "8e19dba7cb",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "stiff upper lips",
+   "predicate": "directed_by",
+   "object": "gary sinyor",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role.",
+   "span": {
+    "char_start": 0,
+    "char_end": 199,
+    "surface_start": 0,
+    "surface_end": 55
+   },
+   "flows": [
+    "discovery_deep",
+    "fan_out_deep"
+   ],
+   "confidence": 0.9982,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9982
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5989,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9982,
+      "weight": 0.6,
+      "mass": 0.5989
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "8e7f83b5b774fc98",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "8e7f83b5b774fc98"
+  }
+ ]
+}

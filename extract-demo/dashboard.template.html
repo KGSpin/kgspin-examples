@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>extract-demo: two pipelines, each run twice</title>
+<!-- Filled by the agent that follows PROMPT.md: copy dashboard.template.html to demo-run/dashboard.html and replace
+     every slot (a name in double braces) with text COPIED from the printed output of the command shown on that tile.
+     Self-contained: no network. The one script below only marks the [[ ]] span of the traced sentence and hides list
+     lines left as a dash. -->
+<style>
+  :root { --bg:#0f1115; --tile:#181b22; --ink:#f2f4f8; --dim:#9aa3b2; --det:#7cc4ff; --llm:#ffb86b;
+          --ok:#6fdc8c; --diff:#ff7b7b; --mark:#ffe066; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink);
+               font:20px/1.25 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  body { padding:16px 26px; min-height:100vh; }
+  header { display:flex; align-items:baseline; justify-content:space-between; margin-bottom:8px; }
+  h1 { font-size:30px; margin:0; letter-spacing:.2px; }
+  header .meta { color:var(--dim); font-size:17px; }
+  .grid { display:grid; grid-template-columns:230px 1fr 1fr; gap:9px; }
+  .colhead { font-size:24px; font-weight:700; padding:2px 14px; }
+  .colhead.det { color:var(--det); } .colhead.llm { color:var(--llm); }
+  .rowhead { font-size:19px; color:var(--dim); padding:6px 4px; align-self:center; }
+  .tile { background:var(--tile); border-radius:12px; padding:9px 15px; }
+  .big { font-size:34px; font-weight:700; line-height:1.1; }
+  .mid { font-size:24px; font-weight:600; }
+  .hash { font-family:ui-monospace, Menlo, Consolas, monospace; font-size:20px; }
+  .same { color:var(--ok); } .changed { color:var(--diff); }
+  .cmd { margin-top:5px; font-family:ui-monospace, Menlo, Consolas, monospace; font-size:12px; color:var(--dim);
+         word-break:break-all; }
+  .wide { grid-column:2 / span 2; }
+  ul.triples { margin:3px 0 0; padding-left:20px; }
+  ul.triples li { margin:1px 0; font-family:ui-monospace, Menlo, Consolas, monospace; font-size:19px; }
+  ul.small li { font-size:15px; }
+  .split { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:4px; }
+  .sub { font-size:17px; font-weight:600; }
+  .sub.det { color:var(--det); } .sub.llm { color:var(--llm); }
+  .label { font-size:20px; font-weight:600; color:var(--ink); }
+  .note { color:var(--diff); font-size:18px; }
+  .sentence { font-size:21px; line-height:1.35; }
+  mark { background:var(--mark); color:#111; padding:0 3px; border-radius:4px; }
+  footer { margin-top:8px; color:var(--dim); font-size:14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Same passages, two pipelines, each run twice</h1>
+  <div class="meta">passages: {{PASSAGES}} · LLM: {{LLM_MODEL}}</div>
+</header>
+
+<div class="grid">
+  <div></div>
+  <div class="colhead det">Deterministic (no LLM, CPU)</div>
+  <div class="colhead llm">LLM pipeline (agentic_flash)</div>
+
+  <div class="rowhead">Run 1 vs run 2:<br>the same graph?</div>
+  <div class="tile">
+    <div class="big {{DET_SAME_CLASS}}">{{DET_SAME}}</div>
+    <div class="hash">run 1 {{DET_HASH_1}} · run 2 {{DET_HASH_2}}</div>
+    <div class="cmd">demo.py compare demo-run/det-1.json demo-run/det-2.json</div>
+  </div>
+  <div class="tile">
+    <div class="big {{LLM_SAME_CLASS}}">{{LLM_SAME}}</div>
+    <div class="hash">run 1 {{LLM_HASH_1}} · run 2 {{LLM_HASH_2}}</div>
+    <div class="cmd">demo.py compare demo-run/llm-1.json demo-run/llm-2.json</div>
+  </div>
+
+  <div class="rowhead">Time per run<br>(run 1 · run 2)</div>
+  <div class="tile">
+    <div class="mid">{{DET_WALL_1}} s · {{DET_WALL_2}} s</div>
+    <div class="cmd">wall_s from demo.py extract (step 1) · wall time on this machine</div>
+  </div>
+  <div class="tile">
+    <div class="mid">{{LLM_WALL_1}} s · {{LLM_WALL_2}} s</div>
+    <div class="cmd">wall_s from demo.py extract --flow agentic_flash (step 2) · wall time on this machine; the LLM time is mostly waiting on the provider</div>
+  </div>
+
+  <div class="rowhead">Edges between<br>run 1 and run 2</div>
+  <div class="tile">
+    <div class="mid">{{DET_ADDED}} added · {{DET_REMOVED}} removed · {{DET_UNCHANGED}} unchanged</div>
+    <div class="cmd">demo.py diff demo-run/det-1.json demo-run/det-2.json --json demo-run/diff-det.json</div>
+  </div>
+  <div class="tile">
+    <div class="mid">{{LLM_ADDED}} added · {{LLM_REMOVED}} removed · {{LLM_UNCHANGED}} unchanged</div>
+    <ul class="triples small dashable">
+      <li>{{LLM_CHANGE_1}}</li>
+      <li>{{LLM_CHANGE_2}}</li>
+      <li>{{LLM_CHANGE_3}}</li>
+      <li>{{LLM_CHANGE_4}}</li>
+    </ul>
+    <div class="cmd">demo.py diff demo-run/llm-1.json demo-run/llm-2.json --json demo-run/diff-llm.json   (first 4 lines as printed; + only in run 2, − only in run 1)</div>
+  </div>
+
+  <div class="rowhead">Join on shared<br>entities: nodes<br>shared by passages</div>
+  <div class="tile">
+    <div class="mid">run 1: {{DET_MERGED_1}} · run 2: {{DET_MERGED_2}}</div>
+    <div class="cmd">demo.py resolve demo-run/det-N.json … → nodes_merged_across_passages</div>
+  </div>
+  <div class="tile">
+    <div class="mid">run 1: {{LLM_MERGED_1}} · run 2: {{LLM_MERGED_2}}</div>
+    <div class="cmd">demo.py resolve demo-run/llm-N.json … → nodes_merged_across_passages</div>
+  </div>
+
+  <div class="rowhead">Score against<br>the answer key<br>({{KEY_FACTS}} facts)</div>
+  <div class="tile">
+    <div class="mid">right relations {{DET_RIGHT_1}} · {{DET_RIGHT_2}}</div>
+    <div>precision {{DET_PREC_1}} · {{DET_PREC_2}} <span style="color:var(--dim)">(run 1 · run 2)</span></div>
+    <div class="cmd">demo.py score demo-run/det-N.json --gold answer-keys/two-passages/answer-key.json</div>
+  </div>
+  <div class="tile">
+    <div class="mid">right relations {{LLM_RIGHT_1}} · {{LLM_RIGHT_2}}</div>
+    <div>precision {{LLM_PREC_1}} · {{LLM_PREC_2}} <span style="color:var(--dim)">(run 1 · run 2)</span></div>
+    <div class="cmd">demo.py score demo-run/llm-N.json --gold answer-keys/two-passages/answer-key.json</div>
+  </div>
+
+  <div class="rowhead">Deterministic<br>vs LLM<br>(run 1 of each)</div>
+  <div class="tile wide">
+    <div class="mid">{{DL_BOTH}} in both · <span style="color:var(--det)">{{DL_DET}} only deterministic</span> ·
+      <span style="color:var(--llm)">{{DL_LLM}} only LLM</span></div>
+    <div class="split">
+      <div>
+        <div class="sub det">only deterministic: {{DL_DET}} (up to the first 5 shown, in the order diff prints them)</div>
+        <ul class="triples small dashable">
+          <li>{{DL_DET_1}}</li><li>{{DL_DET_2}}</li><li>{{DL_DET_3}}</li><li>{{DL_DET_4}}</li><li>{{DL_DET_5}}</li>
+        </ul>
+      </div>
+      <div>
+        <div class="sub llm">only LLM: {{DL_LLM}} (up to the first 5 shown, in the order diff prints them)</div>
+        <ul class="triples small dashable">
+          <li>{{DL_LLM_1}}</li><li>{{DL_LLM_2}}</li><li>{{DL_LLM_3}}</li><li>{{DL_LLM_4}}</li><li>{{DL_LLM_5}}</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cmd">demo.py diff demo-run/det-1.json demo-run/llm-1.json   (an edge is "in both" when its passage, subject, relation and object match, with the names exactly as each pipeline extracted them; − only deterministic, + only LLM)</div>
+  </div>
+
+  <div class="rowhead">One edge, traced<br>to its sentence</div>
+  <div class="tile wide">
+    <div class="label">{{EDGE_LABEL}}</div>
+    <div class="mid hash">{{EDGE_TRIPLE}}</div>
+    <div class="sentence" id="sentence">{{EDGE_SENTENCE}}</div>
+    <div class="note">{{EDGE_NOTE}}</div>
+    <div class="cmd">demo.py show-edge {{EDGE_ID}} {{EDGE_GRAPH}} --passages demo-run/picked</div>
+  </div>
+</div>
+
+<footer>Scoring rule, one for both pipelines: an answer-key fact counts as a right relation when an edge joins its two
+names with the same relation, in either direction; precision counts only the edges of relations the key has facts
+for (docs/answer-key-format.md). In-sample: these passages are from the 2WikiMultihopQA training split. Every number on
+this page is copied from the printed output of the command on its tile.</footer>
+
+<script>
+  // mark the [[ ]] span that show-edge prints around the matched text
+  const s = document.getElementById("sentence");
+  s.innerHTML = s.textContent.replace(/&/g, "&amp;").replace(/</g, "&lt;")
+                 .replace(/\[\[(.+?)\]\]/, "<mark>$1</mark>");
+  // a list line left as a dash (no line to copy) is not shown
+  document.querySelectorAll("ul.dashable li").forEach(li => { if (li.textContent.trim() === "—") li.remove(); });
+</script>
+</body>
+</html>

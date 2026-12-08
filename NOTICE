@@ -1,0 +1,34 @@
+kgspin-examples
+Copyright 2026 Pireno, LLC
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes or downloads third-party material listed below. Each item
+keeps its own licence; that licence, not the Apache License, governs the item.
+
+
+1. Data files included in this repository
+=========================================
+
+extract-demo/passages/ and the files derived from them
+  What:    paragraphs of eight English Wikipedia articles, and gold facts
+           derived from them
+  Source:  English Wikipedia, as distributed in the training split of
+           2WikiMultihopQA (https://github.com/Alab-NII/2wikimultihop)
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Details: extract-demo/NOTICE
+
+
+2. Software and models used at run time (not included in this repository)
+==========================================================================
+
+The demo runs kgspin-core (https://github.com/kgspin/kgspin-core) and the
+bundles of kgspin-blueprint (https://github.com/kgspin/kgspin-blueprint), from
+their own clones. Neither is part of this repository; each has its own LICENSE
+and NOTICE.
+
+On its first run, with --allow-model-download, kgspin-core downloads model
+weights from third-party endpoints. They are not part of this repository and
+are not covered by the Apache License. Your use of each model is governed by
+its own licence; kgspin-core's NOTICE lists each model, its source and its
+licence.

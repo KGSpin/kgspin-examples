@@ -1,0 +1,1189 @@
+{
+ "artifact": "deterministic-extract-demo exhaustive gold: the gold facts and edge verdicts were written by an AI reader under the rules in gold-exhaustive-NOTE.md, with the extracted edges in view; a person then checked 23 of the 54 edges and 3 of the gold facts the demo did not find (see person_check); the rest were not checked by a person; in-sample: 2WikiMultihopQA TRAINING passages; an illustration, not a benchmark result",
+ "graph": "the 54 edges of demo.py extract on kgspin-blueprint's references/flows (bundle examples/twowiki-sr.v6.3.48.compiled.json, sha256 8bc156abe20d053e1481bbe02ef6016ebf42e3eaaf9acfbc6e672122d65a3387; discovery_deep and fan_out_deep merged; content_sha256 c50e25e27d1aa556319ac14e8da7979cadb2cc6fe206d2e9fb35e52cfacdea9e); edge ids as in graph.saved.json",
+ "schema": "the bundle's 26 relationship predicates",
+ "conventions": "subject and object written as the text names the entity in full (the title for the passage subject); one fact per (subject, predicate, object); a fact that two predicates both express truthfully is listed under each (e.g. a Supreme Court justice: member_of and employed_by); facts are what the passage states, not world knowledge",
+ "counts": {
+  "gold_facts": 49,
+  "by_passage": {
+   "gary-sinyor.txt": 15,
+   "lucasarts.txt": 6,
+   "pareherwenemef.txt": 2,
+   "philip-pendleton-barbour.txt": 8,
+   "ramesses-ii.txt": 4,
+   "sextus-barbour.txt": 5,
+   "stiff-upper-lips.txt": 8,
+   "the-adventurer-magazine.txt": 1
+  },
+  "ambiguous_not_gold": 8,
+  "edges": 54,
+  "edges_true": 35,
+  "edges_false": 17,
+  "edges_ambiguous": 2,
+  "gold_facts_recovered_by_a_true_edge": 32,
+  "precision_true_over_judged": 0.673,
+  "recall_over_gold": 0.653
+ },
+ "gold": [
+  {
+   "id": "g01",
+   "passage": "gary-sinyor.txt",
+   "subject": "Gary Sinyor",
+   "predicate": "born_in",
+   "object": "Manchester",
+   "sentence": "Gary Sinyor (born Manchester, England, 1962) is an award-winning film director, producer, and writer."
+  },
+  {
+   "id": "g02",
+   "passage": "gary-sinyor.txt",
+   "subject": "Gary Sinyor",
+   "predicate": "born_in",
+   "object": "England",
+   "sentence": "Gary Sinyor (born Manchester, England, 1962) is an award-winning film director, producer, and writer."
+  },
+  {
+   "id": "g03",
+   "passage": "gary-sinyor.txt",
+   "subject": "Gary Sinyor",
+   "predicate": "educated_at",
+   "object": "National Film and Television School",
+   "sentence": "Sinyor was raised in a Sephardic Jewish upbringing, before going on to the National Film and Television School."
+  },
+  {
+   "id": "g04",
+   "passage": "gary-sinyor.txt",
+   "subject": "Leon the Pig Farmer",
+   "predicate": "created_by",
+   "object": "Gary Sinyor",
+   "sentence": "As the co-writer, co-producer, and co-director of \"Leon the Pig Farmer\" he shared the FIPRESCI International Critics' Prize at the 1992 Venice Film Festival, the Chaplin Award for the best first feature from the 1992 Edinburgh International Film Festival, the 1994 Best Newcomer award from the London Critics' Circle, and the Most Promising Newcomer from the 1994 Evening Standard British Film Awards."
+  },
+  {
+   "id": "g05",
+   "passage": "gary-sinyor.txt",
+   "subject": "Leon the Pig Farmer",
+   "predicate": "produced_by",
+   "object": "Gary Sinyor",
+   "sentence": "As the co-writer, co-producer, and co-director of \"Leon the Pig Farmer\" he shared the FIPRESCI International Critics' Prize at the 1992 Venice Film Festival, the Chaplin Award for the best first feature from the 1992 Edinburgh International Film Festival, the 1994 Best Newcomer award from the London Critics' Circle, and the Most Promising Newcomer from the 1994 Evening Standard British Film Awards."
+  },
+  {
+   "id": "g06",
+   "passage": "gary-sinyor.txt",
+   "subject": "Leon the Pig Farmer",
+   "predicate": "directed_by",
+   "object": "Gary Sinyor",
+   "sentence": "As the co-writer, co-producer, and co-director of \"Leon the Pig Farmer\" he shared the FIPRESCI International Critics' Prize at the 1992 Venice Film Festival, the Chaplin Award for the best first feature from the 1992 Edinburgh International Film Festival, the 1994 Best Newcomer award from the London Critics' Circle, and the Most Promising Newcomer from the 1994 Evening Standard British Film Awards."
+  },
+  {
+   "id": "g07",
+   "passage": "gary-sinyor.txt",
+   "subject": "Gary Sinyor",
+   "predicate": "received_award",
+   "object": "FIPRESCI International Critics' Prize",
+   "sentence": "As the co-writer, co-producer, and co-director of \"Leon the Pig Farmer\" he shared the FIPRESCI International Critics' Prize at the 1992 Venice Film Festival, the Chaplin Award for the best first feature from the 1992 Edinburgh International Film Festival, the 1994 Best Newcomer award from the London Critics' Circle, and the Most Promising Newcomer from the 1994 Evening Standard British Film Awards."
+  },
+  {
+   "id": "g08",
+   "passage": "gary-sinyor.txt",
+   "subject": "Gary Sinyor",
+   "predicate": "received_award",
+   "object": "Chaplin Award",
+   "sentence": "As the co-writer, co-producer, and co-director of \"Leon the Pig Farmer\" he shared the FIPRESCI International Critics' Prize at the 1992 Venice Film Festival, the Chaplin Award for the best first feature from the 1992 Edinburgh International Film Festival, the 1994 Best Newcomer award from the London Critics' Circle, and the Most Promising Newcomer from the 1994 Evening Standard British Film Awards."
+  },
+  {
+   "id": "g09",
+   "passage": "gary-sinyor.txt",
+   "subject": "Gary Sinyor",
+   "predicate": "received_award",
+   "object": "Best Newcomer award",
+   "sentence": "As the co-writer, co-producer, and co-director of \"Leon the Pig Farmer\" he shared the FIPRESCI International Critics' Prize at the 1992 Venice Film Festival, the Chaplin Award for the best first feature from the 1992 Edinburgh International Film Festival, the 1994 Best Newcomer award from the London Critics' Circle, and the Most Promising Newcomer from the 1994 Evening Standard British Film Awards."
+  },
+  {
+   "id": "g10",
+   "passage": "gary-sinyor.txt",
+   "subject": "Gary Sinyor",
+   "predicate": "received_award",
+   "object": "Most Promising Newcomer",
+   "sentence": "As the co-writer, co-producer, and co-director of \"Leon the Pig Farmer\" he shared the FIPRESCI International Critics' Prize at the 1992 Venice Film Festival, the Chaplin Award for the best first feature from the 1992 Edinburgh International Film Festival, the 1994 Best Newcomer award from the London Critics' Circle, and the Most Promising Newcomer from the 1994 Evening Standard British Film Awards."
+  },
+  {
+   "id": "g11",
+   "passage": "gary-sinyor.txt",
+   "subject": "The Unkindest Cut",
+   "predicate": "created_by",
+   "object": "Gary Sinyor",
+   "sentence": "The 2002 DVD release of \"Leon the Pig Farmer\" also included Sinyor's writing debut \"The Unkindest Cut\", which had been nominated for a BAFTA as Best Short Film in 1989."
+  },
+  {
+   "id": "g12",
+   "passage": "gary-sinyor.txt",
+   "subject": "NotMoses",
+   "predicate": "created_by",
+   "object": "Gary Sinyor",
+   "sentence": "His first play NotMoses opened in London's West End in March 2016 at the Arts Theatre."
+  },
+  {
+   "id": "g13",
+   "passage": "gary-sinyor.txt",
+   "subject": "The Unseen",
+   "predicate": "created_by",
+   "object": "Gary Sinyor",
+   "sentence": "In 2017 he wrote, directed and produced a psychological thriller \"The Unseen\"."
+  },
+  {
+   "id": "g14",
+   "passage": "gary-sinyor.txt",
+   "subject": "The Unseen",
+   "predicate": "directed_by",
+   "object": "Gary Sinyor",
+   "sentence": "In 2017 he wrote, directed and produced a psychological thriller \"The Unseen\"."
+  },
+  {
+   "id": "g15",
+   "passage": "gary-sinyor.txt",
+   "subject": "The Unseen",
+   "predicate": "produced_by",
+   "object": "Gary Sinyor",
+   "sentence": "In 2017 he wrote, directed and produced a psychological thriller \"The Unseen\"."
+  },
+  {
+   "id": "g16",
+   "passage": "lucasarts.txt",
+   "subject": "LucasArts",
+   "predicate": "has_nationality",
+   "object": "American",
+   "sentence": "LucasArts Entertainment Company, LLC is an American video game publisher and licensor."
+  },
+  {
+   "id": "g17",
+   "passage": "lucasarts.txt",
+   "subject": "LucasArts",
+   "predicate": "based_in",
+   "object": "San Francisco",
+   "sentence": "Its headquarters are in San Francisco, California."
+  },
+  {
+   "id": "g18",
+   "passage": "lucasarts.txt",
+   "subject": "LucasArts",
+   "predicate": "based_in",
+   "object": "California",
+   "sentence": "Its headquarters are in San Francisco, California."
+  },
+  {
+   "id": "g19",
+   "passage": "lucasarts.txt",
+   "subject": "LucasArts",
+   "predicate": "founded_by",
+   "object": "George Lucas",
+   "sentence": "It was founded in May 1982 by George Lucas as Lucasfilm Games, the video game development group of his film company, Lucasfilm."
+  },
+  {
+   "id": "g20",
+   "passage": "lucasarts.txt",
+   "subject": "George Lucas",
+   "predicate": "employed_by",
+   "object": "LucasArts",
+   "sentence": "Lucas initially served as the company's chairman."
+  },
+  {
+   "id": "g21",
+   "passage": "pareherwenemef.txt",
+   "subject": "Pareherwenemef",
+   "predicate": "child_of",
+   "object": "Pharaoh Ramesses II",
+   "sentence": "Pareherwenemef (Pre-hir-wonmef, Prehirwenemef, Rehirwenemef) was an ancient Egyptian prince of the 19th dynasty, the third son of Pharaoh Ramesses II, the second by Queen Nefertari."
+  },
+  {
+   "id": "g22",
+   "passage": "pareherwenemef.txt",
+   "subject": "Pareherwenemef",
+   "predicate": "child_of",
+   "object": "Queen Nefertari",
+   "sentence": "Pareherwenemef (Pre-hir-wonmef, Prehirwenemef, Rehirwenemef) was an ancient Egyptian prince of the 19th dynasty, the third son of Pharaoh Ramesses II, the second by Queen Nefertari."
+  },
+  {
+   "id": "g23",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "Philip Pendleton Barbour",
+   "predicate": "member_of",
+   "object": "United States House of Representatives",
+   "sentence": "Philip Pendleton Barbour (May 25, 1783 – February 25, 1841) was the tenth Speaker of the United States House of Representatives and an Associate Justice of the Supreme Court of the United States."
+  },
+  {
+   "id": "g24",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "Philip Pendleton Barbour",
+   "predicate": "member_of",
+   "object": "Supreme Court of the United States",
+   "sentence": "Philip Pendleton Barbour (May 25, 1783 – February 25, 1841) was the tenth Speaker of the United States House of Representatives and an Associate Justice of the Supreme Court of the United States."
+  },
+  {
+   "id": "g25",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "Philip Pendleton Barbour",
+   "predicate": "employed_by",
+   "object": "Supreme Court of the United States",
+   "sentence": "Philip Pendleton Barbour (May 25, 1783 – February 25, 1841) was the tenth Speaker of the United States House of Representatives and an Associate Justice of the Supreme Court of the United States."
+  },
+  {
+   "id": "g26",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "Philip Pendleton Barbour",
+   "predicate": "born_in",
+   "object": "Gordonsville",
+   "sentence": "Born in Gordonsville, Virginia, Barbour established a legal career in Gordonsville after studying at the College of William & Mary."
+  },
+  {
+   "id": "g27",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "Philip Pendleton Barbour",
+   "predicate": "educated_at",
+   "object": "College of William & Mary",
+   "sentence": "Born in Gordonsville, Virginia, Barbour established a legal career in Gordonsville after studying at the College of William & Mary."
+  },
+  {
+   "id": "g28",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "Philip Pendleton Barbour",
+   "predicate": "member_of",
+   "object": "Democratic-Republican Party",
+   "sentence": "Barbour won election to the House of Representatives in 1814 as a member of the Democratic-Republican Party."
+  },
+  {
+   "id": "g29",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "Philip Pendleton Barbour",
+   "predicate": "member_of",
+   "object": "Congress",
+   "sentence": "Barbour returned to Congress in 1827 as an ally of Andrew Jackson."
+  },
+  {
+   "id": "g30",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "Philip Pendleton Barbour",
+   "predicate": "employed_by",
+   "object": "United States District Court for the Eastern District of Virginia",
+   "sentence": "Barbour served in Congress until 1830, when he accepted appointment as a judge of the United States District Court for the Eastern District of Virginia."
+  },
+  {
+   "id": "g31",
+   "passage": "ramesses-ii.txt",
+   "subject": "Ramesses II",
+   "predicate": "child_of",
+   "object": "Seti I",
+   "sentence": "At fourteen, he was appointed prince regent by his father, Seti I."
+  },
+  {
+   "id": "g32",
+   "passage": "ramesses-ii.txt",
+   "subject": "Ramesses II",
+   "predicate": "buried_in",
+   "object": "Valley of the Kings",
+   "sentence": "On his death, he was buried in a tomb in the Valley of the Kings; his body was later moved to a royal cache where it was discovered in 1881, and is now on display in the Egyptian Museum."
+  },
+  {
+   "id": "g33",
+   "passage": "ramesses-ii.txt",
+   "subject": "Ramesses II",
+   "predicate": "member_of",
+   "object": "Nineteenth Dynasty of Egypt",
+   "sentence": "Ramesses II (variously also spelt Rameses or Ramses (\"Ra is the one who bore him\" >); – July or August 1213; reigned 1279–1213 BC), also known as Ramesses the Great, was the third pharaoh of the Nineteenth Dynasty of Egypt."
+  },
+  {
+   "id": "g34",
+   "passage": "ramesses-ii.txt",
+   "subject": "Ramesses II",
+   "predicate": "has_nationality",
+   "object": "Egypt",
+   "sentence": "He is believed to have taken the throne in his late teens and is known to have ruled Egypt from 1279 to 1213 BC."
+  },
+  {
+   "id": "g35",
+   "passage": "sextus-barbour.txt",
+   "subject": "Sextus Barbour",
+   "predicate": "has_nationality",
+   "object": "American",
+   "sentence": "Sextus Barbour (July 26, 1813 – December 20, 1848) was a prominent American physician and planter."
+  },
+  {
+   "id": "g36",
+   "passage": "sextus-barbour.txt",
+   "subject": "Sextus Barbour",
+   "predicate": "child_of",
+   "object": "Philip Pendleton Barbour",
+   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S."
+  },
+  {
+   "id": "g37",
+   "passage": "sextus-barbour.txt",
+   "subject": "Philip Pendleton Barbour",
+   "predicate": "employed_by",
+   "object": "United States Supreme Court",
+   "sentence": "Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family."
+  },
+  {
+   "id": "g38",
+   "passage": "sextus-barbour.txt",
+   "subject": "Philip Pendleton Barbour",
+   "predicate": "member_of",
+   "object": "United States Supreme Court",
+   "sentence": "Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family."
+  },
+  {
+   "id": "g39",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "Stiff Upper Lips",
+   "predicate": "directed_by",
+   "object": "Gary Sinyor",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "id": "g40",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "Sean Pertwee",
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "id": "g41",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "Georgina Cates",
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "id": "g42",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "Robert Portal",
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "id": "g43",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "Samuel West",
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "id": "g44",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "Prunella Scales",
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "id": "g45",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "Peter Ustinov",
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "id": "g46",
+   "passage": "stiff-upper-lips.txt",
+   "subject": "Brian Glover",
+   "predicate": "starred_in",
+   "object": "Stiff Upper Lips",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "id": "g47",
+   "passage": "the-adventurer-magazine.txt",
+   "subject": "The Adventurer",
+   "predicate": "published_by",
+   "object": "LucasArts",
+   "sentence": "The Adventurer was a game magazine published by LucasArts from Fall 1990 to Winter 1996."
+  },
+  {
+   "id": "g48",
+   "passage": "lucasarts.txt",
+   "subject": "Lucasfilm",
+   "predicate": "founded_by",
+   "object": "George Lucas",
+   "sentence": "It was founded in May 1982 by George Lucas as Lucasfilm Games, the video game development group of his film company, Lucasfilm."
+  },
+  {
+   "id": "g49",
+   "passage": "sextus-barbour.txt",
+   "subject": "Sextus Barbour",
+   "predicate": "member_of",
+   "object": "Barbour political family",
+   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family."
+  }
+ ],
+ "ambiguous": [
+  {
+   "passage": "gary-sinyor.txt",
+   "subject": "Arts Theatre",
+   "predicate": "based_in",
+   "object": "London",
+   "why": "a theatre is a venue (NAMED_SITE) rather than an organisation; based_in seats ORG only",
+   "sentence": "His first play NotMoses opened in London's West End in March 2016 at the Arts Theatre."
+  },
+  {
+   "passage": "gary-sinyor.txt",
+   "subject": "Gary Sinyor",
+   "predicate": "has_nationality",
+   "object": "England/British",
+   "why": "birthplace stated; nationality not stated",
+   "sentence": "Gary Sinyor (born Manchester, England, 1962) is an award-winning film director, producer, and writer."
+  },
+  {
+   "passage": "lucasarts.txt",
+   "subject": "George Lucas",
+   "predicate": "employed_by",
+   "object": "Lucasfilm",
+   "why": "\"his film company\" states ownership, not employment",
+   "sentence": "It was founded in May 1982 by George Lucas as Lucasfilm Games, the video game development group of his film company, Lucasfilm."
+  },
+  {
+   "passage": "pareherwenemef.txt",
+   "subject": "Ramesses II",
+   "predicate": "spouse_of",
+   "object": "Queen Nefertari",
+   "why": "implied (son \"by\" Nefertari), not stated",
+   "sentence": "Pareherwenemef (Pre-hir-wonmef, Prehirwenemef, Rehirwenemef) was an ancient Egyptian prince of the 19th dynasty, the third son of Pharaoh Ramesses II, the second by Queen Nefertari."
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "Philip Pendleton Barbour",
+   "predicate": "sibling_of",
+   "object": "James Barbour",
+   "why": "text says \"members of Barbour's family\", not brother (the 2Wiki demo gold.json asserts sibling_of)",
+   "sentence": "Several members of Barbour's family, including Governor James Barbour of Virginia, went on to hold prominent political office."
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "Gabriel Duvall",
+   "predicate": "member_of",
+   "object": "Supreme Court of the United States",
+   "why": "implied by \"resignation\", not stated",
+   "sentence": "President Jackson appointed Barbour to the Supreme Court in 1835 to fill a vacancy caused by the resignation in 1835 of Gabriel Duvall (December 6, 1752 – March 6, 1844) ."
+  },
+  {
+   "passage": "sextus-barbour.txt",
+   "subject": "Philip Pendleton Barbour",
+   "predicate": "member_of",
+   "object": "United States Congress",
+   "why": "\"U.S. Congressman\" states it, but the organisation surface is never written",
+   "sentence": "Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family."
+  },
+  {
+   "passage": "ramesses-ii.txt",
+   "subject": "Pi-Ramesses",
+   "predicate": "founded_by",
+   "object": "Ramesses II",
+   "why": "true (\"established the city\"), but founded_by seats ORG, a city is GPE: not expressible",
+   "sentence": "He established the city of Pi-Ramesses in the Nile Delta as his new capital and used it as the main base for his campaigns in Syria."
+  }
+ ],
+ "edges": [
+  {
+   "edge_id": "36bc8b340e",
+   "index": 0,
+   "passage": "gary-sinyor.txt",
+   "subject": "arts theatre",
+   "predicate": "based_in",
+   "object": "london",
+   "verdict": "ambiguous",
+   "reason": "venue",
+   "gold_fact": null,
+   "sentence": "His first play NotMoses opened in London's West End in March 2016 at the Arts Theatre."
+  },
+  {
+   "edge_id": "b404ee1986",
+   "index": 1,
+   "passage": "gary-sinyor.txt",
+   "subject": "gary sinyor",
+   "predicate": "born_in",
+   "object": "manchester",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g01",
+   "sentence": "Gary Sinyor (born Manchester, England, 1962) is an award-winning film director, producer, and writer."
+  },
+  {
+   "edge_id": "5549e1c652",
+   "index": 2,
+   "passage": "gary-sinyor.txt",
+   "subject": "gary sinyor",
+   "predicate": "educated_at",
+   "object": "national film and television school",
+   "verdict": "true",
+   "reason": null,
+   "gold_fact": "g03",
+   "sentence": "Sinyor was raised in a Sephardic Jewish upbringing, before going on to the National Film and Television School."
+  },
+  {
+   "edge_id": "93ab73a35e",
+   "index": 3,
+   "passage": "gary-sinyor.txt",
+   "subject": "gary sinyor",
+   "predicate": "has_nationality",
+   "object": "england",
+   "verdict": "false",
+   "reason": "unstated",
+   "gold_fact": null,
+   "sentence": "Gary Sinyor (born Manchester, England, 1962) is an award-winning film director, producer, and writer."
+  },
+  {
+   "edge_id": "3f36c002f8",
+   "index": 4,
+   "passage": "gary-sinyor.txt",
+   "subject": "gary sinyor",
+   "predicate": "member_of",
+   "object": "london critics circle",
+   "verdict": "false",
+   "reason": "award",
+   "gold_fact": null,
+   "sentence": "As the co-writer, co-producer, and co-director of \"Leon the Pig Farmer\" he shared the FIPRESCI International Critics' Prize at the 1992 Venice Film Festival, the Chaplin Award for the best first feature from the 1992 Edinburgh International Film Festival, the 1994 Best Newcomer award from the London"
+  },
+  {
+   "edge_id": "82f11da9f0",
+   "index": 5,
+   "passage": "gary-sinyor.txt",
+   "subject": "leon the pig farmer",
+   "predicate": "directed_by",
+   "object": "gary sinyor",
+   "verdict": "false",
+   "reason": "evidence",
+   "gold_fact": null,
+   "sentence": "The 2002 DVD release of \"Leon the Pig Farmer\" also included Sinyor's writing debut \"The Unkindest Cut\", which had been nominated for a BAFTA as Best Short Film in 1989."
+  },
+  {
+   "edge_id": "4e87d51b4d",
+   "index": 6,
+   "passage": "gary-sinyor.txt",
+   "subject": "leon the pig farmer",
+   "predicate": "produced_by",
+   "object": "gary sinyor",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g05",
+   "sentence": "As the co-writer, co-producer, and co-director of \"Leon the Pig Farmer\" he shared the FIPRESCI International Critics' Prize at the 1992 Venice Film Festival, the Chaplin Award for the best first feature from the 1992 Edinburgh International Film Festival, the 1994 Best Newcomer award from the London"
+  },
+  {
+   "edge_id": "7eb26f8f62",
+   "index": 7,
+   "passage": "gary-sinyor.txt",
+   "subject": "notmoses",
+   "predicate": "created_by",
+   "object": "gary sinyor",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g12",
+   "sentence": "His first play NotMoses opened in London's West End in March 2016 at the Arts Theatre."
+  },
+  {
+   "edge_id": "876bd98b25",
+   "index": 8,
+   "passage": "gary-sinyor.txt",
+   "subject": "the unkindest cut",
+   "predicate": "created_by",
+   "object": "gary sinyor",
+   "verdict": "true",
+   "reason": null,
+   "gold_fact": "g11",
+   "sentence": "The 2002 DVD release of \"Leon the Pig Farmer\" also included Sinyor's writing debut \"The Unkindest Cut\", which had been nominated for a BAFTA as Best Short Film in 1989."
+  },
+  {
+   "edge_id": "c3cba0c823",
+   "index": 9,
+   "passage": "gary-sinyor.txt",
+   "subject": "the unseen",
+   "predicate": "created_by",
+   "object": "gary sinyor",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g13",
+   "sentence": "In 2017 he wrote, directed and produced a psychological thriller \"The Unseen\"."
+  },
+  {
+   "edge_id": "6b78974c2f",
+   "index": 10,
+   "passage": "lucasarts.txt",
+   "subject": "george lucas",
+   "predicate": "employed_by",
+   "object": "lucasfilm",
+   "verdict": "ambiguous",
+   "reason": "ownership",
+   "gold_fact": null,
+   "sentence": "It was founded in May 1982 by George Lucas as Lucasfilm Games, the video game development group of his film company, Lucasfilm."
+  },
+  {
+   "edge_id": "740cd13f7b",
+   "index": 11,
+   "passage": "lucasarts.txt",
+   "subject": "lucas",
+   "predicate": "employed_by",
+   "object": "lucasarts",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g20",
+   "sentence": "Lucas initially served as the company's chairman."
+  },
+  {
+   "edge_id": "5ffb7f1f79",
+   "index": 12,
+   "passage": "lucasarts.txt",
+   "subject": "lucasarts",
+   "predicate": "founded_by",
+   "object": "lucas",
+   "verdict": "false",
+   "reason": "evidence",
+   "gold_fact": null,
+   "sentence": "During a 1990 reorganization of Lucas companies, the Lucasfilm Games division was renamed LucasArts."
+  },
+  {
+   "edge_id": "b5a8b5072c",
+   "index": 13,
+   "passage": "lucasarts.txt",
+   "subject": "lucasfilm",
+   "predicate": "founded_by",
+   "object": "george lucas",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g48",
+   "sentence": "It was founded in May 1982 by George Lucas as Lucasfilm Games, the video game development group of his film company, Lucasfilm."
+  },
+  {
+   "edge_id": "b7cf39564d",
+   "index": 14,
+   "passage": "lucasarts.txt",
+   "subject": "lucasfilm games",
+   "predicate": "founded_by",
+   "object": "george lucas",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g19",
+   "sentence": "It was founded in May 1982 by George Lucas as Lucasfilm Games, the video game development group of his film company, Lucasfilm."
+  },
+  {
+   "edge_id": "107b6026fc",
+   "index": 15,
+   "passage": "lucasarts.txt",
+   "subject": "lucasfilm games",
+   "predicate": "founded_by",
+   "object": "lucas",
+   "verdict": "false",
+   "reason": "evidence",
+   "gold_fact": null,
+   "sentence": "During a 1990 reorganization of Lucas companies, the Lucasfilm Games division was renamed LucasArts."
+  },
+  {
+   "edge_id": "6967327275",
+   "index": 16,
+   "passage": "pareherwenemef.txt",
+   "subject": "pareherwenemef",
+   "predicate": "child_of",
+   "object": "pharaoh ramesses ii",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g21",
+   "sentence": "Pareherwenemef (Pre-hir-wonmef, Prehirwenemef, Rehirwenemef) was an ancient Egyptian prince of the 19th dynasty, the third son of Pharaoh Ramesses II, the second by Queen Nefertari."
+  },
+  {
+   "edge_id": "d31b467a91",
+   "index": 17,
+   "passage": "pareherwenemef.txt",
+   "subject": "pareherwenemef",
+   "predicate": "child_of",
+   "object": "queen nefertari",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g22",
+   "sentence": "Pareherwenemef (Pre-hir-wonmef, Prehirwenemef, Rehirwenemef) was an ancient Egyptian prince of the 19th dynasty, the third son of Pharaoh Ramesses II, the second by Queen Nefertari."
+  },
+  {
+   "edge_id": "92492be90a",
+   "index": 18,
+   "passage": "pareherwenemef.txt",
+   "subject": "pareherwenemef",
+   "predicate": "spouse_of",
+   "object": "queen nefertari",
+   "verdict": "false",
+   "reason": "mother",
+   "gold_fact": null,
+   "sentence": "Pareherwenemef (Pre-hir-wonmef, Prehirwenemef, Rehirwenemef) was an ancient Egyptian prince of the 19th dynasty, the third son of Pharaoh Ramesses II, the second by Queen Nefertari."
+  },
+  {
+   "edge_id": "e836fc38b6",
+   "index": 19,
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "andrew jackson",
+   "predicate": "member_of",
+   "object": "congress",
+   "verdict": "false",
+   "reason": "unstated",
+   "gold_fact": null,
+   "sentence": "Barbour returned to Congress in 1827 as an ally of Andrew Jackson."
+  },
+  {
+   "edge_id": "74a44a956e",
+   "index": 20,
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "congress",
+   "predicate": "founded_by",
+   "object": "andrew jackson",
+   "verdict": "false",
+   "reason": "nonsense",
+   "gold_fact": null,
+   "sentence": "Barbour returned to Congress in 1827 as an ally of Andrew Jackson."
+  },
+  {
+   "edge_id": "ba37d23c8f",
+   "index": 21,
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "congress",
+   "predicate": "founded_by",
+   "object": "philip pendleton barbour",
+   "verdict": "false",
+   "reason": "nonsense",
+   "gold_fact": null,
+   "sentence": "Barbour returned to Congress in 1827 as an ally of Andrew Jackson."
+  },
+  {
+   "edge_id": "c53428139b",
+   "index": 22,
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "born_in",
+   "object": "gordonsville",
+   "verdict": "true",
+   "reason": null,
+   "gold_fact": "g26",
+   "sentence": "Born in Gordonsville, Virginia, Barbour established a legal career in Gordonsville after studying at the College of William & Mary."
+  },
+  {
+   "edge_id": "edf2d121fe",
+   "index": 23,
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "educated_at",
+   "object": "college of william mary",
+   "verdict": "true",
+   "reason": null,
+   "gold_fact": "g27",
+   "sentence": "Born in Gordonsville, Virginia, Barbour established a legal career in Gordonsville after studying at the College of William & Mary."
+  },
+  {
+   "edge_id": "694a4779cf",
+   "index": 24,
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "employed_by",
+   "object": "court",
+   "verdict": "true",
+   "reason": null,
+   "gold_fact": "g25",
+   "sentence": "Barbour served on the Court until his death in 1841."
+  },
+  {
+   "edge_id": "dfbdf55b83",
+   "index": 25,
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "employed_by",
+   "object": "supreme court",
+   "verdict": "true",
+   "reason": null,
+   "gold_fact": "g25",
+   "sentence": "President Jackson appointed Barbour to the Supreme Court in 1835 to fill a vacancy caused by the resignation in 1835 of Gabriel Duvall (December 6, 1752 – March 6, 1844) ."
+  },
+  {
+   "edge_id": "8f1b5bf10d",
+   "index": 26,
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "employed_by",
+   "object": "united states district court for the eastern district of virginia",
+   "verdict": "true",
+   "reason": null,
+   "gold_fact": "g30",
+   "sentence": "Barbour served in Congress until 1830, when he accepted appointment as a judge of the United States District Court for the Eastern District of Virginia."
+  },
+  {
+   "edge_id": "b7b51c906b",
+   "index": 27,
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "member_of",
+   "object": "congress",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g29",
+   "sentence": "He served a single term as Speaker from 1821 to 1823 and declined to seek re-election to Congress in 1824."
+  },
+  {
+   "edge_id": "64cd487cc3",
+   "index": 28,
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "member_of",
+   "object": "democratic republican party",
+   "verdict": "true",
+   "reason": null,
+   "gold_fact": "g28",
+   "sentence": "Barbour won election to the House of Representatives in 1814 as a member of the Democratic-Republican Party."
+  },
+  {
+   "edge_id": "9e40cf98c5",
+   "index": 29,
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "member_of",
+   "object": "supreme court of the united states",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g24",
+   "sentence": "Philip Pendleton Barbour (May 25, 1783 – February 25, 1841) was the tenth Speaker of the United States House of Representatives and an Associate Justice of the Supreme Court of the United States."
+  },
+  {
+   "edge_id": "cf2134da8d",
+   "index": 30,
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "member_of",
+   "object": "united states house of representatives",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g23",
+   "sentence": "Philip Pendleton Barbour (May 25, 1783 – February 25, 1841) was the tenth Speaker of the United States House of Representatives and an Associate Justice of the Supreme Court of the United States."
+  },
+  {
+   "edge_id": "a6b03e0b61",
+   "index": 31,
+   "passage": "ramesses-ii.txt",
+   "subject": "new kingdom",
+   "predicate": "founded_by",
+   "object": "ramesses ii",
+   "verdict": "false",
+   "reason": "period",
+   "gold_fact": null,
+   "sentence": "He is often regarded as the greatest, most celebrated, and most powerful pharaoh of the New Kingdom."
+  },
+  {
+   "edge_id": "4a0d11f2dd",
+   "index": 32,
+   "passage": "ramesses-ii.txt",
+   "subject": "nineteenth dynasty of egypt",
+   "predicate": "founded_by",
+   "object": "ramesses ii",
+   "verdict": "false",
+   "reason": "successor",
+   "gold_fact": null,
+   "sentence": "Ramesses II (variously also spelt Rameses or Ramses (\"Ra is the one who bore him\" >); – July or August 1213; reigned 1279–1213 BC), also known as Ramesses the Great, was the third pharaoh of the Nineteenth Dynasty of Egypt."
+  },
+  {
+   "edge_id": "ae0a3bc803",
+   "index": 33,
+   "passage": "ramesses-ii.txt",
+   "subject": "nineteenth dynasty of egypt",
+   "predicate": "founded_by",
+   "object": "ramesses the great",
+   "verdict": "false",
+   "reason": "successor",
+   "gold_fact": null,
+   "sentence": "Ramesses II (variously also spelt Rameses or Ramses (\"Ra is the one who bore him\" >); – July or August 1213; reigned 1279–1213 BC), also known as Ramesses the Great, was the third pharaoh of the Nineteenth Dynasty of Egypt."
+  },
+  {
+   "edge_id": "774a35d56b",
+   "index": 34,
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses ii",
+   "predicate": "has_nationality",
+   "object": "egypt",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g34",
+   "sentence": "At fourteen, he was appointed prince regent by his father, Seti I. He is believed to have taken the throne in his late teens and is known to have ruled Egypt from 1279 to 1213 BC."
+  },
+  {
+   "edge_id": "6c0362d8ba",
+   "index": 35,
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses ii",
+   "predicate": "has_nationality",
+   "object": "egyptian",
+   "verdict": "false",
+   "reason": "evidence",
+   "gold_fact": null,
+   "sentence": "Ramesses II led several military expeditions into the Levant, reasserting Egyptian control over Canaan."
+  },
+  {
+   "edge_id": "5b54eea32a",
+   "index": 36,
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses ii",
+   "predicate": "member_of",
+   "object": "egyptologists",
+   "verdict": "false",
+   "reason": "unrelated",
+   "gold_fact": null,
+   "sentence": "Manetho attributes Ramesses II a reign of 66 years and 2 months; most Egyptologists today believe he assumed the throne on May 31, 1279 BC, based on his known accession date of III Season of the Harvest, day 27."
+  },
+  {
+   "edge_id": "58c9c6c7bd",
+   "index": 37,
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses ii",
+   "predicate": "member_of",
+   "object": "new kingdom",
+   "verdict": "false",
+   "reason": "period",
+   "gold_fact": null,
+   "sentence": "He is often regarded as the greatest, most celebrated, and most powerful pharaoh of the New Kingdom."
+  },
+  {
+   "edge_id": "5cf0e0a4ee",
+   "index": 38,
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses ii",
+   "predicate": "member_of",
+   "object": "nineteenth dynasty of egypt",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g33",
+   "sentence": "Ramesses II (variously also spelt Rameses or Ramses (\"Ra is the one who bore him\" >); – July or August 1213; reigned 1279–1213 BC), also known as Ramesses the Great, was the third pharaoh of the Nineteenth Dynasty of Egypt."
+  },
+  {
+   "edge_id": "2ae4681b3b",
+   "index": 39,
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses the great",
+   "predicate": "member_of",
+   "object": "nineteenth dynasty of egypt",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g33",
+   "sentence": "Ramesses II (variously also spelt Rameses or Ramses (\"Ra is the one who bore him\" >); – July or August 1213; reigned 1279–1213 BC), also known as Ramesses the Great, was the third pharaoh of the Nineteenth Dynasty of Egypt."
+  },
+  {
+   "edge_id": "3a37ed2897",
+   "index": 40,
+   "passage": "sextus-barbour.txt",
+   "subject": "dr sextus barbour",
+   "predicate": "has_nationality",
+   "object": "american",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g35",
+   "sentence": "Dr. Sextus Barbour (July 26, 1813 – December 20, 1848) was a prominent American physician and planter."
+  },
+  {
+   "edge_id": "67dbd38acc",
+   "index": 41,
+   "passage": "sextus-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "employed_by",
+   "object": "united states supreme court",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g37",
+   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family."
+  },
+  {
+   "edge_id": "cc5de4e14a",
+   "index": 42,
+   "passage": "sextus-barbour.txt",
+   "subject": "sextus barbour",
+   "predicate": "employed_by",
+   "object": "united states supreme court",
+   "verdict": "false",
+   "reason": "subject",
+   "gold_fact": null,
+   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family."
+  },
+  {
+   "edge_id": "5ec39a025e",
+   "index": 43,
+   "passage": "sextus-barbour.txt",
+   "subject": "sextus barbour",
+   "predicate": "has_nationality",
+   "object": "american",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g35",
+   "sentence": "Dr. Sextus Barbour (July 26, 1813 – December 20, 1848) was a prominent American physician and planter."
+  },
+  {
+   "edge_id": "96c0a1c438",
+   "index": 44,
+   "passage": "sextus-barbour.txt",
+   "subject": "sextus barbour",
+   "predicate": "member_of",
+   "object": "barbour political family",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g49",
+   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family."
+  },
+  {
+   "edge_id": "f2f3c0ecd2",
+   "index": 45,
+   "passage": "stiff-upper-lips.txt",
+   "subject": "brian glover",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g46",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "edge_id": "00f27bc837",
+   "index": 46,
+   "passage": "stiff-upper-lips.txt",
+   "subject": "georgina cates",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g41",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "edge_id": "0ebbd21f03",
+   "index": 47,
+   "passage": "stiff-upper-lips.txt",
+   "subject": "merchant ivory",
+   "predicate": "has_nationality",
+   "object": "british",
+   "verdict": "false",
+   "reason": "unstated",
+   "gold_fact": null,
+   "sentence": "It is a broad parody of British period films, especially the lavish Merchant-Ivory productions of the 1980s and early 1990s."
+  },
+  {
+   "edge_id": "3ae49b6e51",
+   "index": 48,
+   "passage": "stiff-upper-lips.txt",
+   "subject": "peter ustinov",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g45",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "edge_id": "1303b14cff",
+   "index": 49,
+   "passage": "stiff-upper-lips.txt",
+   "subject": "prunella scales",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g44",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "edge_id": "6c54f66a33",
+   "index": 50,
+   "passage": "stiff-upper-lips.txt",
+   "subject": "robert portal",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g42",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "edge_id": "fb7eb4ac79",
+   "index": 51,
+   "passage": "stiff-upper-lips.txt",
+   "subject": "samuel west",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g43",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "edge_id": "2b760c93a3",
+   "index": 52,
+   "passage": "stiff-upper-lips.txt",
+   "subject": "sean pertwee",
+   "predicate": "starred_in",
+   "object": "stiff upper lips",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g40",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "edge_id": "8e19dba7cb",
+   "index": 53,
+   "passage": "stiff-upper-lips.txt",
+   "subject": "stiff upper lips",
+   "predicate": "directed_by",
+   "object": "gary sinyor",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g39",
+   "sentence": "Stiff Upper Lips is a 1998 film directed by Gary Sinyor and starring Sean Pertwee, Georgina Cates, Robert Portal, Samuel West, Prunella Scales, Peter Ustinov, and Brian Glover in his final film role."
+  },
+  {
+   "edge_id": "e6e4e6e007",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "member_of",
+   "object": "congress",
+   "verdict": "true",
+   "reason": null,
+   "gold_fact": "g29",
+   "sentence": "Barbour returned to Congress in 1827 as an ally of Andrew Jackson.",
+   "index": null,
+   "graph": "graph.edited.json only"
+  }
+ ],
+ "person_check": {
+  "what": "a person read these edges and gold facts against their sentences, on 2026-12-06",
+  "edges_checked": [
+   "8e19dba7cb",
+   "3f36c002f8",
+   "4e87d51b4d",
+   "58c9c6c7bd",
+   "a6b03e0b61",
+   "b7b51c906b",
+   "c3cba0c823",
+   "36bc8b340e",
+   "6b78974c2f",
+   "b5a8b5072c",
+   "96c0a1c438",
+   "82f11da9f0",
+   "5ffb7f1f79",
+   "107b6026fc",
+   "6c0362d8ba",
+   "cc5de4e14a",
+   "9e40cf98c5",
+   "edf2d121fe",
+   "2ae4681b3b",
+   "d31b467a91",
+   "92492be90a",
+   "93ab73a35e",
+   "e836fc38b6"
+  ],
+  "gold_facts_checked": [
+   "g18",
+   "g31",
+   "g47"
+  ],
+  "edges_agreed": 21,
+  "edges_changed": {
+   "b5a8b5072c": "ambiguous -> true (gold g48)",
+   "96c0a1c438": "ambiguous -> true (gold g49)"
+  },
+  "gold_facts_agreed": 3
+ }
+}
