@@ -1,8 +1,14 @@
+# extract-demo: a knowledge graph from eight Wikipedia passages, in one command
+
+By default it runs with no LLM, on CPU. The same demo can also run an LLM pipeline on the same passages
+(`docs/agentic-runs.md`) and score any graph against an answer key.
+
 ## Demo (2 min 13 s)
 
-[![KGSpin demo: a coding agent runs PROMPT.md on two passages; KGSpin deterministic gives the same graph twice, KGSpin agentic a different graph each run](media/demo-preview.gif)](media/demo.mp4)
+[![KGSpin demo: a coding agent runs PROMPT.md on two passages; KGSpin deterministic gives the same graph twice, KGSpin agentic a different graph each run](media/demo-preview.gif)](https://kgspin.pro/media/demos/deterministic-extract-demo.mp4)
 
-A recording of a coding agent running `PROMPT.md` (see "The quick way" below) on two of the demo's passages:
+A recording (the same file is in this folder as `media/demo.mp4`) of a coding agent running `PROMPT.md` (see "The
+quick way" below) on two of the demo's passages:
 - **KGSpin deterministic, twice:** the identical graph both times.
 - **KGSpin agentic, twice:** a different graph each run. The dashboard in the video labels it "LLM pipeline".
 - **Scored:** both pipelines against one answer key.
@@ -13,6 +19,19 @@ is cut; the outputs are untouched. The scores are in-sample: the two passages ar
 
 **The numbers in the video are from that one recorded run.** KGSpin agentic gives different numbers on every run, so
 yours will differ from the video's, and from one run to the next.
+
+## The quick way: one prompt to a coding agent
+
+`PROMPT.md` is a plain-text prompt for any coding agent that can run commands in a terminal. Its setup half clones
+and installs everything and downloads the models; its run half takes two passages that share an entity through the
+deterministic pipeline twice and an LLM pipeline twice, joins each run's passages on their shared entities, compares
+the runs, scores each against one answer key, traces one edge to its sentence, and fills `dashboard.template.html`
+into one page. Every number on the page is copied from a command's output.
+
+- **It needs an LLM provider key** in your environment (`docs/agentic-runs.md`). In our runs the two LLM runs cost
+  about USD 0.005 together, and each took 4 to 7 minutes.
+- **The steps below are the same commands by hand.** The bundle-edit and refused-edit walkthroughs stay in "Edits"
+  below and in `docs/edit-a-bundle.md`.
 
 ## The default demo by hand
 
@@ -30,47 +49,18 @@ cd kgspin-core && uv sync && cd ..
 cd kgspin-examples/extract-demo
 PY=$PWD/../../kgspin-core/.venv/bin/python
 BP=$PWD/../../kgspin-blueprint
-EDIT_HE=/tmp/edit-he.yaml; cp $BP/examples/twowiki-sr.v6.3.48.yaml $EDIT_HE && patch -s $EDIT_HE < edits/remove-he.diff
-EDIT=/tmp/edit.yaml; cp $BP/examples/twowiki-sr.v6.3.48.yaml $EDIT && patch -s $EDIT < edits/bad-edit-symmetric.diff
 $PY demo.py extract --python $PY --blueprint $BP --allow-model-download
 $PY demo.py compare graph.saved.json graph.json
 $PY demo.py score
 $PY demo.py show-edge 8e19dba7cb
-diff $BP/examples/twowiki-sr.v6.3.48.yaml $EDIT_HE
-$PY demo.py compare graph.json graph.edited.json
-cd $BP
-diff examples/twowiki-sr.v6.3.48.yaml $EDIT
-PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.v63.compile_v63 --instance $EDIT --output /tmp/edit.json
 ```
 
 - All six are cloned side by side: kgspin-core installs kgspin-errors and kgspin-interface from the folders beside it
   (as in kgspin-core's README), and kgspin-loom is used only by the optional resolve step ("Run it", step 7) and by
   `PROMPT.md`, not by the commands above.
-- `PY` and `BP` are absolute paths because the last two commands run from `$BP`.
 - `--allow-model-download` fetches the models on the first run only: about 3.2 GB, which takes extra time (see
   "Run it" below).
 - `--python` and `--blueprint` repeat `demo.py`'s defaults in this layout. They are written out here in full.
-- `graph.edited.json` ships with the demo: it was extracted beforehand with the bundle compiled from `$EDIT_HE` (see
-  "Edits").
-- The last command is refused by design, and writes nothing.
-
-# extract-demo: a knowledge graph from eight Wikipedia passages, in one command
-
-By default it runs with no LLM, on CPU. The same demo can also run an LLM pipeline on the same passages
-(`docs/agentic-runs.md`) and score any graph against an answer key.
-
-## The quick way: one prompt to a coding agent
-
-`PROMPT.md` is a plain-text prompt for any coding agent that can run commands in a terminal. Its setup half clones
-and installs everything and downloads the models; its run half takes two passages that share an entity through the
-deterministic pipeline twice and an LLM pipeline twice, joins each run's passages on their shared entities, compares
-the runs, scores each against one answer key, traces one edge to its sentence, and fills `dashboard.template.html`
-into one page. Every number on the page is copied from a command's output.
-
-- **It needs an LLM provider key** in your environment (`docs/agentic-runs.md`). In our runs the two LLM runs cost
-  about USD 0.005 together, and each took 4 to 7 minutes.
-- **The steps below are the same commands by hand.** The bundle-edit and refused-edit walkthroughs stay in "Edits"
-  below and in `docs/edit-a-bundle.md`.
 
 `demo.py` runs kgspin-core's own extractor on the passages in `passages/` and writes one graph:
 - **Bundle:** the compiled 2Wiki bundle `examples/twowiki-sr.v6.3.48.compiled.json` in kgspin-blueprint: v6.3.48 plus 12 self-reference words (*he*, *she*,
@@ -223,6 +213,23 @@ triple    stiff upper lips --directed_by--> gary sinyor   (raw, as extracted)
 
 Both edits are made to a copy of the shipped YAML, `examples/twowiki-sr.v6.3.48.yaml` in kgspin-blueprint. The
 diffs are in `edits/`. A compiled bundle is never edited by hand: it is rebuilt with blueprint's own compiler.
+
+**The commands, continuing the demo by hand above** (in the same shell, so `PY` and `BP` are set):
+
+```bash
+EDIT_HE=/tmp/edit-he.yaml; cp $BP/examples/twowiki-sr.v6.3.48.yaml $EDIT_HE && patch -s $EDIT_HE < edits/remove-he.diff
+EDIT=/tmp/edit.yaml; cp $BP/examples/twowiki-sr.v6.3.48.yaml $EDIT && patch -s $EDIT < edits/bad-edit-symmetric.diff
+diff $BP/examples/twowiki-sr.v6.3.48.yaml $EDIT_HE
+$PY demo.py compare graph.json graph.edited.json
+cd $BP
+diff examples/twowiki-sr.v6.3.48.yaml $EDIT
+PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.v63.compile_v63 --instance $EDIT --output /tmp/edit.json
+```
+
+- `PY` and `BP` are absolute paths because the last two commands run from `$BP`.
+- `graph.edited.json` ships with the demo: it was extracted beforehand with the bundle compiled from `$EDIT_HE` (see
+  the first edit below).
+- The last command is refused by design, and writes nothing.
 
 **One changed cue (`edits/remove-he.diff`):** remove `he` from the 12 self-reference words.
 - **What it means:** "He" no longer stands for the passage's subject.
