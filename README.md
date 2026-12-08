@@ -8,5 +8,5 @@ the same passages ([`extract-demo/docs/agentic-runs.md`](extract-demo/docs/agent
 The fastest way in is [`extract-demo/PROMPT.md`](extract-demo/PROMPT.md): give it to a coding agent that can run
 commands in a terminal, and it installs everything and runs two passages through KGSpin deterministic twice and
 KGSpin agentic twice (the agentic runs need an LLM provider key). The
-[demo video (2 min 13 s)](https://kgspin.pro/media/demos/deterministic-extract-demo.mp4) shows one such run: the
-same graph from both deterministic runs, a different graph from each agentic run.
+[demo video (2 min 13 s)](extract-demo/README.md#demo-2-min-13-s), which plays at the top of the demo's README,
+shows one such run: the same graph from both deterministic runs, a different graph from each agentic run.

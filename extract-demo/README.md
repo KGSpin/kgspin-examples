@@ -5,7 +5,7 @@ By default it runs with no LLM, on CPU. The same demo can also run an LLM pipeli
 
 ## Demo (2 min 13 s)
 
-[![KGSpin demo: a coding agent runs PROMPT.md on two passages; KGSpin deterministic gives the same graph twice, KGSpin agentic a different graph each run](media/demo-preview.gif)](https://kgspin.pro/media/demos/deterministic-extract-demo.mp4)
+https://github.com/user-attachments/assets/3817a236-e57c-4f77-b6ad-d1d0ad0ac44f
 
 A recording (the same file is in this folder as `media/demo.mp4`) of a coding agent running `PROMPT.md` (see "The
 quick way" below) on two of the demo's passages:
@@ -460,3 +460,4 @@ extraction run can resolve its entities to canonical records in the same pass, w
 | `prompts/write-an-answer-key.md` | a prompt that drafts an answer key (not tested against a model) |
 | `test_demo.py` | runs `extract` twice and asserts the same hash; model-free tests of `score --gold`, `diff --all`/`--json` and the demo's pinned score |
 | `NOTICE` | article titles and the Wikipedia attribution |
+| `media/` | `demo.mp4`, the recording shown at the top (2 min 13 s); `demo-preview.gif`, a short silent loop from it; `poster.png`, a still frame |
