@@ -181,6 +181,18 @@ def test_score_gold_matching_rule(tmp_path):
     assert demo.key_fold("Brisel Analytics, L.L.C.") == "brisel analytics l l c"
 
 
+def test_norm_drops_trademark_signs():
+    """TM, R, SM, C and P signs become a separator before NFKD (which would spell TM and SM out as letters); plain
+    names are unchanged."""
+    demo = _demo()
+    assert demo.norm("Intel® Arc™") == "intel arc"
+    assert demo.norm("Simrad AutoCaptain™ Autonomous") == "simrad autocaptain autonomous"
+    assert demo.norm("Acme℠ Labs© Sound℗") == "acme labs sound"
+    for plain, folded in (("Intel Arc", "intel arc"), ("Gary Sinyor", "gary sinyor"), ("Ramessès II", "ramesses ii"),
+                          ("Acme Corp., Inc.", "acme corp inc"), ("ArcTM", "arctm")):
+        assert demo.norm(plain) == folded
+
+
 def test_score_gold_cli(tmp_path, capsys):
     demo = _demo()
     key = _key(tmp_path)

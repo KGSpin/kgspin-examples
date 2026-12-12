@@ -25,7 +25,7 @@ but check its HippoRAG 2 replies first (below): HippoRAG's parse reads only a `{
     finds 27 of the 496 facts; with the map, 123.
 - **Your text of a filing will not be byte-for-byte ours.** We have not measured how much that moves the count.
 - **Matching rule:** a fact counts when an edge has the same relation and both names match after case and accent
-  folding, in either direction.
+  folding (trademark signs dropped), in either direction.
 
 ## 1. Set up
 
@@ -123,6 +123,9 @@ the short run first and look at the `hipporag` line: a run whose edges are near 
 result. `tenk-hipporag/save/<TICKER>.openie.json` holds each chunk's entities and triples.
 
 ## Our runs
+
+*2026-12-12:* `demo.py` now drops trademark signs (™ ® ℠ © ℗) from names before it folds them. Every graph on this
+page was rebuilt and scored again with it, including the earlier larger-model runs below; no count changed.
 
 One run each, December 2026, on the eight filings of the answer key: `meta-llama/llama-3.1-8b-instruct`,
 endpoint `deepinfra/fp8` (DeepInfra, fp8), USD 0.02 / 0.04 per million input / output tokens, temperature 0.

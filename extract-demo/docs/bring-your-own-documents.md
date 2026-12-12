@@ -164,9 +164,13 @@ note: 16 of the 60 facts carry a known-issue code (answer-keys/README.md); they 
 Read the "no fact" edges before you call them wrong: precision against a key that leaves out true facts is a lower
 bound. The matching rule is in `docs/answer-key-format.md`.
 
-**This is not the published four-flow number.** The sample key's eight filings score 193 of 496 right
-relations with this demo (200 of 496 pairs). In our own four-flow run, on an earlier build of the bundle and engine,
-they scored 207 of 496; this demo runs two of the four flows (`discovery_deep` and `fan_out_deep`) and scores 193.
+**This is not the published four-flow number.** The sample key's eight filings score 194 of 496 right
+relations with this demo (201 of 496 pairs). In our own four-flow run, on an earlier build of the bundle and engine,
+they scored 207 of 496; this demo runs two of the four flows (`discovery_deep` and `fan_out_deep`) and scores 194.
+
+*2026-12-12:* `demo.py` now drops trademark signs (™ ® ℠ © ℗) from names before it folds them. It used to spell ™
+out as the letters "TM", so Intel's "Intel® Arc™" became the node `intel arctm` and missed the key's "Intel Arc".
+Before this change these figures were 193 and 200 pairs; the graph of the default demo is unchanged.
 
 ## 7. Edit one bundle value
 

@@ -62,12 +62,16 @@ def _name(object_id: str) -> str:
 
 
 _NON_ALNUM = re.compile(r"[^a-z0-9]+")
+#: trademark-type signs (TM, R, SM, C, P), each made a separator BEFORE NFKD: NFKD spells TM and SM out as letters,
+#: which would turn "Intel® Arc™" into "intel arctm"
+_MARK_SIGNS = str.maketrans({c: " " for c in "\u2122\u00ae\u2120\u00a9\u2117"})
 IN_SAMPLE = "in-sample (training data)"
 
 
 def norm(s: object) -> str:
-    """Matching key: accents folded, case folded, every run of non-alphanumerics one space."""
-    s = unicodedata.normalize("NFKD", str(s))
+    """Matching key: trademark-type signs dropped, accents folded, case folded, every run of non-alphanumerics one
+    space."""
+    s = unicodedata.normalize("NFKD", str(s).translate(_MARK_SIGNS))
     s = "".join(c for c in s if not unicodedata.combining(c))
     return _NON_ALNUM.sub(" ", s.casefold()).strip()
 
