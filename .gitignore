@@ -2,3 +2,6 @@ graph.json
 __pycache__/
 .venv/
 demo-run/
+extract-demo/.env
+extract-demo/tenk-agentic/
+extract-demo/tenk-hipporag/

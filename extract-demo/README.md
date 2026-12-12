@@ -396,6 +396,8 @@ wall_s                        60.4
 - `docs/agentic-runs.md` covers the key set-up, cost and run-to-run variation.
 - `docs/edit-a-bundle.md` walks through two bundle edits on these passages, one deterministic and one agentic,
   each with the `diff` it produced.
+- `docs/ten-k-llm-runs.md` runs two LLM pipelines, KGSpin agentic and HippoRAG 2, on your own copies of the
+  answer key's filings with one cheap OpenRouter model (`tenk_llm.py`), and scores both against the key.
 
 **Your own documents.** `docs/bring-your-own-documents.md` walks through one 10-K end to end: fetch, the
 subjects file, the bundle and document type, extract, `show-edge`, `score --gold` against the sample answer key,
@@ -457,6 +459,10 @@ extraction run can resolve its entities to canonical records in the same pass, w
 | `docs/choosing-a-pipeline.md` | the eight pipelines and when to pick which |
 | `docs/agentic-runs.md` | running an agentic pipeline: provider keys, cost, run-to-run variation |
 | `docs/edit-a-bundle.md` | two bundle edits and what each changed |
+| `docs/ten-k-llm-runs.md` | KGSpin agentic and HippoRAG 2 on your 10-K filings with one cheap model, scored against the key |
+| `tenk_llm.py` | the two LLM pipelines on 10-K filings (`agentic`, `hipporag`, `score`); `.env.example` names its settings |
+| `answer-keys/predicate-map.json` | 85 phrases mapping free-text predicates onto the finance bundle's six relations (for HippoRAG 2) |
+| `test_tenk_llm.py` | model-free tests of `tenk_llm.py`: chunking, the predicate map, the reply parse, the scored graph |
 | `prompts/write-an-answer-key.md` | a prompt that drafts an answer key (not tested against a model) |
 | `test_demo.py` | runs `extract` twice and asserts the same hash; model-free tests of `score --gold`, `diff --all`/`--json` and the demo's pinned score |
 | `NOTICE` | article titles and the Wikipedia attribution |
