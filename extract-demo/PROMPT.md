@@ -40,7 +40,7 @@ git clone https://github.com/kgspin/kgspin-examples.git
 cd kgspin-core && uv sync --extra openai && cd ..
 ```
 
-**3. Download the models once** (about 3.2 GB; this takes a few extra minutes on the first run only):
+**3. Download the models once** (about 3.4 GB; this takes a few extra minutes on the first run only):
 
 ```bash
 cd kgspin-examples/extract-demo

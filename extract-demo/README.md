@@ -1,4 +1,4 @@
-# extract-demo: a knowledge graph from eight Wikipedia passages, in one command
+# extract-demo: a knowledge graph from eight Wikipedia passages, run from clones
 
 By default it runs with no LLM, on CPU. The same demo can also run an LLM pipeline on the same passages
 (`docs/agentic-runs.md`) and score any graph against an answer key.
@@ -49,70 +49,32 @@ cd kgspin-core && uv sync && cd ..
 cd kgspin-examples/extract-demo
 PY=$PWD/../../kgspin-core/.venv/bin/python
 BP=$PWD/../../kgspin-blueprint
-$PY demo.py extract --python $PY --blueprint $BP --allow-model-download
-$PY demo.py compare graph.saved.json graph.json
-$PY demo.py score
-$PY demo.py show-edge 8e19dba7cb
+$PY demo.py extract --python $PY --blueprint $BP --allow-model-download   # 1. build graph.json (first run downloads models)
+$PY demo.py compare graph.saved.json graph.json                           # 2. the shipped graph vs yours: IDENTICAL
+$PY demo.py score                                                         # 3. precision / recall / F1 (in-sample)
+$PY demo.py show-edge 8e19dba7cb                                          # 4. one edge, its sentence, the span marked
+$PY demo.py compare graph.json graph.edited.json                          # 5. what one changed cue does (see Edits)
+$PY demo.py make-records                                                  # 6. (optional) canonical records from the titles
+$PY demo.py resolve --loom ../../kgspin-loom/src                          # 7. (optional) raw + canonical names
+$PY demo.py diff graph.json graph.resolved.json                           # 8. (optional) same edges, canonical ends shown
 ```
 
 - All six are cloned side by side. kgspin-core's `uv sync` installs kgspin-errors and kgspin-interface from their
   public repositories, at the release tags pinned in kgspin-core's `pyproject.toml` (`[tool.uv.sources]`), not
   from the folders beside it. Those two clones are there to read or to change (install a changed one with
-  `uv pip install -e ../kgspin-interface`). kgspin-loom is used only by the optional resolve step ("Run it",
-  step 7) and by `PROMPT.md`, not by the commands above.
-- `--allow-model-download` fetches the models on the first run only: about 3.2 GB, which takes extra time (see
-  "Run it" below).
+  `uv pip install -e ../kgspin-interface`). kgspin-loom is used only by the optional resolve step (step 7) and by
+  `PROMPT.md`.
+- `--allow-model-download` lets the runner fetch the models it uses from their publishers, on the first run only:
+  about 3.4 GB, which takes extra time. These are third-party weights; see kgspin-core's README, "Models". After
+  that a run takes around a minute, reading them from the local cache.
 - `--python` and `--blueprint` repeat `demo.py`'s defaults in this layout. They are written out here in full.
+- Step 7 imports kgspin-loom. Pass `--loom` with a checkout's `src` folder, or omit it if loom is installed in the
+  venv.
 
-`demo.py` runs kgspin-core's own extractor on the passages in `passages/` and writes one graph:
-- **Bundle:** the compiled 2Wiki bundle `examples/twowiki-sr.v6.3.48.compiled.json` in kgspin-blueprint: v6.3.48 plus 12 self-reference words (*he*, *she*,
-  *his*, *her*, *him*, *the film*, *the album*, *the song*, *the band*, *the series*, *the novel*, *the company*). These
-  let a pronoun or "the film" stand for the passage's subject.
-- **Subject:** each passage's title is passed to the engine as the passage's subject, minus a trailing parenthetical,
-  so *The Adventurer (magazine)* becomes *The Adventurer*. Person titles also carry their surname as an alias
-  (`passages/protagonists.json`). An alias is used only when it is an alphabetic word of at least 3 letters that is
-  not a numeral or an ordinal, so *Ramesses II* gets no alias "II".
-  - Before extraction, kgspin-core's own matcher checks that the text writes the title or its alias. If it doesn't,
-    that passage runs with no subject.
-  - If the engine still cannot seat the subject, that passage is run again with no subject. `extract` says so when
-    it happens.
-- **Flows:** `discovery_deep` and `fan_out_deep` from kgspin-blueprint's `references/flows/`, the flows the 2Wiki
-  benchmark ran, run **in parallel** (one runner process each). Their outputs are merged per passage exactly as the 2Wiki benchmark's deterministic arm builds its graph:
-  - one node per normalised name, with every type label either flow gave it;
-  - every edge of either flow, with exact duplicates kept once.
-
-  So this is the same kind of graph the benchmark scores. `--flow discovery_deep` or `--flow fan_out_deep` runs one
-  pipeline alone; the default is both, merged.
 - **Requirements:** no LLM, no API key, CPU only. (The agentic pipelines are the exception: they call an LLM; see
   `docs/agentic-runs.md`.)
-- **Systems:** tested on macOS (Apple silicon). On Linux, the install and quickstart are checked on Ubuntu in CI, and parts
-  of the pipeline have run on cloud Linux machines; full end-to-end runs on Linux are untested. Windows is untested.
-  Both should work.
-
-`demo.py` is standard-library Python. It calls `scripts/spec/run_v63_extract.py` as a subprocess.
-
-## Run it
-
-From a kgspin-examples checkout, with kgspin-core (after `uv sync` in it), kgspin-errors, kgspin-interface and
-kgspin-blueprint checked out next to kgspin-examples (and kgspin-loom for the optional step 7):
-
-```bash
-cd extract-demo
-../../kgspin-core/.venv/bin/python demo.py extract --allow-model-download   # 1. build graph.json (first run downloads models)
-../../kgspin-core/.venv/bin/python demo.py compare graph.saved.json graph.json   # 2. the shipped graph vs yours: IDENTICAL
-../../kgspin-core/.venv/bin/python demo.py score                            # 3. precision / recall / F1 (in-sample)
-../../kgspin-core/.venv/bin/python demo.py show-edge 8e19dba7cb             # 4. one edge, its sentence, the span marked
-../../kgspin-core/.venv/bin/python demo.py compare graph.json graph.edited.json  # 5. what one changed cue does (see Edits)
-../../kgspin-core/.venv/bin/python demo.py make-records                     # 6. (optional) canonical records from the titles
-../../kgspin-core/.venv/bin/python demo.py resolve --loom ../../kgspin-loom/src   # 7. (optional) raw + canonical names
-../../kgspin-core/.venv/bin/python demo.py diff graph.json graph.resolved.json      # 8. same edges, canonical ends shown
-```
-
-Step 7 (optional) imports kgspin-loom. Pass `--loom` with a checkout's `src` folder, or omit it if loom is installed in the venv.
-
-`--allow-model-download` lets the runner fetch the models it uses from their publishers on first use. These are
-third-party weights; see kgspin-core's README, "Models". Downloading them takes extra time on the first run; after
-that a run takes around a minute, reading them from the local cache.
+- **Systems:** tested on macOS (Apple silicon). On Linux, the install and quickstart are checked on Ubuntu in CI, and
+  parts of the pipeline have run on cloud Linux machines. Linux and Windows should work but are untested end to end.
 
 ## The default run, step by step
 
@@ -354,7 +316,7 @@ $PY demo.py show-edge <an edge id from my-10k.json> my-10k.json --passages ~/my-
   `passages/` folder. Without them, `extract` runs the demo as before.
 - `show-edge` needs the same `--passages` to find the sentence.
 - Edge ids are the `id` fields in `my-10k.json`.
-- On a first run, add `--allow-model-download` to `extract` (see "Run it").
+- On a first run, add `--allow-model-download` to `extract` (see "The default demo by hand").
 
 **What to expect.** Our run on Item 1 of one 10-K (36 KB of text, one passage) printed this (our file name shortened
 to `item1`, our paths to yours):
@@ -440,6 +402,30 @@ written in the same shape.
 **ROADMAP.** Resolving names to canonical records is demo code today: a subcommand of `demo.py` over records built
 from the passage titles. It is planned as an engine or kgspin-loom feature, with a pipeline flag, so that an
 extraction run can resolve its entities to canonical records in the same pass, with no separate script.
+
+## How it works
+
+`demo.py` runs kgspin-core's own extractor on the passages in `passages/` and writes one graph:
+- **Bundle:** the compiled 2Wiki bundle `examples/twowiki-sr.v6.3.48.compiled.json` in kgspin-blueprint: v6.3.48 plus 12 self-reference words (*he*, *she*,
+  *his*, *her*, *him*, *the film*, *the album*, *the song*, *the band*, *the series*, *the novel*, *the company*). These
+  let a pronoun or "the film" stand for the passage's subject.
+- **Subject:** each passage's title is passed to the engine as the passage's subject, minus a trailing parenthetical,
+  so *The Adventurer (magazine)* becomes *The Adventurer*. Person titles also carry their surname as an alias
+  (`passages/protagonists.json`). An alias is used only when it is an alphabetic word of at least 3 letters that is
+  not a numeral or an ordinal, so *Ramesses II* gets no alias "II".
+  - Before extraction, kgspin-core's own matcher checks that the text writes the title or its alias. If it doesn't,
+    that passage runs with no subject.
+  - If the engine still cannot seat the subject, that passage is run again with no subject. `extract` says so when
+    it happens.
+- **Flows:** `discovery_deep` and `fan_out_deep` from kgspin-blueprint's `references/flows/`, the flows the 2Wiki
+  benchmark ran, run **in parallel** (one runner process each). Their outputs are merged per passage exactly as the 2Wiki benchmark's deterministic arm builds its graph:
+  - one node per normalised name, with every type label either flow gave it;
+  - every edge of either flow, with exact duplicates kept once.
+
+  So this is the same kind of graph the benchmark scores. `--flow discovery_deep` or `--flow fan_out_deep` runs one
+  pipeline alone; the default is both, merged.
+
+`demo.py` is standard-library Python. It calls `scripts/spec/run_v63_extract.py` as a subprocess.
 
 ## Files
 
