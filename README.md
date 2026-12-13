@@ -10,3 +10,7 @@ commands in a terminal, and it installs everything and runs two passages through
 KGSpin agentic twice (the agentic runs need an LLM provider key). The
 [demo video (2 min 13 s)](extract-demo/README.md#demo-2-min-13-s), which plays at the top of the demo's README,
 shows one such run: the same graph from both deterministic runs, a different graph from each agentic run.
+
+The demo runs from clones that sit side by side, as its README describes. To use KGSpin in your own code, install
+the `kgspin` package, which brings in the engine and the bundles (`pip install kgspin`); install a single kgspin-*
+package only when you need just that part.
