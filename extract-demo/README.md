@@ -271,7 +271,7 @@ cd -; python demo.py extract --bundle /tmp/edit.json --out graph.edited.json
 ## Run it on a 10-K you download
 
 The same `extract` runs on text you supply, with another bundle and another document type. kgspin-blueprint ships a
-finance example bundle for US annual reports (`examples/finance-10k.v6.3.48.compiled.json`; see blueprint's
+finance example bundle for US annual reports (`examples/financial.v6.3.48.compiled.json`; see blueprint's
 `examples/README.md`) and the `sec_filing` document type (`references/genres/sec_filing.GENRE-v6.3.yaml`). No filing
 text ships with this demo: you download one.
 
@@ -307,7 +307,7 @@ count that `extract` prints shows how many passages got theirs).
 ```bash
 PY=../../kgspin-core/.venv/bin/python
 BP=../../kgspin-blueprint
-$PY demo.py extract --bundle $BP/examples/finance-10k.v6.3.48.compiled.json \
+$PY demo.py extract --bundle $BP/examples/financial.v6.3.48.compiled.json \
     --genre $BP/references/genres/sec_filing.GENRE-v6.3.yaml --passages ~/my-10k --out my-10k.json
 $PY demo.py show-edge <an edge id from my-10k.json> my-10k.json --passages ~/my-10k
 ```

@@ -6,7 +6,7 @@ matching rule are in `../docs/answer-key-format.md`. `../docs/bring-your-own-doc
 Workday, end to end.
 
 **Scores against this key are in-sample.** The finance example bundle (kgspin-blueprint
-`examples/finance-10k.v6.3.48.compiled.json`) was fitted on these eight filings and one more, against an earlier
+`examples/financial.v6.3.48.compiled.json`) was fitted on these eight filings and one more, against an earlier
 version of this key, which was later corrected (see [How this key was made and corrected](#how-this-key-was-made-and-corrected)). A score against it says how well the bundle reproduces facts
 it was fitted on. It does not say how well the bundle does on a filing
 it has not seen.
