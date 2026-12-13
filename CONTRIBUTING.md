@@ -36,9 +36,12 @@ Pull requests with unsigned commits cannot be merged. To sign off commits you al
 
 ## Setting up
 
-The examples run kgspin-core and kgspin-blueprint from clones that sit next to this one; kgspin-core installs
-kgspin-errors and kgspin-interface from clones beside it, and kgspin-loom is used only by `extract-demo/`'s optional
-resolve step and its `PROMPT.md`. Each example's `README.md` gives the exact commands; for `extract-demo/`:
+The examples run kgspin-core and kgspin-blueprint from clones that sit next to this one. kgspin-core's `uv sync`
+installs kgspin-errors and kgspin-interface from their public repositories at the tags pinned in its
+`pyproject.toml`, not from the clones beside it; clone those two to read or change them (install a changed one into
+kgspin-core's environment with `uv pip install -e ../kgspin-interface`). kgspin-loom is used only by
+`extract-demo/`'s optional resolve step and its `PROMPT.md`. Each example's `README.md` gives the exact commands;
+for `extract-demo/`:
 
 ```bash
 git clone https://github.com/kgspin/kgspin-errors.git

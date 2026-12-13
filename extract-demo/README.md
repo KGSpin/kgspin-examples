@@ -55,9 +55,11 @@ $PY demo.py score
 $PY demo.py show-edge 8e19dba7cb
 ```
 
-- All six are cloned side by side: kgspin-core installs kgspin-errors and kgspin-interface from the folders beside it
-  (as in kgspin-core's README), and kgspin-loom is used only by the optional resolve step ("Run it", step 7) and by
-  `PROMPT.md`, not by the commands above.
+- All six are cloned side by side. kgspin-core's `uv sync` installs kgspin-errors and kgspin-interface from their
+  public repositories, at the release tags pinned in kgspin-core's `pyproject.toml` (`[tool.uv.sources]`), not
+  from the folders beside it. Those two clones are there to read or to change (install a changed one with
+  `uv pip install -e ../kgspin-interface`). kgspin-loom is used only by the optional resolve step ("Run it",
+  step 7) and by `PROMPT.md`, not by the commands above.
 - `--allow-model-download` fetches the models on the first run only: about 3.2 GB, which takes extra time (see
   "Run it" below).
 - `--python` and `--blueprint` repeat `demo.py`'s defaults in this layout. They are written out here in full.
