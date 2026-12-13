@@ -85,7 +85,9 @@ $PY demo.py show-edge 8e19dba7cb
   pipeline alone; the default is both, merged.
 - **Requirements:** no LLM, no API key, CPU only. (The agentic pipelines are the exception: they call an LLM; see
   `docs/agentic-runs.md`.)
-- **Systems:** developed and run on macOS; the test suites also run on Linux in the hosted checks; Windows is untested.
+- **Systems:** tested on macOS (Apple silicon). On Linux, the install and quickstart are checked on Ubuntu in CI, and parts
+  of the pipeline have run on cloud Linux machines; full end-to-end runs on Linux are untested. Windows is untested.
+  Both should work.
 
 `demo.py` is standard-library Python. It calls `scripts/spec/run_v63_extract.py` as a subprocess.
 
