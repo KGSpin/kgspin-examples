@@ -39,11 +39,11 @@ Eight passages, no LLM, from fresh clones side by side. This is not what the vid
 this README describes:
 
 ```bash
-git clone https://github.com/kgspin/kgspin-errors.git
-git clone https://github.com/kgspin/kgspin-interface.git
-git clone https://github.com/kgspin/kgspin-core.git
-git clone https://github.com/kgspin/kgspin-blueprint.git
-git clone https://github.com/kgspin/kgspin-loom.git
+git clone --branch v0.1.1 https://github.com/kgspin/kgspin-errors.git
+git clone --branch v0.59.1 https://github.com/kgspin/kgspin-interface.git
+git clone --branch v0.3.2 https://github.com/kgspin/kgspin-core.git
+git clone --branch v0.2.1 https://github.com/kgspin/kgspin-blueprint.git
+git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
 git clone https://github.com/kgspin/kgspin-examples.git
 cd kgspin-core && uv sync && cd ..
 cd kgspin-examples/extract-demo
