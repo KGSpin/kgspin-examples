@@ -41,8 +41,8 @@ this README describes:
 ```bash
 git clone --branch v0.1.1 https://github.com/kgspin/kgspin-errors.git
 git clone --branch v0.59.1 https://github.com/kgspin/kgspin-interface.git
-git clone --branch v0.3.2 https://github.com/kgspin/kgspin-core.git
-git clone --branch v0.2.1 https://github.com/kgspin/kgspin-blueprint.git
+git clone --branch v0.3.3 https://github.com/kgspin/kgspin-core.git
+git clone --branch v0.2.2 https://github.com/kgspin/kgspin-blueprint.git
 git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
 git clone https://github.com/kgspin/kgspin-examples.git
 cd kgspin-core && uv sync && cd ..
@@ -144,9 +144,9 @@ triple    stiff upper lips --directed_by--> gary sinyor   (raw, as extracted)
 - **The header:**
   - the graph hash (`content_sha256`);
   - the bundle's sha256 and the engine's label for it;
-    - Recompiling the YAML gives a different bundle sha256: the shipped bundle (`8bc156ab…`) records the engine
-      commit it was compiled with in one provenance field, `compile_provenance.engine.commit`; yours records your
-      checkout's commit, or none.
+    - Recompiling the YAML with kgspin-core 0.3.3 gives the shipped bundle (`5e9724e4…`) byte for byte. The bundle
+      records the engine it was compiled with in `compile_provenance.engine`: its version, and its commit only when
+      that kgspin-core was installed from a git URL; compiled with another kgspin-core, its sha256 differs.
     - The graph's content hash is unaffected (`compare` still says IDENTICAL); to compare two bundles, compare their
       JSON without that field.
   - the engine (kgspin-core version, and the checkout's git revision: `null` when the checkout is not a git
@@ -177,19 +177,19 @@ triple    stiff upper lips --directed_by--> gary sinyor   (raw, as extracted)
 
 ## Edits: one changed cue, and one the tooling refuses
 
-Both edits are made to a copy of the shipped YAML, `examples/twowiki-sr.v6.3.48.yaml` in kgspin-blueprint. The
+Both edits are made to a copy of the shipped YAML, `examples/twowiki-sr.yaml` in kgspin-blueprint. The
 diffs are in `edits/`. A compiled bundle is never edited by hand: it is rebuilt with blueprint's own compiler.
 
 **The commands, continuing the demo by hand above** (in the same shell, so `PY` and `BP` are set):
 
 ```bash
-EDIT_HE=/tmp/edit-he.yaml; cp $BP/examples/twowiki-sr.v6.3.48.yaml $EDIT_HE && patch -s $EDIT_HE < edits/remove-he.diff
-EDIT=/tmp/edit.yaml; cp $BP/examples/twowiki-sr.v6.3.48.yaml $EDIT && patch -s $EDIT < edits/bad-edit-symmetric.diff
-diff $BP/examples/twowiki-sr.v6.3.48.yaml $EDIT_HE
+EDIT_HE=/tmp/edit-he.yaml; cp $BP/examples/twowiki-sr.yaml $EDIT_HE && patch -s $EDIT_HE < edits/remove-he.diff
+EDIT=/tmp/edit.yaml; cp $BP/examples/twowiki-sr.yaml $EDIT && patch -s $EDIT < edits/bad-edit-symmetric.diff
+diff $BP/examples/twowiki-sr.yaml $EDIT_HE
 $PY demo.py compare graph.json graph.edited.json
 cd $BP
-diff examples/twowiki-sr.v6.3.48.yaml $EDIT
-PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.v63.compile_v63 --instance $EDIT --output /tmp/edit.json
+diff examples/twowiki-sr.yaml $EDIT
+PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.compiler.compile --instance $EDIT --output /tmp/edit.json
 ```
 
 - `PY` and `BP` are absolute paths because the last two commands run from `$BP`.
@@ -219,27 +219,30 @@ PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.v63.compile_v63 --instance $EDIT --outp
   Congress in 1827…" instead of from the "He served…" sentence: the flows resolve the surname to the subject.
 
 **A bad edit, refused (`edits/bad-edit-symmetric.diff`):** add the retired key `symmetric: false` under
-`relationships.spouse_of`. The compiler refuses in about half a second, names the key, and writes nothing:
+`relationships.spouse_of`. The schema no longer declares it, so the compiler refuses it as an undeclared key, in under
+a second, names the key, exits 2 and writes nothing:
 
 ```
-REFUSING to compile edit.yaml: this instance declares bundle_schema_version '6.3.48' and carries 1 RETIRED key(s). A deprecated or renamed key is a gate error, like an issued-only key that was hand-written:
-  relationships.spouse_of.symmetric: `symmetric` is DEPRECATED in v6.3.28. DEPRECATED 2026-10-13, reason: Direction is a definition, stated by `relationships.<REL_NAME>.direction` (`directed | undirected`, BOOTSTRAP_ONLY, required). Write `direction: undirected` for `symmetric: true` and `direction: directed` for `symmetric: false`; ... REMOVE the key ...
-  no output written to edit.json
+REFUSING to compile edit.yaml: compile.check: 1 error(s) against schema 6.3.48, the errors `lint` reports:
+  ERROR  edit.yaml/relationships/spouse_of/symmetric: key.undeclared: `relationships.spouse_of.symmetric` is not declared in schema 6.3.48
+  no output written to /tmp/edit.json
 ```
 
-A misspelt key (`defintion` for `definition`) is the **linter's** catch, not the compiler's:
-- the linter (`scripts.v63.conformance`) exits 1 with `ERROR … unknown key 'defintion' — not in the dictionary`;
-- the compiler accepts the misspelling silently, writing a bundle with no definition for that relationship.
+A misspelt key (`defintion` for `definition`) is refused the same way, by both commands:
+- the linter (`scripts.compiler.conformance`) exits 1 with
+  ``ERROR  edit.yaml/relationships/spouse_of/defintion: key.undeclared: `relationships.spouse_of.defintion` is not declared in schema 6.3.48``;
+- the compiler exits 2 with the same `key.undeclared` line and writes nothing.
 
-Show the typo with the linter, and the refusal with the compiler.
+Both commands run the same check first and list every problem it finds in the file at once; the compiler refuses
+when that check reports an error.
 
 **The commands.** Run them from a kgspin-blueprint checkout, with any Python that has kgspin-core installed:
 
 ```bash
 cd ../../kgspin-blueprint
-cp examples/twowiki-sr.v6.3.48.yaml /tmp/edit.yaml        # then apply one diff from edits/ to /tmp/edit.yaml
-PYTHONDONTWRITEBYTECODE=1 python -m scripts.v63.conformance /tmp/edit.yaml                       # the linter
-PYTHONDONTWRITEBYTECODE=1 python -m scripts.v63.compile_v63 --instance /tmp/edit.yaml --output /tmp/edit.json
+cp examples/twowiki-sr.yaml /tmp/edit.yaml        # then apply one diff from edits/ to /tmp/edit.yaml
+PYTHONDONTWRITEBYTECODE=1 python -m scripts.compiler.conformance /tmp/edit.yaml                       # the linter
+PYTHONDONTWRITEBYTECODE=1 python -m scripts.compiler.compile --instance /tmp/edit.yaml --output /tmp/edit.json
 cd -; python demo.py extract --bundle /tmp/edit.json --out graph.edited.json
 ```
 
@@ -271,8 +274,8 @@ cd -; python demo.py extract --bundle /tmp/edit.json --out graph.edited.json
 ## Run it on a 10-K you download
 
 The same `extract` runs on text you supply, with another bundle and another document type. kgspin-blueprint ships a
-finance example bundle for US annual reports (`examples/financial.v6.3.48.compiled.json`; see blueprint's
-`examples/README.md`) and the `sec_filing` document type (`references/genres/sec_filing.GENRE-v6.3.yaml`). No filing
+finance example bundle for US annual reports (`examples/financial.compiled.json`; see blueprint's
+`examples/README.md`) and the `sec_filing` document type (`references/genres/sec_filing.GENRE.yaml`). No filing
 text ships with this demo: you download one.
 
 **1. Get a 10-K from SEC EDGAR.** Find the company's annual report (form 10-K) with EDGAR full-text search,
@@ -307,8 +310,8 @@ count that `extract` prints shows how many passages got theirs).
 ```bash
 PY=../../kgspin-core/.venv/bin/python
 BP=../../kgspin-blueprint
-$PY demo.py extract --bundle $BP/examples/financial.v6.3.48.compiled.json \
-    --genre $BP/references/genres/sec_filing.GENRE-v6.3.yaml --passages ~/my-10k --out my-10k.json
+$PY demo.py extract --bundle $BP/examples/financial.compiled.json \
+    --genre $BP/references/genres/sec_filing.GENRE.yaml --passages ~/my-10k --out my-10k.json
 $PY demo.py show-edge <an edge id from my-10k.json> my-10k.json --passages ~/my-10k
 ```
 
@@ -406,7 +409,7 @@ extraction run can resolve its entities to canonical records in the same pass, w
 ## How it works
 
 `demo.py` runs kgspin-core's own extractor on the passages in `passages/` and writes one graph:
-- **Bundle:** the compiled 2Wiki bundle `examples/twowiki-sr.v6.3.48.compiled.json` in kgspin-blueprint: v6.3.48 plus 12 self-reference words (*he*, *she*,
+- **Bundle:** the compiled 2Wiki bundle `examples/twowiki-sr.compiled.json` in kgspin-blueprint: v6.3.48 plus 12 self-reference words (*he*, *she*,
   *his*, *her*, *him*, *the film*, *the album*, *the song*, *the band*, *the series*, *the novel*, *the company*). These
   let a pronoun or "the film" stand for the passage's subject.
 - **Subject:** each passage's title is passed to the engine as the passage's subject, minus a trailing parenthetical,
@@ -425,7 +428,7 @@ extraction run can resolve its entities to canonical records in the same pass, w
   So this is the same kind of graph the benchmark scores. `--flow discovery_deep` or `--flow fan_out_deep` runs one
   pipeline alone; the default is both, merged.
 
-`demo.py` is standard-library Python. It calls `scripts/spec/run_v63_extract.py` as a subprocess.
+`demo.py` is standard-library Python. It calls `scripts/spec/run_extract.py` as a subprocess.
 
 ## Files
 

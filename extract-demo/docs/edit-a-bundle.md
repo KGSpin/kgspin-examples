@@ -30,9 +30,9 @@ The deep flows' relation model is given a short phrase for each relation, its `m
 **The edit:**
 
 ```bash
-cp $BP/examples/twowiki-sr.v6.3.48.yaml /tmp/edit-label.yaml
+cp $BP/examples/twowiki-sr.yaml /tmp/edit-label.yaml
 # change the one line marked below, by hand, then:
-diff -u $BP/examples/twowiki-sr.v6.3.48.yaml /tmp/edit-label.yaml
+diff -u $BP/examples/twowiki-sr.yaml /tmp/edit-label.yaml
 ```
 
 ```diff
@@ -48,7 +48,7 @@ diff -u $BP/examples/twowiki-sr.v6.3.48.yaml /tmp/edit-label.yaml
 **Compile, extract, and diff against the default extract:**
 
 ```bash
-(cd $BP && $PY -m scripts.v63.compile_v63 --instance /tmp/edit-label.yaml --output /tmp/edit-label.json)
+(cd $BP && $PY -m scripts.compiler.compile --instance /tmp/edit-label.yaml --output /tmp/edit-label.json)
 $PY demo.py extract --out graph.json                                    # the default; hash c50e25e2...
 $PY demo.py extract --bundle /tmp/edit-label.json --out graph.label.json
 $PY demo.py diff graph.json graph.label.json
@@ -100,9 +100,9 @@ answer from them.
 **The edit:** examples for two relations, `child_of` and `starred_in`:
 
 ```bash
-cp $BP/examples/twowiki-sr.v6.3.48.yaml /tmp/edit-examples.yaml
+cp $BP/examples/twowiki-sr.yaml /tmp/edit-examples.yaml
 # add the lines marked + below, by hand, then:
-diff -u $BP/examples/twowiki-sr.v6.3.48.yaml /tmp/edit-examples.yaml
+diff -u $BP/examples/twowiki-sr.yaml /tmp/edit-examples.yaml
 ```
 
 ```diff
@@ -138,7 +138,7 @@ diff -u $BP/examples/twowiki-sr.v6.3.48.yaml /tmp/edit-examples.yaml
 **Compile, extract, and diff against a run of the shipped bundle:**
 
 ```bash
-(cd $BP && $PY -m scripts.v63.compile_v63 --instance /tmp/edit-examples.yaml --output /tmp/edit-examples.json)
+(cd $BP && $PY -m scripts.compiler.compile --instance /tmp/edit-examples.yaml --output /tmp/edit-examples.json)
 $PY demo.py extract --flow agentic_flash --provider openrouter --model meta-llama/llama-3.3-70b-instruct \
     --upstream deepinfra/turbo --bundle /tmp/edit-examples.json --out graph.agentic-examples.json
 $PY demo.py diff graph.agentic.json graph.agentic-examples.json

@@ -14,7 +14,7 @@
 ## How to use it
 
 1. Pick the bundle you will extract with, and copy each relation's name and definition from it. The finance example's
-   relations are in `kgspin-blueprint/examples/financial.v6.3.48.yaml`, under `relationships:`.
+   relations are in `kgspin-blueprint/examples/financial.yaml`, under `relationships:`.
 2. Cut your document into parts the model can read in one go: a section, or a few pages.
 3. Paste the prompt below, filling in the three slots, once per part.
 4. Join the parts' facts into one `answer-key.json`. Give each fact a unique `id`, and move the quoted passages into

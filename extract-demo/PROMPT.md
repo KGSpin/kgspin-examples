@@ -28,8 +28,8 @@ Everything below is for the agent.
 ```bash
 git clone --branch v0.1.1 https://github.com/kgspin/kgspin-errors.git
 git clone --branch v0.59.1 https://github.com/kgspin/kgspin-interface.git
-git clone --branch v0.3.2 https://github.com/kgspin/kgspin-core.git
-git clone --branch v0.2.1 https://github.com/kgspin/kgspin-blueprint.git
+git clone --branch v0.3.3 https://github.com/kgspin/kgspin-core.git
+git clone --branch v0.2.2 https://github.com/kgspin/kgspin-blueprint.git
 git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
 git clone https://github.com/kgspin/kgspin-examples.git
 ```

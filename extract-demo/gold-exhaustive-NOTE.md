@@ -1,8 +1,8 @@
 # extract-demo exhaustive gold: how it was made
 
 **What it is:** an exhaustive gold for the 8 demo passages in `passages/`, plus a verdict on each of the 54 edges that
-`demo.py extract` produces from them. The edges come from the bundle `examples/twowiki-sr.v6.3.48.compiled.json`
-(sha256 `8bc156ab…3387`), with kgspin-blueprint's `discovery_deep` and `fan_out_deep` flows (`references/flows/`)
+`demo.py extract` produces from them. The edges come from the bundle `examples/twowiki-sr.compiled.json`
+(sha256 `5e9724e4…afbe`), with kgspin-blueprint's `discovery_deep` and `fan_out_deep` flows (`references/flows/`)
 merged, 54 entities; their ids are those in `graph.saved.json`. File: `gold-exhaustive.json`.
 
 ## Who wrote it, and who checked it

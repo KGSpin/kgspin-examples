@@ -1,6 +1,6 @@
 {
  "artifact": "deterministic-extract-demo exhaustive gold: the gold facts and edge verdicts were written by an AI reader under the rules in gold-exhaustive-NOTE.md, with the extracted edges in view; a person then checked 23 of the 54 edges and 3 of the gold facts the demo did not find (see person_check); the rest were not checked by a person; in-sample: 2WikiMultihopQA TRAINING passages; an illustration, not a benchmark result",
- "graph": "the 54 edges of demo.py extract on kgspin-blueprint's references/flows (bundle examples/twowiki-sr.v6.3.48.compiled.json, sha256 8bc156abe20d053e1481bbe02ef6016ebf42e3eaaf9acfbc6e672122d65a3387; discovery_deep and fan_out_deep merged; content_sha256 c50e25e27d1aa556319ac14e8da7979cadb2cc6fe206d2e9fb35e52cfacdea9e); edge ids as in graph.saved.json",
+ "graph": "the 54 edges of demo.py extract on kgspin-blueprint's references/flows (bundle examples/twowiki-sr.compiled.json, sha256 5e9724e4696d5b9b4a8e3f15351116564beaeede84719d980e224bfc488aafbe; discovery_deep and fan_out_deep merged; content_sha256 c50e25e27d1aa556319ac14e8da7979cadb2cc6fe206d2e9fb35e52cfacdea9e); edge ids as in graph.saved.json",
  "schema": "the bundle's 26 relationship predicates",
  "conventions": "subject and object written as the text names the entity in full (the title for the passage subject); one fact per (subject, predicate, object); a fact that two predicates both express truthfully is listed under each (e.g. a Supreme Court justice: member_of and employed_by); facts are what the passage states, not world knowledge",
  "counts": {

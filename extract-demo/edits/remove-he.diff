@@ -1,5 +1,5 @@
---- twowiki-sr.v6.3.48.yaml
-+++ twowiki-sr.v6.3.48.yaml
+--- twowiki-sr.yaml
++++ twowiki-sr.yaml
 @@ -1689,7 +1689,6 @@
    declared_name_min_chars: 2
    self_reference:
