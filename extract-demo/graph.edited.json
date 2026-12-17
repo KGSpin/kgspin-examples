@@ -1,7 +1,7 @@
 {
  "format": "deterministic-extract-demo-graph/1",
  "content_sha256": "b249a7965281c06a4993bb64a62ad405ec596e80dee0af070c751bf4a1e764c0",
- "bundle_sha256": "499684834d83004e4f1a7533de4c2d1faa0033ccce4793cf1dffbc65d89e2b8e",
+ "bundle_sha256": "66d4d7253f9a3cd653ad0901ee1fa6838bb412223899e42ec825a55299cc3040",
  "bundle_label": "native-6.3.48",
  "engine": {
   "package": "kgspin-core",
@@ -14,10 +14,10 @@
  ],
  "flow_sha256": {
   "discovery_deep": [
-   "d94ad8a25e20e052"
+   "09f2d88d5299066c"
   ],
   "fan_out_deep": [
-   "db0324408821d4bf"
+   "dcc5606ec3573a7a"
   ]
  },
  "passages": [

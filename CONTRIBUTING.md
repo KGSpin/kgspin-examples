@@ -44,18 +44,20 @@ kgspin-core's environment with `uv pip install -e ../kgspin-interface`). kgspin-
 for `extract-demo/`:
 
 ```bash
-git clone https://github.com/kgspin/kgspin-errors.git
-git clone https://github.com/kgspin/kgspin-interface.git
-git clone https://github.com/kgspin/kgspin-core.git
-git clone https://github.com/kgspin/kgspin-blueprint.git
-git clone https://github.com/kgspin/kgspin-loom.git
+git clone --branch v0.1.1 https://github.com/kgspin/kgspin-errors.git
+git clone --branch v0.59.1 https://github.com/kgspin/kgspin-interface.git
+git clone --branch v0.3.3 https://github.com/kgspin/kgspin-core.git
+git clone --branch v0.2.2 https://github.com/kgspin/kgspin-blueprint.git
+git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
 git clone https://github.com/kgspin/kgspin-examples.git
-cd kgspin-core && uv sync
+cd kgspin-core && uv sync --extra dev && cd ..   # --extra dev adds pytest to kgspin-core's environment
 ```
+
+These are the clones of `extract-demo/README.md`, "The default demo by hand"; `--extra dev` is added for the tests.
 
 ## Running the tests
 
-From this repository's root, with kgspin-core's environment and pytest installed in it:
+From this repository's root, with kgspin-core's environment (`uv sync --extra dev` above installs pytest in it):
 
 ```bash
 ../kgspin-core/.venv/bin/python -m pytest extract-demo/test_demo.py

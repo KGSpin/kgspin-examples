@@ -1,5 +1,5 @@
 {
- "what": "A map from free-text predicates (an open extractor's relation phrases, such as HippoRAG 2's) onto the six relations of the finance example bundle (kgspin-blueprint examples/financial.v6.3.48). Written from the six relation definitions in the bundle alone, before any scoring: no answer-key fact, no answer-key string and no extraction output was consulted to write it. 85 phrases. Used by tenk_llm.py hipporag.",
+ "what": "A map from free-text predicates (an open extractor's relation phrases, such as HippoRAG 2's) onto the six relations of the finance example bundle (kgspin-blueprint examples/financial). Written from the six relation definitions in the bundle alone, before any scoring: no answer-key fact, no answer-key string and no extraction output was consulted to write it. 85 phrases. Used by tenk_llm.py hipporag.",
  "normalisation": "lower-case; underscores and non-alphanumerics to spaces; leading auxiliaries removed (is, was, are, were, has been, have been, had been, has, had, have, be, been); each token lemmatised by the table 'lemma' below; then the whole phrase is looked up in 'phrases'. A phrase marked inverse maps with subject and object swapped.",
  "lemma": {
   "acquired": "acquire",

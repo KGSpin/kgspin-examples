@@ -6,7 +6,7 @@ matching rule are in `../docs/answer-key-format.md`. `../docs/bring-your-own-doc
 Workday, end to end.
 
 **Scores against this key are in-sample.** The finance example bundle (kgspin-blueprint
-`examples/financial.v6.3.48.compiled.json`) was fitted on these eight filings and one more, against an earlier
+`examples/financial.compiled.json`) was fitted on these eight filings and one more, against an earlier
 version of this key, which was later corrected (see [How this key was made and corrected](#how-this-key-was-made-and-corrected)). A score against it says how well the bundle reproduces facts
 it was fitted on. It does not say how well the bundle does on a filing
 it has not seen.
@@ -87,7 +87,7 @@ in the custom ASICs development market.":
 | After | Broadcom | `competes_with` | INTEL CORPORATION |
 
 **How it was fixed.** By rule, not case by case. The main rule: a self-reference is written as the filer's name. A
-second rule from the same schema ruling adds a fact between a filer and each company in the filer's own competitor
+second rule from the same schema decision adds a fact between a filer and each company in the filer's own competitor
 list. Both were written down before any scores were recomputed and applied to the whole key. The original key was
 kept unchanged. On the
 eight filings here the earlier key held 494 facts; the corrected key holds 496:

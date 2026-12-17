@@ -74,8 +74,8 @@ filing, the filer as its cover page names it, with any short forms the text uses
 
 | Option | What | For a 10-K |
 |---|---|---|
-| `--bundle` | The compiled bundle: the entity types and relations to extract, and the settings that drive them. | `$BP/examples/financial.v6.3.48.compiled.json` |
-| `--genre` | The document type: how the text is cut into sections and sentences. | `$BP/references/genres/sec_filing.GENRE-v6.3.yaml` |
+| `--bundle` | The compiled bundle: the entity types and relations to extract, and the settings that drive them. | `$BP/examples/financial.compiled.json` |
+| `--genre` | The document type: how the text is cut into sections and sentences. | `$BP/references/genres/sec_filing.GENRE.yaml` |
 
 kgspin-blueprint ships three example bundles in `examples/`:
 - the finance example;
@@ -90,6 +90,7 @@ It also ships document types in `references/genres/`:
 - `corporate_documentation`;
 - `journal_article`;
 - `arxiv_paper`;
+- `scholarly_abstract`;
 - `clinical_trial`.
 
 Pick the document type closest to your text. Pick the bundle whose relations are the facts you want.
@@ -97,8 +98,8 @@ Pick the document type closest to your text. Pick the bundle whose relations are
 ## 4. Extract
 
 ```bash
-$PY demo.py extract --bundle $BP/examples/financial.v6.3.48.compiled.json \
-    --genre $BP/references/genres/sec_filing.GENRE-v6.3.yaml \
+$PY demo.py extract --bundle $BP/examples/financial.compiled.json \
+    --genre $BP/references/genres/sec_filing.GENRE.yaml \
     --passages ~/my-docs/workday --out workday.json
 ```
 
@@ -189,10 +190,10 @@ The bundle's `offers` relation lists "trademarks of" among its cues, the phrases
 sentence. The edit removes that one cue:
 
 ```bash
-cp $BP/examples/financial.v6.3.48.yaml /tmp/workday-edit.yaml
+cp $BP/examples/financial.yaml /tmp/workday-edit.yaml
 # delete the two lines marked below, by hand, then:
-diff -u $BP/examples/financial.v6.3.48.yaml /tmp/workday-edit.yaml
-(cd $BP && $PY -m scripts.v63.compile_v63 --instance /tmp/workday-edit.yaml --output /tmp/workday-edit.json)
+diff -u $BP/examples/financial.yaml /tmp/workday-edit.yaml
+(cd $BP && $PY -m scripts.compiler.compile --instance /tmp/workday-edit.yaml --output /tmp/workday-edit.json)
 ```
 
 ```diff
@@ -210,7 +211,7 @@ diff -u $BP/examples/financial.v6.3.48.yaml /tmp/workday-edit.yaml
 
 ```bash
 $PY demo.py extract --bundle /tmp/workday-edit.json \
-    --genre $BP/references/genres/sec_filing.GENRE-v6.3.yaml \
+    --genre $BP/references/genres/sec_filing.GENRE.yaml \
     --passages ~/my-docs/workday --out workday.edited.json
 ```
 

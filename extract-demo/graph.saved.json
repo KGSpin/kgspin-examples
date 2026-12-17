@@ -1,11 +1,11 @@
 {
  "format": "deterministic-extract-demo-graph/1",
  "content_sha256": "c50e25e27d1aa556319ac14e8da7979cadb2cc6fe206d2e9fb35e52cfacdea9e",
- "bundle_sha256": "8bc156abe20d053e1481bbe02ef6016ebf42e3eaaf9acfbc6e672122d65a3387",
+ "bundle_sha256": "5e9724e4696d5b9b4a8e3f15351116564beaeede84719d980e224bfc488aafbe",
  "bundle_label": "native-6.3.48",
  "engine": {
   "package": "kgspin-core",
-  "version": "0.3.0",
+  "version": "0.3.3",
   "commit": null
  },
  "flows": [
@@ -14,10 +14,10 @@
  ],
  "flow_sha256": {
   "discovery_deep": [
-   "d94ad8a25e20e052"
+   "09f2d88d5299066c"
   ],
   "fan_out_deep": [
-   "db0324408821d4bf"
+   "dcc5606ec3573a7a"
   ]
  },
  "passages": [

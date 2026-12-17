@@ -1,4 +1,7 @@
 graph.json
+# written by `demo.py make-records` and `demo.py resolve` (README steps 6 and 7)
+records.json
+graph.resolved.json
 __pycache__/
 .venv/
 demo-run/

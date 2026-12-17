@@ -1,12 +1,12 @@
 """extract-demo: extract a small knowledge graph from a few Wikipedia passages with kgspin-core, then score it,
 diff it and inspect its edges. No LLM, no API key, CPU only. Standard library only; it runs kgspin-core's own
-runner (scripts/spec/run_v63_extract.py) as a subprocess, once per flow.
+runner (scripts/spec/run_extract.py) as a subprocess, once per flow.
 
 The graph is built the way the 2Wiki benchmark's deterministic arm builds its graph: the flows ``discovery_deep``
 and ``fan_out_deep`` each run on every passage, and their outputs are merged per passage (``merge_passage``).
 
     python demo.py extract [--out graph.json]       # build the graph; prints its content hash and stats
-    python demo.py score   [graph.json]              # precision / recall / F1 against gold.json
+    python demo.py score   [graph.json]              # precision / recall / F1 against gold-exhaustive.json
     python demo.py score   G.json --gold KEY.json   # against an answer key for your own documents
     python demo.py diff    A.json B.json             # edges added and removed, with their source sentences
                                                      # (--all: unchanged too; --json OUT: the lists as JSON)
@@ -34,8 +34,8 @@ import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-BUNDLE = "examples/twowiki-sr.v6.3.48.compiled.json"       # in kgspin-blueprint: v6.3.48 + 12 self-reference words
-GENRE = "references/genres/news_article.GENRE-v6.3.yaml"   # in kgspin-blueprint
+BUNDLE = "examples/twowiki-sr.compiled.json"                # in kgspin-blueprint: v6.3.48 + 12 self-reference words
+GENRE = "references/genres/news_article.GENRE.yaml"         # in kgspin-blueprint
 #: the two deep flows, merged in this order (the first flow's copy of a duplicate is kept)
 FLOWS = ("discovery_deep", "fan_out_deep")
 #: the other public flows a run can name alone (docs/choosing-a-pipeline.md); the agentic ones call an LLM
@@ -48,7 +48,7 @@ PROVIDERS = {"openrouter": ("openai", "openai", ("OPENROUTER_API_KEY",)),
 #: which pipeline(s) extract: one flow, or "both" merged per passage (the same merge the 2Wiki benchmark's graph uses); --flow
 DEFAULT_FLOW = "both"
 FLOW_DIR = "references/flows"                               # in kgspin-blueprint: the flows the benchmark ran
-RUNNER = "scripts/spec/run_v63_extract.py"                  # in kgspin-core
+RUNNER = "scripts/spec/run_extract.py"                      # in kgspin-core
 #: the run's environment: CPU inference, fixed hash seed and thread count, so two runs give the same graph
 ENV = {"KGSPIN_INFERENCE_BACKEND": "torch-cpu", "PYTHONHASHSEED": "0", "OMP_NUM_THREADS": "4",
        "MKL_NUM_THREADS": "4"}
@@ -384,7 +384,7 @@ def cmd_extract(a) -> int:
     if not agentic and any(getattr(a, o, None) for o in ("provider", "model", "upstream")):
         raise SystemExit("--provider, --model and --upstream apply to the agentic flows only "
                          f"({', '.join(AGENTIC_FLOWS)})")
-    for p in (core / RUNNER, a.bundle_path, a.genre_path, *(bp / FLOW_DIR / f"{f}.FLOW-v6.3.yaml" for f in flows)):
+    for p in (core / RUNNER, a.bundle_path, a.genre_path, *(bp / FLOW_DIR / f"{f}.FLOW.yaml" for f in flows)):
         if not p.is_file():
             raise SystemExit(f"not found: {p} (pass --core / --blueprint / --bundle)")
     if agentic:
@@ -878,7 +878,8 @@ def main(argv=None) -> int:
     x.add_argument("--upstream", default=None, help="agentic flows on openrouter: pin the host that serves the model")
     x.add_argument("--allow-model-download", action="store_true",
                    help="let the runner download the models on first use (third-party weights)")
-    s = sub.add_parser("score", help="precision, recall and F1 against gold.json (full-triple match)")
+    s = sub.add_parser("score", help="precision, recall and F1 against gold-exhaustive.json (recall only against "
+                       "the sampled gold.json when gold-exhaustive.json is absent)")
     s.add_argument("graph", nargs="?", default="graph.json")
     s.add_argument("--gold", default=None, help="score against this answer key instead (docs/answer-key-format.md)")
     s.add_argument("--filing", default=None, help="with --gold: the filing this graph is (its ticker or accession), when the key covers several")

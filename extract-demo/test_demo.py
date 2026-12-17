@@ -45,8 +45,8 @@ def test_resolve_exact_same_type_keeps_raw():
     assert demo.resolve_stats(c)["nodes_merged_across_passages"] == 1
 
 
-@pytest.mark.skipif(not (CORE / "scripts/spec/run_v63_extract.py").is_file()
-                    or not (BLUEPRINT / "examples/twowiki-sr.v6.3.48.compiled.json").is_file(),
+@pytest.mark.skipif(not (CORE / "scripts/spec/run_extract.py").is_file()
+                    or not (BLUEPRINT / "examples/twowiki-sr.compiled.json").is_file(),
                     reason="needs kgspin-core and kgspin-blueprint next to kgspin-examples")
 def test_extract_twice_same_hash(tmp_path):
     assert _sha(tmp_path / "a.json") == _sha(tmp_path / "b.json")
@@ -61,7 +61,7 @@ def test_extract_takes_genre_and_passages_folder(tmp_path, monkeypatch, capsys):
 
     core, bp = tmp_path / "core", tmp_path / "bp"
     for f in (core / demo.RUNNER, bp / "b.json", bp / "g.yaml",
-              *(bp / demo.FLOW_DIR / f"{x}.FLOW-v6.3.yaml" for x in demo.FLOWS)):
+              *(bp / demo.FLOW_DIR / f"{x}.FLOW.yaml" for x in demo.FLOWS)):
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text("x", encoding="utf-8")
     p = tmp_path / "mine"
