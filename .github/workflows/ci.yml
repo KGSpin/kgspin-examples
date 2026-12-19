@@ -1,0 +1,26 @@
+# The model-free tests on every push to main and every pull request. kgspin-core and kgspin-blueprint are not checked
+# out beside this repository, so the one test that runs an extraction (test_extract_twice_same_hash) skips and says so.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      # kgspin-loom: the resolve step's matcher (test_resolve_exact_same_type_keeps_raw), at the release kgspin[loom] pins
+      - run: python -m pip install "pytest>=7.4" "kgspin-loom==0.1.1"
+      - run: python -m pytest -q -rs extract-demo
