@@ -14,3 +14,6 @@ shows one such run: the same graph from both deterministic runs, a different gra
 The demo runs from clones that sit side by side, as its README describes. To use KGSpin in your own code, install
 the `kgspin` package, which brings in the engine and the bundles (`pip install kgspin`); install a single kgspin-*
 package only when you need just that part.
+
+This project is built with AI-assisted development, using an
+[agentic workflow template](https://github.com/apireno/agent-workflow-template).
