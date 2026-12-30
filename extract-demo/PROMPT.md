@@ -26,12 +26,12 @@ Everything below is for the agent.
 **1. Clone the repositories side by side, in an empty folder:**
 
 ```bash
-git clone --branch v0.1.1 https://github.com/kgspin/kgspin-errors.git
-git clone --branch v0.59.1 https://github.com/kgspin/kgspin-interface.git
-git clone --branch v0.3.3 https://github.com/kgspin/kgspin-core.git
-git clone --branch v0.2.2 https://github.com/kgspin/kgspin-blueprint.git
+git clone --branch experimental https://github.com/kgspin/kgspin-core.git
+git clone --branch experimental https://github.com/kgspin/kgspin-blueprint.git
 git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
-git clone https://github.com/kgspin/kgspin-examples.git
+git clone --branch experimental https://github.com/kgspin/kgspin-examples.git
+git -C kgspin-core checkout -q 0146ee22259afc6c6671b086d43475f0656572fb
+git -C kgspin-blueprint checkout -q 6def48b42eb7f0267734b59131b750913db565f9
 ```
 
 **2. Install the engine, with the client for the LLM provider:**

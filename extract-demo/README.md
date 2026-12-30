@@ -3,6 +3,10 @@
 By default it runs with no LLM, on CPU. The same demo can also run an LLM pipeline on the same passages
 (`docs/agentic-runs.md`) and score any graph against an answer key.
 
+**This is the `experimental` branch.** The commands and the outputs on this page are for the experimental engine and
+bundles. The video, and any output marked "earlier version", are from kgspin-core `v0.3.3` or before; to run that, see
+[Running the earlier version](#running-the-earlier-version).
+
 ## Demo (2 min 13 s)
 
 https://github.com/user-attachments/assets/3817a236-e57c-4f77-b6ad-d1d0ad0ac44f
@@ -18,7 +22,8 @@ The waits are sped up and marked on screen, and a clock shows the real time (abo
 is cut; the outputs are untouched. The scores are in-sample: the two passages are from the training split.
 
 **The numbers in the video are from that one recorded run.** KGSpin agentic gives different numbers on every run, so
-yours will differ from the video's, and from one run to the next.
+yours will differ from the video's, and from one run to the next. The video was made with the earlier version, so
+KGSpin deterministic's graph and scores differ from it too on this branch.
 
 ## The quick way: one prompt to a coding agent
 
@@ -39,12 +44,12 @@ Eight passages, no LLM, from fresh clones side by side. This is not what the vid
 this README describes:
 
 ```bash
-git clone --branch v0.1.1 https://github.com/kgspin/kgspin-errors.git
-git clone --branch v0.59.1 https://github.com/kgspin/kgspin-interface.git
-git clone --branch v0.3.3 https://github.com/kgspin/kgspin-core.git
-git clone --branch v0.2.2 https://github.com/kgspin/kgspin-blueprint.git
+git clone --branch experimental https://github.com/kgspin/kgspin-core.git
+git clone --branch experimental https://github.com/kgspin/kgspin-blueprint.git
 git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
-git clone https://github.com/kgspin/kgspin-examples.git
+git clone --branch experimental https://github.com/kgspin/kgspin-examples.git
+git -C kgspin-core checkout -q 0146ee22259afc6c6671b086d43475f0656572fb
+git -C kgspin-blueprint checkout -q 6def48b42eb7f0267734b59131b750913db565f9
 cd kgspin-core && uv sync && cd ..
 cd kgspin-examples/extract-demo
 PY=$PWD/../../kgspin-core/.venv/bin/python
@@ -59,11 +64,10 @@ $PY demo.py resolve --loom ../../kgspin-loom/src                          # 7. (
 $PY demo.py diff graph.json graph.resolved.json                           # 8. (optional) same edges, canonical ends shown
 ```
 
-- All six are cloned side by side. kgspin-core's `uv sync` installs kgspin-errors and kgspin-interface from their
-  public repositories, at the release tags pinned in kgspin-core's `pyproject.toml` (`[tool.uv.sources]`), not
-  from the folders beside it. Those two clones are there to read or to change (install a changed one with
-  `uv pip install -e ../kgspin-interface`). kgspin-loom is used only by the optional resolve step (step 7) and by
-  `PROMPT.md`.
+- All four are cloned side by side. The two `checkout` lines pin the commits the outputs on this page were made with,
+  because the branches move. kgspin-core's `uv sync` installs kgspin-interface from its public repository, at the
+  commit pinned in kgspin-core's `pyproject.toml` (`[tool.uv.sources]`). kgspin-loom is used only by the optional
+  resolve step (step 7) and by `PROMPT.md`.
 - `--allow-model-download` lets the runner fetch the models it uses from their publishers, on the first run only:
   about 3.4 GB, which takes extra time. These are third-party weights; see kgspin-core's README, "Models". After
   that a run takes around a minute, reading them from the local cache.
@@ -84,53 +88,63 @@ $PY demo.py diff graph.json graph.resolved.json                           # 8. (
 | 2. while it runs, walk through a triple in the SAVED graph | open `graph.saved.json` in an editor; search for `8e19dba7cb` | — |
 | 3. compare the saved graph with the one just produced | `demo.py compare graph.saved.json graph.json` | 0.03 s |
 | 4. what one changed cue does (made beforehand) | `demo.py compare graph.json graph.edited.json` | 0.03 s |
-| 5. a bad edit, refused | see **Edits** below | 0.5 s |
+| 5. a bad edit, refused | see **Edits** below | under a second |
 
 - **Machine time:** around a minute in all, on an Apple M4 Pro, CPU only, with the models already cached. The first
   run also downloads the models, which takes extra time.
-- **Memory:** each runner process peaks at 3.1–3.6 GB, about 6.5–7 GB for the two together.
+- **Memory:** on the earlier version each runner process peaked at 3.1–3.6 GB, about 6.5–7 GB for the two together. Not
+  measured again on this branch.
 
 ```
 $ python demo.py extract
 loading models and running discovery_deep + fan_out_deep on 8 passages (in parallel) ...
-    24.3s  discovery_deep  gary-sinyor                      6 entities    4 relationships
-    24.8s  fan_out_deep    gary-sinyor                      8 entities    7 relationships
+    25.0s  discovery_deep  gary-sinyor                      6 entities    4 relationships
+    25.2s  fan_out_deep    gary-sinyor                     11 entities   10 relationships
     ...
-    41.3s  fan_out_deep    the-adventurer-magazine          0 entities    0 relationships
+    37.4s  fan_out_deep    the-adventurer-magazine          0 entities    0 relationships
 graph   graph.json
-sha256  c50e25e27d1aa556319ac14e8da7979cadb2cc6fe206d2e9fb35e52cfacdea9e
+sha256  3ed6e023f457fa20b06fc2e21f6fda90c2ca8b42cc9cfbd3988b7bc87408656b
 passages                      8
 passages_with_title_subject   8
 entities                      54
-distinct_entities             52
-relationships                 54
+distinct_entities             51
+relationships                 53
 distinct_predicates           13
 edges_with_source_span        1.0
-wall_s                        42.3
+wall_s                        37.7
 
 $ python demo.py compare graph.saved.json graph.json
-graph.saved.json         sha256 c50e25e27d1aa556319ac14e8da7979cadb2cc6fe206d2e9fb35e52cfacdea9e
-graph.json               sha256 c50e25e27d1aa556319ac14e8da7979cadb2cc6fe206d2e9fb35e52cfacdea9e
+graph.saved.json         sha256 3ed6e023f457fa20b06fc2e21f6fda90c2ca8b42cc9cfbd3988b7bc87408656b
+graph.json               sha256 3ed6e023f457fa20b06fc2e21f6fda90c2ca8b42cc9cfbd3988b7bc87408656b
 IDENTICAL: same passages, entities and edges
 ```
 
-A fresh run on 2026-12-03 gave the same hash as the one recorded in `graph.saved.json` (`content_sha256`,
-`c50e25e2…ea9e`), with the default bundle and no other option.
+Further runs gave the same hash as the one recorded in `graph.saved.json` (`content_sha256`, `3ed6e023…656b`), with the
+default bundle and no other option.
 
 ```
 $ python demo.py score
 score: in-sample (training data); passages and gold facts are from the 2WikiMultihopQA training split
 gold: gold-exhaustive.json, written by an AI reader with the edges in view; 23 verdicts checked by a person
 gold_facts      49
-edges           54
-edges_true      35
+edges           53
+edges_true      33
 edges_false     17
 edges_ambiguous 2
-edges_unjudged  0
-gold_recovered  32
-precision       0.673   in-sample (training data)
-recall          0.653   in-sample (training data)
-f1              0.663   in-sample (training data)
+edges_unjudged  1
+gold_recovered  31
+precision       0.66   in-sample (training data)
+recall          0.633   in-sample (training data)
+f1              0.646   in-sample (training data)
+
+note: 1 of this graph's 53 edges carry no verdict in gold-exhaustive.json (it judged the earlier graph's edges), so the rows above undercount; scored by triple against its 49 gold facts instead:
+triple_gold_facts     49
+triple_edges_scored   53
+triple_matched        27
+triple_precision      0.509   in-sample (training data)
+triple_recall         0.551   in-sample (training data)
+triple_f1             0.529   in-sample (training data)
+note: by triple, a true edge the 49 facts do not list counts against precision (a lower bound)
 
 $ python demo.py show-edge 8e19dba7cb
 edge      8e19dba7cb
@@ -138,19 +152,63 @@ passage   stiff-upper-lips.txt
 triple    stiff upper lips --directed_by--> gary sinyor   (raw, as extracted)
 ```
 
+**Against the earlier version,** on the same eight passages:
+
+| | this branch | earlier version (kgspin-core `v0.3.3`, kgspin-blueprint `v0.2.2`) |
+|---|---|---|
+| graph hash | `3ed6e023…656b` | `c50e25e2…ea9e` |
+| entities / edges | 54 / 53 | 54 / 54 |
+| edge verdicts: true / false / ambiguous / not judged | 33 / 17 / 2 / 1 | 35 / 17 / 2 / 0 |
+| precision, recall, F1 by verdict (in-sample) | 0.66, 0.633, 0.646 | 0.673, 0.653, 0.663 |
+| gold facts matched by triple, of 49 | 27 | 30 |
+
+- **50 edges are in both graphs; 3 are new and 4 are gone.** Of the four, the verdicts call three true and one false.
+- **Dr. Sextus Barbour has one name instead of two.** The earlier graph held him as "sextus barbour" and as "dr sextus
+  barbour". This branch's holds only "dr sextus barbour": the bundle keeps a title in a name. That accounts for three of
+  the four edges gone and two of the three new ones:
+  - his membership of the Barbour political family (true) and his employment by the Supreme Court (false: that was his
+    father) are now under the name with the title;
+  - his nationality, which the earlier graph held under both names, is now there once.
+- **The fourth edge gone** is a true one: *Philip Pendleton Barbour* `member_of` the Supreme Court of the United States. He
+  is still `employed_by` the Supreme Court in both graphs.
+- **The third new edge** is *LucasArts Entertainment Company LLC* `has_nationality` American. It has no verdict, so the rows
+  by verdict cover 52 of this branch's 53 edges.
+- **The two edges under the new name** keep the verdicts of the same facts, from the same sentence, under the old one
+  (`gold-exhaustive-NOTE.md`). The rows by triple compare names as written, so there they count as not matched.
+- Eight passages show how the demo works; they do not measure one version against the other.
+
+## Running the earlier version
+
+The version before this branch, with its own saved graph, edits and outputs, is this repository at commit `4641e30c3e9c8acb55bfe7b23af4e21fbfb699c9`. It
+needs the releases it was made with. In an empty folder:
+
+```bash
+git clone --branch v0.1.1 https://github.com/kgspin/kgspin-errors.git
+git clone --branch v0.59.1 https://github.com/kgspin/kgspin-interface.git
+git clone --branch v0.3.3 https://github.com/kgspin/kgspin-core.git
+git clone --branch v0.2.2 https://github.com/kgspin/kgspin-blueprint.git
+git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
+git clone https://github.com/kgspin/kgspin-examples.git
+git -C kgspin-examples checkout -q 4641e30c3e9c8acb55bfe7b23af4e21fbfb699c9
+cd kgspin-core && uv sync && cd ..
+```
+
+Then follow that checkout's own `extract-demo/README.md`; its graph hash is `c50e25e2…ea9e`. Do not mix the two versions:
+each engine refuses the other's compiled bundles.
+
 ## The graph file, and what the hash covers
 
 `graph.saved.json` was made by the same `extract` command. It reads top to bottom:
 - **The header:**
   - the graph hash (`content_sha256`);
   - the bundle's sha256 and the engine's label for it;
-    - Recompiling the YAML with kgspin-core 0.3.3 gives the shipped bundle (`5e9724e4…`) byte for byte. The bundle
+    - Recompiling the YAML with this branch's kgspin-core gives the shipped bundle (`37862bf2…`) byte for byte. The bundle
       records the engine it was compiled with in `compile_provenance.engine`: its version, and its commit only when
       that kgspin-core was installed from a git URL; compiled with another kgspin-core, its sha256 differs.
     - The graph's content hash is unaffected (`compare` still says IDENTICAL); to compare two bundles, compare their
       JSON without that field.
   - the engine (kgspin-core version, and the checkout's git revision: `null` when the checkout is not a git
-    repository, as for the saved graph, which was made from a release export);
+    repository). On the experimental branch the version still reads 0.3.3, so go by the revision;
   - the flow names and each flow's sha256.
 - **The passages:** each with its own sha256 and the subject it ran with.
 - **The entities.**
@@ -159,7 +217,9 @@ triple    stiff upper lips --directed_by--> gary sinyor   (raw, as extracted)
   - the flows that produced it;
   - the confidence and the evidence that fired (each producer's confidence, weight and mass, and the admission mass
     against its floor);
-  - the rule and ledger event that admitted it.
+  - the rule and ledger event that admitted it;
+  - `fields`, where the bundle declares relationship fields and the sentence states one: the finance example's date
+    (`when`) and `tense`. The 2Wiki bundle declares none.
 
 **The walk-through edge, `8e19dba7cb`:** *Stiff Upper Lips* `directed_by` *Gary Sinyor*, from "Stiff Upper Lips is a
 1998 film directed by Gary Sinyor and starring Sean Pertwee, …".
@@ -177,18 +237,18 @@ triple    stiff upper lips --directed_by--> gary sinyor   (raw, as extracted)
 
 ## Edits: one changed cue, and one the tooling refuses
 
-Both edits are made to a copy of the shipped YAML, `examples/twowiki-sr.yaml` in kgspin-blueprint. The
+Both edits are made to a copy of the shipped YAML, `examples/twowiki.yaml` in kgspin-blueprint. The
 diffs are in `edits/`. A compiled bundle is never edited by hand: it is rebuilt with blueprint's own compiler.
 
 **The commands, continuing the demo by hand above** (in the same shell, so `PY` and `BP` are set):
 
 ```bash
-EDIT_HE=/tmp/edit-he.yaml; cp $BP/examples/twowiki-sr.yaml $EDIT_HE && patch -s $EDIT_HE < edits/remove-he.diff
-EDIT=/tmp/edit.yaml; cp $BP/examples/twowiki-sr.yaml $EDIT && patch -s $EDIT < edits/bad-edit-symmetric.diff
-diff $BP/examples/twowiki-sr.yaml $EDIT_HE
+EDIT_HE=/tmp/edit-he.yaml; cp $BP/examples/twowiki.yaml $EDIT_HE && patch -s $EDIT_HE < edits/remove-he.diff
+EDIT=/tmp/edit.yaml; cp $BP/examples/twowiki.yaml $EDIT && patch -s $EDIT < edits/bad-edit-symmetric.diff
+diff $BP/examples/twowiki.yaml $EDIT_HE
 $PY demo.py compare graph.json graph.edited.json
 cd $BP
-diff examples/twowiki-sr.yaml $EDIT
+diff examples/twowiki.yaml $EDIT
 PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.compiler.compile --instance $EDIT --output /tmp/edit.json
 ```
 
@@ -211,7 +271,7 @@ PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.compiler.compile --instance $EDIT --out
   - [a6b03e0b61] new kingdom --founded_by--> ramesses ii   (ramesses-ii.txt)
         He is often regarded as the greatest, most celebrated, and most powerful pharaoh of the New Kingdom.
   ...
-  0 added, 5 removed, 49 unchanged
+  0 added, 5 removed, 48 unchanged
   ```
 
 - **The cue cuts both ways:** the gold judges two of the five true and three false.
@@ -223,14 +283,14 @@ PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.compiler.compile --instance $EDIT --out
 a second, names the key, exits 2 and writes nothing:
 
 ```
-REFUSING to compile edit.yaml: compile.check: 1 error(s) against schema 6.3.48, the errors `lint` reports:
-  ERROR  edit.yaml/relationships/spouse_of/symmetric: key.undeclared: `relationships.spouse_of.symmetric` is not declared in schema 6.3.48
+REFUSING to compile edit.yaml: compile.check: 1 error(s) against schema 6.3.55, the errors `lint` reports:
+  ERROR  edit.yaml/relationships/spouse_of/symmetric: key.undeclared: `relationships.spouse_of.symmetric` is not declared in schema 6.3.55
   no output written to /tmp/edit.json
 ```
 
 A misspelt key (`defintion` for `definition`) is refused the same way, by both commands:
 - the linter (`scripts.compiler.conformance`) exits 1 with
-  ``ERROR  edit.yaml/relationships/spouse_of/defintion: key.undeclared: `relationships.spouse_of.defintion` is not declared in schema 6.3.48``;
+  ``ERROR  edit.yaml/relationships/spouse_of/defintion: key.undeclared: `relationships.spouse_of.defintion` is not declared in schema 6.3.55``;
 - the compiler exits 2 with the same `key.undeclared` line and writes nothing.
 
 Both commands run the same check first and list every problem it finds in the file at once; the compiler refuses
@@ -243,7 +303,7 @@ the shipped `graph.edited.json` is left as it is:
 ```bash
 PY=$PWD/../../kgspin-core/.venv/bin/python
 cd ../../kgspin-blueprint
-cp examples/twowiki-sr.yaml /tmp/edit.yaml        # then apply one diff from edits/ to /tmp/edit.yaml
+cp examples/twowiki.yaml /tmp/edit.yaml        # then apply one diff from edits/ to /tmp/edit.yaml
 PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.compiler.conformance /tmp/edit.yaml                       # the linter
 PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.compiler.compile --instance /tmp/edit.yaml --output /tmp/edit.json
 cd -
@@ -262,7 +322,8 @@ $PY demo.py compare graph.json /tmp/edit-graph.json
   - **Who wrote it:** an AI reader, under the written rules in `gold-exhaustive-NOTE.md`, with the extracted edges in
     view. A person then checked 23 of the 54 edges and 3 of the 17 gold facts the demo did not find. The person
     agreed with 21 of the 23 edge verdicts and changed 2 from ambiguous to true. The rest were not checked by a
-    person.
+    person. These counts are of the earlier version's 54 edges; this branch's graph shares 50 of them,
+    and 2 more keep the verdict of the same fact under another name.
   - **Precision** = true edges / (true + false) edges; ambiguous edges are left out.
   - **Recall** = gold facts recovered by a true edge / gold facts.
   - An edge of a different graph with no verdict is counted as `edges_unjudged`.
@@ -326,8 +387,9 @@ $PY demo.py show-edge <an edge id from my-10k.json> my-10k.json --passages ~/my-
 - Edge ids are the `id` fields in `my-10k.json`.
 - On a first run, add `--allow-model-download` to `extract` (see "The default demo by hand").
 
-**What to expect.** Our run on Item 1 of one 10-K (36 KB of text, one passage) printed this (our file name shortened
-to `item1`, our paths to yours):
+**What to expect.** Our run on Item 1 of one 10-K (36 KB of text, one passage), **with the earlier version**, printed
+this (our file name shortened to `item1`, our paths to yours). We did not repeat it on this branch, where we ran
+only a short made-up text with the finance bundle, so expect other counts:
 
 ```text
 loading models and running discovery_deep + fan_out_deep on 1 passages (in parallel) ...
@@ -349,6 +411,12 @@ wall_s                        60.4
   processes of about 3.8 GB each.
 - **The edges:** `offers` 31, `acquired` 8, `is_subsidiary_of` 6, `competes_with` 4.
 - **Longer text takes longer:** a whole 10-K is often ten times that section's length, so expect minutes per flow.
+
+- **The finance bundle now reads what a sentence says of its own statement.** A fact that is denied or only supposed is left
+  out. One that is over is kept, and the edge's `fields` say so: in our made-up text, "Until June 2021" gave an end date and
+  the tense `past`. `show-edge` prints them. kgspin-blueprint's `examples/README.md` has the rules.
+- **It needs a word-list folder,** kgspin-blueprint's `references/lexicon/relationship-fields-en-0.2.0`. `demo.py` passes it
+  to the engine.
 
 **Limits, plainly:**
 - **Only the two deep flows run.** This demo runs `discovery_deep` and `fan_out_deep`, merged per passage. The finance
@@ -414,7 +482,7 @@ extraction run can resolve its entities to canonical records in the same pass, w
 ## How it works
 
 `demo.py` runs kgspin-core's own extractor on the passages in `passages/` and writes one graph:
-- **Bundle:** the compiled 2Wiki bundle `examples/twowiki-sr.compiled.json` in kgspin-blueprint: v6.3.48 plus 12 self-reference words (*he*, *she*,
+- **Bundle:** the compiled 2Wiki bundle `examples/twowiki.compiled.json` in kgspin-blueprint, at schema 6.3.55, with 12 self-reference words (*he*, *she*,
   *his*, *her*, *him*, *the film*, *the album*, *the song*, *the band*, *the series*, *the novel*, *the company*). These
   let a pronoun or "the film" stand for the passage's subject.
 - **Subject:** each passage's title is passed to the engine as the passage's subject, minus a trailing parenthetical,
@@ -426,7 +494,7 @@ extraction run can resolve its entities to canonical records in the same pass, w
   - If the engine still cannot seat the subject, that passage is run again with no subject. `extract` says so when
     it happens.
 - **Flows:** `discovery_deep` and `fan_out_deep` from kgspin-blueprint's `references/flows/`, the flows the 2Wiki
-  benchmark ran, run **in parallel** (one runner process each). Their outputs are merged per passage exactly as the 2Wiki benchmark's deterministic arm builds its graph:
+  benchmark runs, run **in parallel** (one runner process each). Their outputs are merged per passage exactly as the 2Wiki benchmark's deterministic arm builds its graph:
   - one node per normalised name, with every type label either flow gave it;
   - every edge of either flow, with exact duplicates kept once.
 
@@ -443,9 +511,9 @@ extraction run can resolve its entities to canonical records in the same pass, w
 | `passages/*.txt` | the input passages |
 | `passages/titles.json` | each passage's article title |
 | `passages/protagonists.json` | each passage's subject: the title minus its parenthetical, with a surname alias on person titles |
-| `gold-exhaustive.json` | the gold facts and the verdict on each extracted edge (AI-written, 23 edges checked by a person) |
+| `gold-exhaustive.json` | the gold facts and the verdict on each edge of the earlier version's graph (AI-written, 23 edges checked by a person) |
 | `gold.json` | the sampled gold facts (recall only) |
-| `graph.saved.json` | a graph from an earlier run of `extract` (the stage's saved graph) |
+| `graph.saved.json` | a graph from a run of `extract` on this branch |
 | `graph.edited.json` | the graph from the bundle with `he` removed from the self-reference words |
 | `edits/*.diff` | the two YAML edits: one changed cue, and one the compiler refuses |
 | `answer-keys/` | the sample answer key for eight 10-Ks (facts, filings, evidence passages) and its README |

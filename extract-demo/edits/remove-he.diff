@@ -1,6 +1,6 @@
---- twowiki-sr.yaml
-+++ twowiki-sr.yaml
-@@ -1689,7 +1689,6 @@
+--- twowiki.yaml
++++ twowiki.yaml
+@@ -2131,7 +2131,6 @@
    declared_name_min_chars: 2
    self_reference:
    - tokens:

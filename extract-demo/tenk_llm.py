@@ -177,6 +177,7 @@ def agentic_one(f: dict, s: dict, out: Path, core: Path, bp: Path, py: str) -> d
         cmd = [py, str(core / demo.RUNNER), "--docs", str(run / f"docs{tag}.json"), "--native", str(bp / BUNDLE),
                "--genre", str(bp / GENRE), "--flow", "agentic_flash", "--flow-dir", str(bp / demo.FLOW_DIR),
                "--out", str(d), "--docs-results", str(run / f"results{tag}.json"),
+               "--relationship-fields-data", str(bp / demo.FIELDS_DATA),
                "--provider", "openrouter", "--model", S["model"], "--upstream", S["upstream"]]
         with open(run / f"runner{tag}.log", "w") as log:
             return subprocess.run(cmd, cwd=str(core), env={**demo._env(core), "OPENROUTER_API_KEY": S["key"]},

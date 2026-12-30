@@ -46,7 +46,7 @@ def test_resolve_exact_same_type_keeps_raw():
 
 
 @pytest.mark.skipif(not (CORE / "scripts/spec/run_extract.py").is_file()
-                    or not (BLUEPRINT / "examples/twowiki-sr.compiled.json").is_file(),
+                    or not (BLUEPRINT / "examples/twowiki.compiled.json").is_file(),
                     reason="needs kgspin-core and kgspin-blueprint next to kgspin-examples")
 def test_extract_twice_same_hash(tmp_path):
     assert _sha(tmp_path / "a.json") == _sha(tmp_path / "b.json")
@@ -103,15 +103,25 @@ PINNED_SCORE = """\
 score: in-sample (training data); passages and gold facts are from the 2WikiMultihopQA training split
 gold: gold-exhaustive.json, written by an AI reader with the edges in view; 23 verdicts checked by a person
 gold_facts      49
-edges           54
-edges_true      35
+edges           53
+edges_true      33
 edges_false     17
 edges_ambiguous 2
-edges_unjudged  0
-gold_recovered  32
-precision       0.673   in-sample (training data)
-recall          0.653   in-sample (training data)
-f1              0.663   in-sample (training data)
+edges_unjudged  1
+gold_recovered  31
+precision       0.66   in-sample (training data)
+recall          0.633   in-sample (training data)
+f1              0.646   in-sample (training data)
+
+note: 1 of this graph's 53 edges carry no verdict in gold-exhaustive.json (it judged the earlier graph's edges), so \
+the rows above undercount; scored by triple against its 49 gold facts instead:
+triple_gold_facts     49
+triple_edges_scored   53
+triple_matched        27
+triple_precision      0.509   in-sample (training data)
+triple_recall         0.551   in-sample (training data)
+triple_f1             0.529   in-sample (training data)
+note: by triple, a true edge the 49 facts do not list counts against precision (a lower bound)
 """
 
 
@@ -127,7 +137,7 @@ def test_default_score_output_is_pinned():
                        capture_output=True, text=True, check=False)
     assert r.returncode == 0, r.stderr
     assert r.stdout == PINNED_SCORE
-    assert json.loads((HERE / "graph.saved.json").read_text(encoding="utf-8"))["content_sha256"].startswith("c50e25e2")
+    assert json.loads((HERE / "graph.saved.json").read_text(encoding="utf-8"))["content_sha256"].startswith("3ed6e023")
 
 
 def _edge(i, s, p, o, passage="item1.txt", sentence="x"):
@@ -261,14 +271,52 @@ def test_provider_options_reach_the_runner_only_when_given(tmp_path, monkeypatch
     assert cmd[cmd.index("--upstream") + 1] == "host/fp8"
 
 
+def test_field_data_reaches_the_runner_when_the_blueprint_has_it(tmp_path, monkeypatch):
+    """A bundle that declares relationship fields (the finance example) is refused without --relationship-fields-data."""
+    demo = _demo()
+    seen = []
+    monkeypatch.setattr(demo.subprocess, "Popen", lambda cmd, **kw: seen.append(cmd) or "proc")
+    a = type("A", (), dict(python="py", bundle_path=tmp_path / "b.json", genre_path=tmp_path / "g.yaml",
+                           allow_model_download=False))()
+    demo._start(a, tmp_path, tmp_path, "discovery_deep", [], tmp_path, "")
+    assert "--relationship-fields-data" not in seen[-1]
+    (tmp_path / demo.FIELDS_DATA).mkdir(parents=True)
+    demo._start(a, tmp_path, tmp_path, "discovery_deep", [], tmp_path, "")
+    cmd = seen[-1]
+    assert cmd[cmd.index("--relationship-fields-data") + 1] == str(tmp_path / demo.FIELDS_DATA)
+
+
+def test_relationship_fields_are_shown_and_not_hashed(tmp_path, capsys):
+    demo = _demo()
+    out = {"admitted_entities": [{"object_id": "a", "surface": "Ann Lee", "verdict": "typed:PERSON"},
+                                 {"object_id": "b", "surface": "Acme", "verdict": "typed:COMPANY"}],
+           "relationships": [{"subject": "a", "predicate": "holds_position_at", "object": "b",
+                              "evidence": "Ann Lee is a former director of Acme."}]}
+    build = lambda o: demo.build_graph({"p.txt": demo.merge_passage([("f", o)])},
+                                       {"p.txt": "Ann Lee is a former director of Acme."}, "sha")
+    plain = build(out)
+    assert "fields" not in plain["edges"][0]
+    out["relationships"][0]["fields"] = [{"field": "tense", "value": "past", "raw": "former", "status": "parsed"}]
+    g = build(out)
+    assert g["edges"][0]["fields"] == [{"field": "tense", "value": "past", "raw": "former"}]
+    assert demo.content_hash(g) == demo.content_hash(plain)
+    f = tmp_path / "g.json"
+    f.write_text(json.dumps(g), encoding="utf-8")
+    demo.main(["show-edge", g["edges"][0]["id"], str(f)])
+    assert "field     tense = \"past\"   (from 'former')" in capsys.readouterr().out
+
+
 def test_agentic_precheck_refuses_before_any_run(tmp_path, monkeypatch):
     demo = _demo()
     for k in ("OPENROUTER_API_KEY", "GEMINI_API_KEY", "GOOGLE_GENAI_API_KEY", "ANTHROPIC_API_KEY"):
         monkeypatch.delenv(k, raising=False)
-    a = type("A", (), {"python": sys.executable, "flow": "agentic_flash", "provider": None})()
-    with pytest.raises(SystemExit, match="calls an LLM: set one provider's key"):
+    a = type("A", (), {"python": sys.executable, "flow": "agentic_flash", "provider": None, "model": None})()
+    with pytest.raises(SystemExit, match="calls an LLM: name it with --provider"):
         demo.llm_precheck(a, tmp_path)
     a.provider = "openrouter"
+    with pytest.raises(SystemExit, match="and --model"):      # the engine picks no model either
+        demo.llm_precheck(a, tmp_path)
+    a.model = "m/x"
     with pytest.raises(SystemExit, match="set OPENROUTER_API_KEY"):
         demo.llm_precheck(a, tmp_path)
     monkeypatch.setenv("OPENROUTER_API_KEY", "not-a-key")
@@ -298,5 +346,5 @@ def test_score_adds_the_triple_rows_for_a_graph_with_unjudged_edges(tmp_path, ca
     demo.main(["score", str(f)])
     out = capsys.readouterr().out
     assert out.startswith(PINNED_SCORE.split("gold_facts")[0])
-    assert "edges_unjudged  54" in out and "carry no verdict" in out
+    assert "edges_unjudged  53" in out and "carry no verdict" in out
     assert "triple_gold_facts     49" in out and "triple_precision" in out

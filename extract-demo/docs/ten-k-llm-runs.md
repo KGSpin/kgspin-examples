@@ -12,6 +12,9 @@ Both call the same model on OpenRouter. The default is a cheap model, `meta-llam
 to one provider endpoint (`deepinfra/fp8`, fp8), at temperature 0. Any OpenRouter chat model can be named instead,
 but check its HippoRAG 2 replies first (below): HippoRAG's parse reads only a `{"triples": [...]}` object.
 
+**Which version the numbers are from.** Every run on this page was made with the earlier version of the engine and bundle.
+We did not repeat them on this branch, so expect other KGSpin agentic counts. HippoRAG 2's step uses neither.
+
 **Caveats:**
 - **An LLM's graph varies by run**, even at temperature 0. One run is one sample: expect a different count each
   time.

@@ -7,6 +7,10 @@
 - it resolves the passage's subject and words such as "he" or "the company";
 - it writes the same graph format, so `score`, `diff`, `compare` and `show-edge` work as before.
 
+**Which version the numbers are from.** Every agentic run on this page was made with the earlier version (kgspin-core
+`v0.3.3` or before). We did not repeat them on this branch; the costs, times and graphs are a guide only. The
+`graph.saved.json` they are set beside in section 5 is the earlier one too.
+
 **Before you start:**
 - **It costs money on a hosted model,** a little per passage (the table below). Check your provider's prices and set a
   spending limit on your account.
@@ -31,8 +35,9 @@ export OPENROUTER_API_KEY=...        # your own key; never commit it or paste it
 ```
 
 - **The key is read from the environment.** `demo.py` and the engine never print or store it.
-- **Without `--provider`,** the engine uses the first provider whose key is set, in the order above.
-- **If the client package or the key is missing,** `extract` stops before any call and says which one.
+- **Name the provider and the model on every run,** with `--provider` and `--model`. The engine picks neither: a key that is
+  set chooses nothing. (The earlier version used the first provider whose key was set.)
+- **If the provider, the model, the client package or the key is missing,** `extract` stops before any call and says which one.
 
 ## 2. Run it
 
@@ -44,7 +49,7 @@ $PY demo.py score graph.agentic.json
 $PY demo.py show-edge <an edge id from graph.agentic.json> graph.agentic.json
 ```
 
-- **`--model`** is the provider's model id. Without it, the engine uses its default for that provider.
+- **`--model`** is the provider's model id. It is required, as `--provider` is.
 - **`--upstream`** (OpenRouter only) pins the host that serves the model. Without it, OpenRouter may route each call to
   a different host, and the engine records the run as not reproducible. With it, every call goes to that host, or the
   call fails.

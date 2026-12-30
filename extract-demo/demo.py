@@ -34,7 +34,7 @@ import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-BUNDLE = "examples/twowiki-sr.compiled.json"                # in kgspin-blueprint: v6.3.48 + 12 self-reference words
+BUNDLE = "examples/twowiki.compiled.json"                   # in kgspin-blueprint: schema 6.3.55, 12 self-reference words
 GENRE = "references/genres/news_article.GENRE.yaml"         # in kgspin-blueprint
 #: the two deep flows, merged in this order (the first flow's copy of a duplicate is kept)
 FLOWS = ("discovery_deep", "fan_out_deep")
@@ -49,6 +49,9 @@ PROVIDERS = {"openrouter": ("openai", "openai", ("OPENROUTER_API_KEY",)),
 DEFAULT_FLOW = "both"
 FLOW_DIR = "references/flows"                               # in kgspin-blueprint: the flows the benchmark ran
 RUNNER = "scripts/spec/run_extract.py"                      # in kgspin-core
+#: in kgspin-blueprint: the word lists the engine needs when a bundle declares relationship fields (the finance example
+#: does; the engine refuses to start without them, and ignores them for a bundle that declares none)
+FIELDS_DATA = "references/lexicon/relationship-fields-en-0.2.0"
 #: the run's environment: CPU inference, fixed hash seed and thread count, so two runs give the same graph
 ENV = {"KGSPIN_INFERENCE_BACKEND": "torch-cpu", "PYTHONHASHSEED": "0", "OMP_NUM_THREADS": "4",
        "MKL_NUM_THREADS": "4"}
@@ -111,7 +114,7 @@ def merge_passage(outputs: list[tuple[str, dict]]) -> dict:
 
 #: per-edge provenance copied from the engine's output: shown in the file, but NOT part of the graph hash (a model's
 #: last digits may differ across machines; the hash covers what the graph says, not how sure the engine was)
-PROVENANCE_KEYS = ("confidence", "evidence", "rule", "ledger_event_id")
+PROVENANCE_KEYS = ("confidence", "evidence", "rule", "ledger_event_id", "fields")
 
 
 def content_hash(graph: dict) -> str:
@@ -149,7 +152,10 @@ def _edge_provenance(r: dict) -> dict:
                          "contributors": [{k: r4(c.get(k)) for k in ("producer", "confidence", "weight", "mass")}
                                           for c in col.get("contributors") or []]},
             "rule": {k: rp.get(k) for k in ("event_id", "mechanism", "step", "formation_step")},
-            "ledger_event_id": (r.get("decision") or {}).get("ledger_event_id")}
+            "ledger_event_id": (r.get("decision") or {}).get("ledger_event_id"),
+            # a bundle that declares relationship fields (finance: when, tense): the values the sentence states
+            **({"fields": [{k: f.get(k) for k in ("field", "value", "raw")} for f in r["fields"]]}
+               if r.get("fields") else {})}
 
 
 def engine_record(core: Path) -> dict:
@@ -258,6 +264,8 @@ def _start(a, core: Path, bp: Path, flow: str, entries: list[dict], t: Path, tag
     cmd = [a.python, str(core / RUNNER), "--docs", str(t / f"docs{tag}.json"), "--native", str(a.bundle_path),
            "--genre", str(a.genre_path), "--flow", flow, "--flow-dir", str(bp / FLOW_DIR),
            "--out", str(t / "core-out"), "--docs-results", str(t / f"results{tag}.json")]
+    if (bp / FIELDS_DATA).is_dir():
+        cmd += ["--relationship-fields-data", str(bp / FIELDS_DATA)]
     if a.allow_model_download:
         cmd.append("--allow-model-download")
     for opt in ("provider", "model", "upstream"):          # agentic flows only; absent = not passed
@@ -353,22 +361,21 @@ def run_flows(a, core: Path, bp: Path, flows: tuple, passages: list[Path], subj:
 
 
 def llm_precheck(a, core: Path) -> None:
-    """For an agentic flow: the provider's client package is installed in ``--python`` and its key is set, so a run
-    never ends in an empty graph for want of either. Nothing is called."""
-    if a.provider and a.provider not in PROVIDERS:
+    """For an agentic flow: the provider and the model are named (the engine picks neither), the provider's client
+    package is installed in ``--python`` and its key is set, so a run never ends in an empty graph for want of one.
+    Nothing is called."""
+    if not a.provider or not a.model:
+        raise SystemExit(f"--flow {a.flow} calls an LLM: name it with --provider ({', '.join(PROVIDERS)}) and --model "
+                         "(the provider's model id); see docs/agentic-runs.md")
+    if a.provider not in PROVIDERS:
         raise SystemExit(f"--provider {a.provider}: one of {', '.join(PROVIDERS)}")
-    names = [a.provider] if a.provider else [n for n, (_, _, keys) in PROVIDERS.items()
-                                             if any(os.environ.get(k) for k in keys)]
-    if not names:
-        raise SystemExit(f"--flow {a.flow} calls an LLM: set one provider's key "
-                         f"({', '.join(k for _, _, ks in PROVIDERS.values() for k in ks)}); see docs/agentic-runs.md")
-    module, extra, keys = PROVIDERS[names[0]]
+    module, extra, keys = PROVIDERS[a.provider]
     if not any(os.environ.get(k) for k in keys):
-        raise SystemExit(f"--provider {names[0]}: set {' or '.join(keys)} (see docs/agentic-runs.md)")
+        raise SystemExit(f"--provider {a.provider}: set {' or '.join(keys)} (see docs/agentic-runs.md)")
     r = subprocess.run([a.python, "-c", f"import {module}"], cwd=str(core), env=_env(core), capture_output=True,
                        text=True, check=False)
     if r.returncode != 0:
-        raise SystemExit(f"--provider {names[0]} needs its client package in {a.python}: in kgspin-core, "
+        raise SystemExit(f"--provider {a.provider} needs its client package in {a.python}: in kgspin-core, "
                          f"run `uv sync --extra {extra}` (see docs/agentic-runs.md)")
 
 
@@ -479,7 +486,7 @@ def score_unjudged(g: dict, ex: dict, unjudged: int) -> None:
     which stay as they are."""
     full = score(g, ex["gold"])
     print(f"\nnote: {unjudged} of this graph's {len(g['edges'])} edges carry no verdict in gold-exhaustive.json (it "
-          "judged the saved graph's edges), so the rows above undercount; scored by triple against its "
+          "judged the earlier graph's edges), so the rows above undercount; scored by triple against its "
           f"{full['gold_facts']} gold facts instead:")
     for k in ("gold_facts", "edges_scored", "matched", "precision", "recall", "f1"):
         print(f"{'triple_' + k:<22}{full[k]}" + (f"   {IN_SAMPLE}" if k in ("precision", "recall", "f1") else ""))
@@ -850,6 +857,8 @@ def cmd_show(a) -> int:
                 mm = n["canonical"]
                 print(f"  {side:<8}{n['raw']!r} -> {mm['name']!r} {mm['type']} rule={mm['rule']} "
                       f"evidence={json.dumps(mm['evidence'], ensure_ascii=False)}")
+    for f in e.get("fields") or []:                        # e.g. a tense: the fact may be over, or still to come
+        print(f"field     {f['field']} = {json.dumps(f['value'], ensure_ascii=False)}   (from {f['raw']!r})")
     print(f"span      {e['span']}")
     print(f"sentence  {mark(e, Path(a.passages).resolve() if a.passages else HERE / 'passages')}")
     return 0
@@ -872,9 +881,9 @@ def main(argv=None) -> int:
     x.add_argument("--genre", default=None, help=f"the document type's genre file (default <blueprint>/{GENRE})")
     x.add_argument("--passages", default=None,
                    help="a folder of .txt passages with their protagonists.json (default this demo's passages/)")
-    x.add_argument("--provider", default=None, help="agentic flows: the LLM provider (openrouter, gemini, anthropic); "
-                   "absent = the first whose key is set")
-    x.add_argument("--model", default=None, help="agentic flows: the provider's model id")
+    x.add_argument("--provider", default=None, help="agentic flows, required: the LLM provider (openrouter, gemini, "
+                   "anthropic)")
+    x.add_argument("--model", default=None, help="agentic flows, required: the provider's model id")
     x.add_argument("--upstream", default=None, help="agentic flows on openrouter: pin the host that serves the model")
     x.add_argument("--allow-model-download", action="store_true",
                    help="let the runner download the models on first use (third-party weights)")

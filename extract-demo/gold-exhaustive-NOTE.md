@@ -1,9 +1,22 @@
 # extract-demo exhaustive gold: how it was made
 
+**Which graph it judges.** The verdicts below are for the earlier version's graph (54 edges, hash `c50e25e2…`, kgspin-core
+`v0.3.3`). `graph.saved.json` and `graph.edited.json` on this branch are the experimental engine's. The gold facts and
+the verdicts already given are unchanged. Of the new graph's 53 edges:
+- **50 carry a verdict by edge id.**
+- **2 keep the verdict of the same fact under another name.** The experimental graph names the passage's subject "dr sextus
+  barbour", where the earlier one had "sextus barbour". The predicate, the object and the sentence are the same, and by the
+  rules below an alias counts as the same entity. `7b539dbede` (`member_of` the Barbour political family, true, g49) takes
+  the verdict of `96c0a1c438`; `d8334901c5` (`employed_by` the Supreme Court, false) takes that of `cc5de4e14a`. Both are
+  listed last in `edges`, marked `experimental graph only`, with the edge they come from in `verdict_from`. The `counts` in
+  the file, and those below, are still of the earlier graph.
+- **1 has no verdict:** `lucasarts entertainment company llc has_nationality american` (`80ce06e195`). The gold holds the fact
+  (g16), but no edge stating it was ever judged. `score` says so and adds its rows by triple.
+
 **What it is:** an exhaustive gold for the 8 demo passages in `passages/`, plus a verdict on each of the 54 edges that
 `demo.py extract` produces from them. The edges come from the bundle `examples/twowiki-sr.compiled.json`
 (sha256 `5e9724e4…afbe`), with kgspin-blueprint's `discovery_deep` and `fan_out_deep` flows (`references/flows/`)
-merged, 54 entities; their ids are those in `graph.saved.json`. File: `gold-exhaustive.json`.
+merged, 54 entities; their ids are those in that version's `graph.saved.json`. File: `gold-exhaustive.json`.
 
 ## Who wrote it, and who checked it
 - **Written by an AI reader,** on 2026-12-02, under the rules below. The reader had the extracted edges in view while
@@ -17,7 +30,7 @@ merged, 54 entities; their ids are those in `graph.saved.json`. File: `gold-exha
     gold fact (*The Unkindest Cut* `created_by` Gary Sinyor) is recovered;
   - the same second reader judged the one edge that occurs only in `graph.edited.json` (the bundle without "he"):
     *Philip Pendleton Barbour* `member_of` Congress, read from "Barbour returned to Congress in 1827…". It is true
-    (g29) and is listed last in `edges`, marked `graph.edited.json only`, so `score graph.edited.json` judges every
+    (g29) and is listed after the 54 in `edges`, marked `graph.edited.json only`, so `score graph.edited.json` judges every
     edge.
 - **Checked by a person,** on 2026-12-06: 23 of the 54 edges and 3 of the gold facts the demo did not find (listed in
   `person_check` in the JSON). The 23 are the walk-through edge, the six edges the "he" edit touches, the nine the AI

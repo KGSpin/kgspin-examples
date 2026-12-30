@@ -1145,6 +1145,34 @@
    "sentence": "Barbour returned to Congress in 1827 as an ally of Andrew Jackson.",
    "index": null,
    "graph": "graph.edited.json only"
+  },
+  {
+   "edge_id": "7b539dbede",
+   "index": null,
+   "passage": "sextus-barbour.txt",
+   "subject": "dr sextus barbour",
+   "predicate": "member_of",
+   "object": "barbour political family",
+   "verdict": "true",
+   "reason": "",
+   "gold_fact": "g49",
+   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family.",
+   "graph": "experimental graph only",
+   "verdict_from": "96c0a1c438"
+  },
+  {
+   "edge_id": "d8334901c5",
+   "index": null,
+   "passage": "sextus-barbour.txt",
+   "subject": "dr sextus barbour",
+   "predicate": "employed_by",
+   "object": "united states supreme court",
+   "verdict": "false",
+   "reason": "subject",
+   "gold_fact": null,
+   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family.",
+   "graph": "experimental graph only",
+   "verdict_from": "cc5de4e14a"
   }
  ],
  "person_check": {

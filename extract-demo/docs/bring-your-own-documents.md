@@ -14,6 +14,10 @@ steps are:
 
 The same steps work for any documents. Only the bundle choice and the answer key are specific to filings.
 
+**Which version the outputs are from.** The commands are for this branch. The printed outputs and counts for the Workday
+filing are the **earlier version's** (kgspin-core `v0.3.3` or before): we did not repeat that run on this branch, so
+expect other counts, hashes and edge ids. The edit in step 7 was checked to compile on this branch.
+
 **Caveats:**
 - **The shipped bundles are examples, of modest and uneven quality.** Each extracts only its own relations. The finance
   example has six: `acquired`, `divested`, `offers`, `competes_with`, `is_subsidiary_of` and `holds_position_at`.
@@ -77,9 +81,9 @@ filing, the filer as its cover page names it, with any short forms the text uses
 | `--bundle` | The compiled bundle: the entity types and relations to extract, and the settings that drive them. | `$BP/examples/financial.compiled.json` |
 | `--genre` | The document type: how the text is cut into sections and sentences. | `$BP/references/genres/sec_filing.GENRE.yaml` |
 
-kgspin-blueprint ships three example bundles in `examples/`:
-- the finance example;
-- two for Wikipedia-style passages (`twowiki`, and `twowiki-sr`, which this demo uses).
+kgspin-blueprint ships two example bundles in `examples/`:
+- the finance example (`financial`);
+- one for Wikipedia-style passages (`twowiki`, which this demo uses).
 
 It also ships document types in `references/genres/`:
 - `sec_filing`;
@@ -197,7 +201,7 @@ diff -u $BP/examples/financial.yaml /tmp/workday-edit.yaml
 ```
 
 ```diff
-@@ -804,8 +804,6 @@
+@@ -825,7 +825,5 @@
          weight: 1.0
        - token: offers
          weight: 1.0

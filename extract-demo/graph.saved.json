@@ -1,12 +1,12 @@
 {
  "format": "deterministic-extract-demo-graph/1",
- "content_sha256": "c50e25e27d1aa556319ac14e8da7979cadb2cc6fe206d2e9fb35e52cfacdea9e",
- "bundle_sha256": "5e9724e4696d5b9b4a8e3f15351116564beaeede84719d980e224bfc488aafbe",
- "bundle_label": "native-6.3.48",
+ "content_sha256": "3ed6e023f457fa20b06fc2e21f6fda90c2ca8b42cc9cfbd3988b7bc87408656b",
+ "bundle_sha256": "37862bf2409335cf404ed3b9f9fd3bd5c00c5463b76c441d8967361e9bc82cb7",
+ "bundle_label": "native-6.3.55",
  "engine": {
   "package": "kgspin-core",
   "version": "0.3.3",
-  "commit": null
+  "commit": "0146ee22259afc6c6671b086d43475f0656572fb"
  },
  "flows": [
   "discovery_deep",
@@ -14,10 +14,10 @@
  ],
  "flow_sha256": {
   "discovery_deep": [
-   "09f2d88d5299066c"
+   "10d21eed5bc0c821"
   ],
   "fan_out_deep": [
-   "dcc5606ec3573a7a"
+   "a509f2a3a706f30c"
   ]
  },
  "passages": [
@@ -117,7 +117,8 @@
     "ORG"
    ],
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ]
   },
   {
@@ -163,7 +164,8 @@
     "GPE"
    ],
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ]
   },
   {
@@ -219,7 +221,8 @@
     "WORK_OF_ART"
    ],
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ]
   },
   {
@@ -228,6 +231,17 @@
    "surface": "The Unseen",
    "types": [
     "WORK_OF_ART"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "lucasarts.txt",
+   "name": "american",
+   "surface": "American",
+   "types": [
+    "NATIONALITY_WORD"
    ],
    "flows": [
     "fan_out_deep"
@@ -260,6 +274,17 @@
    "passage": "lucasarts.txt",
    "name": "lucasarts",
    "surface": "LucasArts",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "lucasarts.txt",
+   "name": "lucasarts entertainment company llc",
+   "surface": "LucasArts Entertainment Company, LLC",
    "types": [
     "ORG"
    ],
@@ -420,17 +445,6 @@
   },
   {
    "passage": "philip-pendleton-barbour.txt",
-   "name": "supreme court of the united states",
-   "surface": "Supreme Court of the United States",
-   "types": [
-    "ORG"
-   ],
-   "flows": [
-    "discovery_deep"
-   ]
-  },
-  {
-   "passage": "philip-pendleton-barbour.txt",
    "name": "united states district court for the eastern district of virginia",
    "surface": "United States District Court for the Eastern District of Virginia",
    "types": [
@@ -559,6 +573,7 @@
     "INDIVIDUAL_PERSON"
    ],
    "flows": [
+    "discovery_deep",
     "fan_out_deep"
    ]
   },
@@ -566,17 +581,6 @@
    "passage": "sextus-barbour.txt",
    "name": "philip pendleton barbour",
    "surface": "Philip Pendleton Barbour",
-   "types": [
-    "INDIVIDUAL_PERSON"
-   ],
-   "flows": [
-    "discovery_deep"
-   ]
-  },
-  {
-   "passage": "sextus-barbour.txt",
-   "name": "sextus barbour",
-   "surface": "Sextus Barbour",
    "types": [
     "INDIVIDUAL_PERSON"
    ],
@@ -741,7 +745,8 @@
     "surface_end": 85
    },
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ],
    "confidence": 0.62,
    "evidence": {
@@ -764,12 +769,12 @@
     ]
    },
    "rule": {
-    "event_id": "347ef68850119dcd",
+    "event_id": "b7e9e6d1fb59f057",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "347ef68850119dcd"
+   "ledger_event_id": "b7e9e6d1fb59f057"
   },
   {
    "id": "b404ee1986",
@@ -809,12 +814,12 @@
     ]
    },
    "rule": {
-    "event_id": "f45412b27a332f56",
+    "event_id": "659192106865d9be",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "f45412b27a332f56"
+   "ledger_event_id": "659192106865d9be"
   },
   {
    "id": "5549e1c652",
@@ -853,12 +858,12 @@
     ]
    },
    "rule": {
-    "event_id": "7745bfa43c6afa77",
+    "event_id": "4f12e0ed97905956",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "7745bfa43c6afa77"
+   "ledger_event_id": "4f12e0ed97905956"
   },
   {
    "id": "93ab73a35e",
@@ -897,12 +902,12 @@
     ]
    },
    "rule": {
-    "event_id": "0a7499b4040f1a6d",
+    "event_id": "4b41bf56c15e2cdb",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "0a7499b4040f1a6d"
+   "ledger_event_id": "4b41bf56c15e2cdb"
   },
   {
    "id": "3f36c002f8",
@@ -941,12 +946,12 @@
     ]
    },
    "rule": {
-    "event_id": "aa20f807b8dca742",
+    "event_id": "d47198295ca62001",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "aa20f807b8dca742"
+   "ledger_event_id": "d47198295ca62001"
   },
   {
    "id": "82f11da9f0",
@@ -962,7 +967,8 @@
     "surface_end": 44
    },
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ],
    "confidence": 0.5118,
    "evidence": {
@@ -985,12 +991,12 @@
     ]
    },
    "rule": {
-    "event_id": "c32542a6284b2535",
+    "event_id": "e5fcc1f2b6eadf52",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "c32542a6284b2535"
+   "ledger_event_id": "e5fcc1f2b6eadf52"
   },
   {
    "id": "4e87d51b4d",
@@ -1029,12 +1035,12 @@
     ]
    },
    "rule": {
-    "event_id": "00b770899ce7fda7",
+    "event_id": "c8585236b0972193",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "00b770899ce7fda7"
+   "ledger_event_id": "c8585236b0972193"
   },
   {
    "id": "7eb26f8f62",
@@ -1073,12 +1079,12 @@
     ]
    },
    "rule": {
-    "event_id": "aa55cd2653b32dfc",
+    "event_id": "22012329813b26e9",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "aa55cd2653b32dfc"
+   "ledger_event_id": "22012329813b26e9"
   },
   {
    "id": "876bd98b25",
@@ -1094,7 +1100,8 @@
     "surface_end": 101
    },
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ],
    "confidence": 0.9263,
    "evidence": {
@@ -1117,12 +1124,12 @@
     ]
    },
    "rule": {
-    "event_id": "9fabcf9ee334447a",
+    "event_id": "4b53b2e9c6f79c28",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "9fabcf9ee334447a"
+   "ledger_event_id": "4b53b2e9c6f79c28"
   },
   {
    "id": "c3cba0c823",
@@ -1161,12 +1168,12 @@
     ]
    },
    "rule": {
-    "event_id": "86eaaf2e0ad0cf6c",
+    "event_id": "8be8f35d9f8ee10a",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "86eaaf2e0ad0cf6c"
+   "ledger_event_id": "8be8f35d9f8ee10a"
   },
   {
    "id": "6b78974c2f",
@@ -1206,12 +1213,12 @@
     ]
    },
    "rule": {
-    "event_id": "8e843465bf98fa5c",
+    "event_id": "f94410c83a56c4bc",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "8e843465bf98fa5c"
+   "ledger_event_id": "f94410c83a56c4bc"
   },
   {
    "id": "740cd13f7b",
@@ -1250,12 +1257,12 @@
     ]
    },
    "rule": {
-    "event_id": "30ecda5e3c107d91",
+    "event_id": "797ed02be87948af",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "30ecda5e3c107d91"
+   "ledger_event_id": "797ed02be87948af"
   },
   {
    "id": "5ffb7f1f79",
@@ -1294,12 +1301,56 @@
     ]
    },
    "rule": {
-    "event_id": "7d69fc66d2766adc",
+    "event_id": "4a7caa1f9ee61ad4",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "7d69fc66d2766adc"
+   "ledger_event_id": "4a7caa1f9ee61ad4"
+  },
+  {
+   "id": "80ce06e195",
+   "passage": "lucasarts.txt",
+   "subject": "lucasarts entertainment company llc",
+   "predicate": "has_nationality",
+   "object": "american",
+   "sentence": "LucasArts Entertainment Company, LLC is an American video game publisher and licensor.",
+   "span": {
+    "char_start": 0,
+    "char_end": 86,
+    "surface_start": 0,
+    "surface_end": 51
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.9678,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9678
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5807,
+     "floor": 0.2,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9678,
+      "weight": 0.6,
+      "mass": 0.5807
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "b45485ccd6242e40",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "b45485ccd6242e40"
   },
   {
    "id": "b5a8b5072c",
@@ -1339,12 +1390,12 @@
     ]
    },
    "rule": {
-    "event_id": "010177cbd77b7143",
+    "event_id": "83774a56c9d3a17a",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "010177cbd77b7143"
+   "ledger_event_id": "83774a56c9d3a17a"
   },
   {
    "id": "b7cf39564d",
@@ -1384,12 +1435,12 @@
     ]
    },
    "rule": {
-    "event_id": "3dc436d026b5830b",
+    "event_id": "9c0a056f42950b3b",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "3dc436d026b5830b"
+   "ledger_event_id": "9c0a056f42950b3b"
   },
   {
    "id": "107b6026fc",
@@ -1428,12 +1479,12 @@
     ]
    },
    "rule": {
-    "event_id": "b3e275b7ed827307",
+    "event_id": "32c21e9721f8d9fc",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "b3e275b7ed827307"
+   "ledger_event_id": "32c21e9721f8d9fc"
   },
   {
    "id": "6967327275",
@@ -1473,12 +1524,12 @@
     ]
    },
    "rule": {
-    "event_id": "74201832ddcc41f6",
+    "event_id": "ae6ebf464422189e",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "74201832ddcc41f6"
+   "ledger_event_id": "ae6ebf464422189e"
   },
   {
    "id": "d31b467a91",
@@ -1518,12 +1569,12 @@
     ]
    },
    "rule": {
-    "event_id": "d9b442f574683432",
+    "event_id": "3d2b201dec3d66c7",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "d9b442f574683432"
+   "ledger_event_id": "3d2b201dec3d66c7"
   },
   {
    "id": "92492be90a",
@@ -1563,12 +1614,12 @@
     ]
    },
    "rule": {
-    "event_id": "a29f8204bbd3fdd2",
+    "event_id": "e2177b0a956b43cc",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "a29f8204bbd3fdd2"
+   "ledger_event_id": "e2177b0a956b43cc"
   },
   {
    "id": "e836fc38b6",
@@ -1607,12 +1658,12 @@
     ]
    },
    "rule": {
-    "event_id": "363b1f309adf3967",
+    "event_id": "aab1b8fb3ba2f27e",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "363b1f309adf3967"
+   "ledger_event_id": "aab1b8fb3ba2f27e"
   },
   {
    "id": "74a44a956e",
@@ -1651,12 +1702,12 @@
     ]
    },
    "rule": {
-    "event_id": "5e2b2f5e05da9bef",
+    "event_id": "0b4b39ec0d20b8d9",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "5e2b2f5e05da9bef"
+   "ledger_event_id": "0b4b39ec0d20b8d9"
   },
   {
    "id": "ba37d23c8f",
@@ -1695,12 +1746,12 @@
     ]
    },
    "rule": {
-    "event_id": "802a4c34fe8ef2bf",
+    "event_id": "69149dde01097aba",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "802a4c34fe8ef2bf"
+   "ledger_event_id": "69149dde01097aba"
   },
   {
    "id": "c53428139b",
@@ -1740,12 +1791,12 @@
     ]
    },
    "rule": {
-    "event_id": "8c487ab391faff60",
+    "event_id": "4c8203b5fd6108aa",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "8c487ab391faff60"
+   "ledger_event_id": "4c8203b5fd6108aa"
   },
   {
    "id": "edf2d121fe",
@@ -1785,12 +1836,12 @@
     ]
    },
    "rule": {
-    "event_id": "a2336f43b0bdae39",
+    "event_id": "4de0309e69ee52d8",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "a2336f43b0bdae39"
+   "ledger_event_id": "4de0309e69ee52d8"
   },
   {
    "id": "694a4779cf",
@@ -1829,12 +1880,12 @@
     ]
    },
    "rule": {
-    "event_id": "d937e39c6ecbb3c7",
+    "event_id": "9cd55e366b732f57",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "d937e39c6ecbb3c7"
+   "ledger_event_id": "9cd55e366b732f57"
   },
   {
    "id": "dfbdf55b83",
@@ -1873,12 +1924,12 @@
     ]
    },
    "rule": {
-    "event_id": "40cc7f4548c3558b",
+    "event_id": "2806480cec791612",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "40cc7f4548c3558b"
+   "ledger_event_id": "2806480cec791612"
   },
   {
    "id": "8f1b5bf10d",
@@ -1917,12 +1968,12 @@
     ]
    },
    "rule": {
-    "event_id": "f97341f5adf114b3",
+    "event_id": "c6a9f85b09fa16ab",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "f97341f5adf114b3"
+   "ledger_event_id": "c6a9f85b09fa16ab"
   },
   {
    "id": "b7b51c906b",
@@ -1961,12 +2012,12 @@
     ]
    },
    "rule": {
-    "event_id": "f95d3efebef86f95",
+    "event_id": "fce3a12412976829",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "f95d3efebef86f95"
+   "ledger_event_id": "fce3a12412976829"
   },
   {
    "id": "64cd487cc3",
@@ -2005,56 +2056,12 @@
     ]
    },
    "rule": {
-    "event_id": "7d85325701396c5f",
+    "event_id": "667d81b3c44c05c0",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "7d85325701396c5f"
-  },
-  {
-   "id": "9e40cf98c5",
-   "passage": "philip-pendleton-barbour.txt",
-   "subject": "philip pendleton barbour",
-   "predicate": "member_of",
-   "object": "supreme court of the united states",
-   "sentence": "Philip Pendleton Barbour (May 25, 1783 – February 25, 1841) was the tenth Speaker of the United States House of Representatives and an Associate Justice of the Supreme Court of the United States.",
-   "span": {
-    "char_start": 0,
-    "char_end": 195,
-    "surface_start": 0,
-    "surface_end": 194
-   },
-   "flows": [
-    "discovery_deep"
-   ],
-   "confidence": 0.6086,
-   "evidence": {
-    "producers": {
-     "model_proposal": 0.6086
-    },
-    "source": "model_proposal",
-    "admission": {
-     "mass": 0.3652,
-     "floor": 0.3,
-     "admitted": true
-    },
-    "contributors": [
-     {
-      "producer": "model_proposal",
-      "confidence": 0.6086,
-      "weight": 0.6,
-      "mass": 0.3652
-     }
-    ]
-   },
-   "rule": {
-    "event_id": "a85ad26865bbad38",
-    "mechanism": "edge_admission",
-    "step": "admit",
-    "formation_step": "extract_relationships_hmodule"
-   },
-   "ledger_event_id": "a85ad26865bbad38"
+   "ledger_event_id": "667d81b3c44c05c0"
   },
   {
    "id": "cf2134da8d",
@@ -2093,12 +2100,12 @@
     ]
    },
    "rule": {
-    "event_id": "b42847517a16ee93",
+    "event_id": "af9d641a240773fe",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "b42847517a16ee93"
+   "ledger_event_id": "af9d641a240773fe"
   },
   {
    "id": "a6b03e0b61",
@@ -2137,12 +2144,12 @@
     ]
    },
    "rule": {
-    "event_id": "6c7c64b1d2ed28de",
+    "event_id": "d369bcc1b8aaadb7",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "6c7c64b1d2ed28de"
+   "ledger_event_id": "d369bcc1b8aaadb7"
   },
   {
    "id": "4a0d11f2dd",
@@ -2181,12 +2188,12 @@
     ]
    },
    "rule": {
-    "event_id": "8e60c20bf34f5d79",
+    "event_id": "1b888cf20d25de06",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "8e60c20bf34f5d79"
+   "ledger_event_id": "1b888cf20d25de06"
   },
   {
    "id": "ae0a3bc803",
@@ -2225,12 +2232,12 @@
     ]
    },
    "rule": {
-    "event_id": "5f81b3b572a5eea2",
+    "event_id": "9c972f8fd4c92427",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "5f81b3b572a5eea2"
+   "ledger_event_id": "9c972f8fd4c92427"
   },
   {
    "id": "774a35d56b",
@@ -2269,12 +2276,12 @@
     ]
    },
    "rule": {
-    "event_id": "b25808ff3e90c2f7",
+    "event_id": "5b473c1df1fb816a",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "b25808ff3e90c2f7"
+   "ledger_event_id": "5b473c1df1fb816a"
   },
   {
    "id": "6c0362d8ba",
@@ -2313,12 +2320,12 @@
     ]
    },
    "rule": {
-    "event_id": "a50e5de2e279e669",
+    "event_id": "546db7a4e4638422",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "a50e5de2e279e669"
+   "ledger_event_id": "546db7a4e4638422"
   },
   {
    "id": "5b54eea32a",
@@ -2357,12 +2364,12 @@
     ]
    },
    "rule": {
-    "event_id": "b47db5dca11c1d6d",
+    "event_id": "c6802af5a037b481",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "b47db5dca11c1d6d"
+   "ledger_event_id": "c6802af5a037b481"
   },
   {
    "id": "58c9c6c7bd",
@@ -2401,12 +2408,12 @@
     ]
    },
    "rule": {
-    "event_id": "1b45ac3815e52f18",
+    "event_id": "e5ff88c4ee67f942",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "1b45ac3815e52f18"
+   "ledger_event_id": "e5ff88c4ee67f942"
   },
   {
    "id": "5cf0e0a4ee",
@@ -2445,12 +2452,12 @@
     ]
    },
    "rule": {
-    "event_id": "bcd40c20adbf75c9",
+    "event_id": "d3ed303d08340c6e",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "bcd40c20adbf75c9"
+   "ledger_event_id": "d3ed303d08340c6e"
   },
   {
    "id": "2ae4681b3b",
@@ -2489,12 +2496,56 @@
     ]
    },
    "rule": {
-    "event_id": "395d312f51982097",
+    "event_id": "59e88ecb334fda07",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "395d312f51982097"
+   "ledger_event_id": "59e88ecb334fda07"
+  },
+  {
+   "id": "d8334901c5",
+   "passage": "sextus-barbour.txt",
+   "subject": "dr sextus barbour",
+   "predicate": "employed_by",
+   "object": "united states supreme court",
+   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family.",
+   "span": {
+    "char_start": 103,
+    "char_end": 319,
+    "surface_start": 131,
+    "surface_end": 162
+   },
+   "flows": [
+    "discovery_deep"
+   ],
+   "confidence": 0.7705,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.7705
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.4623,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.7705,
+      "weight": 0.6,
+      "mass": 0.4623
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "d511299dccf258f0",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "d511299dccf258f0"
   },
   {
    "id": "3a37ed2897",
@@ -2510,6 +2561,7 @@
     "surface_end": 79
    },
    "flows": [
+    "discovery_deep",
     "fan_out_deep"
    ],
    "confidence": 0.9722,
@@ -2533,12 +2585,56 @@
     ]
    },
    "rule": {
-    "event_id": "85853d32de0a4678",
+    "event_id": "2a636306b2dbf1ec",
     "mechanism": "edge_admission",
     "step": "admit",
-    "formation_step": "enrich_relation_model"
+    "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "85853d32de0a4678"
+   "ledger_event_id": "2a636306b2dbf1ec"
+  },
+  {
+   "id": "7b539dbede",
+   "passage": "sextus-barbour.txt",
+   "subject": "dr sextus barbour",
+   "predicate": "member_of",
+   "object": "barbour political family",
+   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family.",
+   "span": {
+    "char_start": 103,
+    "char_end": 319,
+    "surface_start": 191,
+    "surface_end": 215
+   },
+   "flows": [
+    "discovery_deep"
+   ],
+   "confidence": 0.8645,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.8645
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5187,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.8645,
+      "weight": 0.6,
+      "mass": 0.5187
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "9d080bdb2f60dedd",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "extract_relationships_hmodule"
+   },
+   "ledger_event_id": "9d080bdb2f60dedd"
   },
   {
    "id": "67dbd38acc",
@@ -2577,144 +2673,12 @@
     ]
    },
    "rule": {
-    "event_id": "0e18b865402d2153",
+    "event_id": "ce804d688348ad90",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "0e18b865402d2153"
-  },
-  {
-   "id": "cc5de4e14a",
-   "passage": "sextus-barbour.txt",
-   "subject": "sextus barbour",
-   "predicate": "employed_by",
-   "object": "united states supreme court",
-   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family.",
-   "span": {
-    "char_start": 103,
-    "char_end": 319,
-    "surface_start": 131,
-    "surface_end": 162
-   },
-   "flows": [
-    "discovery_deep"
-   ],
-   "confidence": 0.7705,
-   "evidence": {
-    "producers": {
-     "model_proposal": 0.7705
-    },
-    "source": "model_proposal",
-    "admission": {
-     "mass": 0.4623,
-     "floor": 0.3,
-     "admitted": true
-    },
-    "contributors": [
-     {
-      "producer": "model_proposal",
-      "confidence": 0.7705,
-      "weight": 0.6,
-      "mass": 0.4623
-     }
-    ]
-   },
-   "rule": {
-    "event_id": "61f21d8a29e8e19b",
-    "mechanism": "edge_admission",
-    "step": "admit",
-    "formation_step": "extract_relationships_hmodule"
-   },
-   "ledger_event_id": "61f21d8a29e8e19b"
-  },
-  {
-   "id": "5ec39a025e",
-   "passage": "sextus-barbour.txt",
-   "subject": "sextus barbour",
-   "predicate": "has_nationality",
-   "object": "american",
-   "sentence": "Dr. Sextus Barbour (July 26, 1813 – December 20, 1848) was a prominent American physician and planter.",
-   "span": {
-    "char_start": 0,
-    "char_end": 102,
-    "surface_start": 0,
-    "surface_end": 79
-   },
-   "flows": [
-    "discovery_deep"
-   ],
-   "confidence": 0.9565,
-   "evidence": {
-    "producers": {
-     "model_proposal": 0.9565
-    },
-    "source": "model_proposal",
-    "admission": {
-     "mass": 0.5739,
-     "floor": 0.2,
-     "admitted": true
-    },
-    "contributors": [
-     {
-      "producer": "model_proposal",
-      "confidence": 0.9565,
-      "weight": 0.6,
-      "mass": 0.5739
-     }
-    ]
-   },
-   "rule": {
-    "event_id": "437a2cb7329d9a62",
-    "mechanism": "edge_admission",
-    "step": "admit",
-    "formation_step": "extract_relationships_hmodule"
-   },
-   "ledger_event_id": "437a2cb7329d9a62"
-  },
-  {
-   "id": "96c0a1c438",
-   "passage": "sextus-barbour.txt",
-   "subject": "sextus barbour",
-   "predicate": "member_of",
-   "object": "barbour political family",
-   "sentence": "As the son of Philip Pendleton Barbour (May 25, 1783 – February 25, 1841), U.S. Congressman from Virginia and Associate Justice of the United States Supreme Court, Barbour was a scion of the Barbour political family.",
-   "span": {
-    "char_start": 103,
-    "char_end": 319,
-    "surface_start": 191,
-    "surface_end": 215
-   },
-   "flows": [
-    "discovery_deep"
-   ],
-   "confidence": 0.8645,
-   "evidence": {
-    "producers": {
-     "model_proposal": 0.8645
-    },
-    "source": "model_proposal",
-    "admission": {
-     "mass": 0.5187,
-     "floor": 0.3,
-     "admitted": true
-    },
-    "contributors": [
-     {
-      "producer": "model_proposal",
-      "confidence": 0.8645,
-      "weight": 0.6,
-      "mass": 0.5187
-     }
-    ]
-   },
-   "rule": {
-    "event_id": "5ecf0120316122f8",
-    "mechanism": "edge_admission",
-    "step": "admit",
-    "formation_step": "extract_relationships_hmodule"
-   },
-   "ledger_event_id": "5ecf0120316122f8"
+   "ledger_event_id": "ce804d688348ad90"
   },
   {
    "id": "f2f3c0ecd2",
@@ -2754,12 +2718,12 @@
     ]
    },
    "rule": {
-    "event_id": "4b6a9a50a0abf0a4",
+    "event_id": "a2c3e92eaa0c825e",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "4b6a9a50a0abf0a4"
+   "ledger_event_id": "a2c3e92eaa0c825e"
   },
   {
    "id": "00f27bc837",
@@ -2799,12 +2763,12 @@
     ]
    },
    "rule": {
-    "event_id": "c74f719b9e334a28",
+    "event_id": "a027a1010db683dd",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "c74f719b9e334a28"
+   "ledger_event_id": "a027a1010db683dd"
   },
   {
    "id": "0ebbd21f03",
@@ -2843,12 +2807,12 @@
     ]
    },
    "rule": {
-    "event_id": "cf6e19eb02a17b23",
+    "event_id": "237e70f6f2ef6487",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "enrich_relation_model"
    },
-   "ledger_event_id": "cf6e19eb02a17b23"
+   "ledger_event_id": "237e70f6f2ef6487"
   },
   {
    "id": "3ae49b6e51",
@@ -2888,12 +2852,12 @@
     ]
    },
    "rule": {
-    "event_id": "35d7b9abbf424054",
+    "event_id": "be4ee4d2f4e24e98",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "35d7b9abbf424054"
+   "ledger_event_id": "be4ee4d2f4e24e98"
   },
   {
    "id": "1303b14cff",
@@ -2933,12 +2897,12 @@
     ]
    },
    "rule": {
-    "event_id": "06f7df4ef87dcf98",
+    "event_id": "528ab1a683a0b80e",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "06f7df4ef87dcf98"
+   "ledger_event_id": "528ab1a683a0b80e"
   },
   {
    "id": "6c54f66a33",
@@ -2978,12 +2942,12 @@
     ]
    },
    "rule": {
-    "event_id": "7e15d46fdad72e37",
+    "event_id": "69fe28e621aedabd",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "7e15d46fdad72e37"
+   "ledger_event_id": "69fe28e621aedabd"
   },
   {
    "id": "fb7eb4ac79",
@@ -3023,12 +2987,12 @@
     ]
    },
    "rule": {
-    "event_id": "91587a062f094957",
+    "event_id": "f577a026773bab9a",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "91587a062f094957"
+   "ledger_event_id": "f577a026773bab9a"
   },
   {
    "id": "2b760c93a3",
@@ -3068,12 +3032,12 @@
     ]
    },
    "rule": {
-    "event_id": "1126e128405029ff",
+    "event_id": "5e84dfb9855d14ae",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "1126e128405029ff"
+   "ledger_event_id": "5e84dfb9855d14ae"
   },
   {
    "id": "8e19dba7cb",
@@ -3113,12 +3077,12 @@
     ]
    },
    "rule": {
-    "event_id": "8e7f83b5b774fc98",
+    "event_id": "5015167b566bbf8b",
     "mechanism": "edge_admission",
     "step": "admit",
     "formation_step": "extract_relationships_hmodule"
    },
-   "ledger_event_id": "8e7f83b5b774fc98"
+   "ledger_event_id": "5015167b566bbf8b"
   }
  ]
 }

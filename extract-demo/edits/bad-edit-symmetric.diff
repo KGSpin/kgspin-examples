@@ -1,8 +1,8 @@
---- twowiki-sr.yaml
-+++ twowiki-sr.yaml
-@@ -1281,6 +1281,7 @@
-     negation: []
-     model_label: child of
+--- twowiki.yaml
++++ twowiki.yaml
+@@ -1455,6 +1455,7 @@
+     cue_fold: []
+     contradictors: []
    spouse_of:
 +    symmetric: false
      definition: When a person is a spouse of another person, it means they are married

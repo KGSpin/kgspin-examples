@@ -22,8 +22,9 @@ and it gives the same hash on every run.
   network once the models are downloaded, and the same input gives the same graph.
 - **Pick one deep flow alone** to see what each one contributes to the merged graph. `diff` the single-flow graph
   against the default one.
-- **Pick a rapid or balanced flow for speed.** They load fewer or smaller models. This demo does not measure their
-  quality on its passages: score them yourself with `score`.
+- **Pick a rapid or balanced flow for speed, with a bundle that declares cues.** They load fewer or smaller models. On this
+  demo's own bundle all four give an empty graph, as they did on the earlier version: these flows have no relation model,
+  and none of the bundle's relationships has an anchor, so nothing proposes an edge.
 - **Pick `agentic_flash` to see what an LLM finds in the same text.** Compare its graph with the default one: `compare`
   says DIFFERENT and lists the edges that differ.
   - It reads the bundle's definitions, and its examples if the bundle has any.

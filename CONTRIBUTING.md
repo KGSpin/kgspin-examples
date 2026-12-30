@@ -37,19 +37,19 @@ Pull requests with unsigned commits cannot be merged. To sign off commits you al
 ## Setting up
 
 The examples run kgspin-core and kgspin-blueprint from clones that sit next to this one. kgspin-core's `uv sync`
-installs kgspin-errors and kgspin-interface from their public repositories at the tags pinned in its
-`pyproject.toml`, not from the clones beside it; clone those two to read or change them (install a changed one into
-kgspin-core's environment with `uv pip install -e ../kgspin-interface`). kgspin-loom is used only by
+installs kgspin-interface from its public repository at the commit pinned in its `pyproject.toml`; clone it beside
+kgspin-core only to change it (install the changed one into kgspin-core's environment with
+`uv pip install -e ../kgspin-interface`). kgspin-loom is used only by
 `extract-demo/`'s optional resolve step and its `PROMPT.md`. Each example's `README.md` gives the exact commands;
 for `extract-demo/`:
 
 ```bash
-git clone --branch v0.1.1 https://github.com/kgspin/kgspin-errors.git
-git clone --branch v0.59.1 https://github.com/kgspin/kgspin-interface.git
-git clone --branch v0.3.3 https://github.com/kgspin/kgspin-core.git
-git clone --branch v0.2.2 https://github.com/kgspin/kgspin-blueprint.git
+git clone --branch experimental https://github.com/kgspin/kgspin-core.git
+git clone --branch experimental https://github.com/kgspin/kgspin-blueprint.git
 git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
-git clone https://github.com/kgspin/kgspin-examples.git
+git clone --branch experimental https://github.com/kgspin/kgspin-examples.git
+git -C kgspin-core checkout -q 0146ee22259afc6c6671b086d43475f0656572fb
+git -C kgspin-blueprint checkout -q 6def48b42eb7f0267734b59131b750913db565f9
 cd kgspin-core && uv sync --extra dev && cd ..   # --extra dev adds pytest to kgspin-core's environment
 ```
 
