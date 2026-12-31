@@ -48,8 +48,8 @@ git clone --branch experimental https://github.com/kgspin/kgspin-core.git
 git clone --branch experimental https://github.com/kgspin/kgspin-blueprint.git
 git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
 git clone --branch experimental https://github.com/kgspin/kgspin-examples.git
-git -C kgspin-core checkout -q 0146ee22259afc6c6671b086d43475f0656572fb
-git -C kgspin-blueprint checkout -q 6def48b42eb7f0267734b59131b750913db565f9
+git -C kgspin-core checkout -q cb65197cc82c856946b43eaa4063787d3ad17e96
+git -C kgspin-blueprint checkout -q 89206675c4185a5c0f5ad3199c84cffad0ca5230
 cd kgspin-core && uv sync && cd ..
 cd kgspin-examples/extract-demo
 PY=$PWD/../../kgspin-core/.venv/bin/python
@@ -98,28 +98,28 @@ $PY demo.py diff graph.json graph.resolved.json                           # 8. (
 ```
 $ python demo.py extract
 loading models and running discovery_deep + fan_out_deep on 8 passages (in parallel) ...
-    25.0s  discovery_deep  gary-sinyor                      6 entities    4 relationships
-    25.2s  fan_out_deep    gary-sinyor                     11 entities   10 relationships
+    25.2s  discovery_deep  gary-sinyor                      6 entities    4 relationships
+    26.0s  fan_out_deep    gary-sinyor                     11 entities   10 relationships
     ...
-    37.4s  fan_out_deep    the-adventurer-magazine          0 entities    0 relationships
+    38.7s  fan_out_deep    the-adventurer-magazine          0 entities    0 relationships
 graph   graph.json
-sha256  3ed6e023f457fa20b06fc2e21f6fda90c2ca8b42cc9cfbd3988b7bc87408656b
+sha256  05dc456078818e3ca55ba5017c59258d5b812bbe38514c22aea604ac76b4b7a7
 passages                      8
 passages_with_title_subject   8
-entities                      54
-distinct_entities             51
-relationships                 53
-distinct_predicates           13
+entities                      56
+distinct_entities             53
+relationships                 55
+distinct_predicates           14
 edges_with_source_span        1.0
-wall_s                        37.7
+wall_s                        39.2
 
 $ python demo.py compare graph.saved.json graph.json
-graph.saved.json         sha256 3ed6e023f457fa20b06fc2e21f6fda90c2ca8b42cc9cfbd3988b7bc87408656b
-graph.json               sha256 3ed6e023f457fa20b06fc2e21f6fda90c2ca8b42cc9cfbd3988b7bc87408656b
+graph.saved.json         sha256 05dc456078818e3ca55ba5017c59258d5b812bbe38514c22aea604ac76b4b7a7
+graph.json               sha256 05dc456078818e3ca55ba5017c59258d5b812bbe38514c22aea604ac76b4b7a7
 IDENTICAL: same passages, entities and edges
 ```
 
-Further runs gave the same hash as the one recorded in `graph.saved.json` (`content_sha256`, `3ed6e023…656b`), with the
+Further runs gave the same hash as the one recorded in `graph.saved.json` (`content_sha256`, `05dc4560…b7a7`), with the
 default bundle and no other option.
 
 ```
@@ -127,23 +127,23 @@ $ python demo.py score
 score: in-sample (training data); passages and gold facts are from the 2WikiMultihopQA training split
 gold: gold-exhaustive.json, written by an AI reader with the edges in view; 23 verdicts checked by a person
 gold_facts      49
-edges           53
-edges_true      33
-edges_false     17
+edges           55
+edges_true      34
+edges_false     18
 edges_ambiguous 2
 edges_unjudged  1
-gold_recovered  31
-precision       0.66   in-sample (training data)
-recall          0.633   in-sample (training data)
-f1              0.646   in-sample (training data)
+gold_recovered  32
+precision       0.654   in-sample (training data)
+recall          0.653   in-sample (training data)
+f1              0.653   in-sample (training data)
 
-note: 1 of this graph's 53 edges carry no verdict in gold-exhaustive.json (it judged the earlier graph's edges), so the rows above undercount; scored by triple against its 49 gold facts instead:
+note: 1 of this graph's 55 edges carry no verdict in gold-exhaustive.json (it judged the earlier graph's edges), so the rows above undercount; scored by triple against its 49 gold facts instead:
 triple_gold_facts     49
-triple_edges_scored   53
-triple_matched        27
+triple_edges_scored   55
+triple_matched        28
 triple_precision      0.509   in-sample (training data)
-triple_recall         0.551   in-sample (training data)
-triple_f1             0.529   in-sample (training data)
+triple_recall         0.571   in-sample (training data)
+triple_f1             0.538   in-sample (training data)
 note: by triple, a true edge the 49 facts do not list counts against precision (a lower bound)
 
 $ python demo.py show-edge 8e19dba7cb
@@ -156,25 +156,32 @@ triple    stiff upper lips --directed_by--> gary sinyor   (raw, as extracted)
 
 | | this branch | earlier version (kgspin-core `v0.3.3`, kgspin-blueprint `v0.2.2`) |
 |---|---|---|
-| graph hash | `3ed6e023…656b` | `c50e25e2…ea9e` |
-| entities / edges | 54 / 53 | 54 / 54 |
-| edge verdicts: true / false / ambiguous / not judged | 33 / 17 / 2 / 1 | 35 / 17 / 2 / 0 |
-| precision, recall, F1 by verdict (in-sample) | 0.66, 0.633, 0.646 | 0.673, 0.653, 0.663 |
-| gold facts matched by triple, of 49 | 27 | 30 |
+| graph hash | `05dc4560…b7a7` | `c50e25e2…ea9e` |
+| entities / edges | 56 / 55 | 54 / 54 |
+| edge verdicts: true / false / ambiguous / not judged | 34 / 18 / 2 / 1 | 35 / 17 / 2 / 0 |
+| precision, recall, F1 by verdict (in-sample) | 0.654, 0.653, 0.653 | 0.673, 0.653, 0.663 |
+| gold facts matched by triple, of 49 | 28 | 30 |
 
-- **50 edges are in both graphs; 3 are new and 4 are gone.** Of the four, the verdicts call three true and one false.
+- **51 edges are in both graphs; 4 are new and 3 are gone.** Of the three gone, the verdicts call two true and one false.
 - **Dr. Sextus Barbour has one name instead of two.** The earlier graph held him as "sextus barbour" and as "dr sextus
-  barbour". This branch's holds only "dr sextus barbour": the bundle keeps a title in a name. That accounts for three of
-  the four edges gone and two of the three new ones:
+  barbour". This branch's holds only "dr sextus barbour": the bundle keeps a title in a name. That accounts for the
+  three edges gone and two of the four new ones:
   - his membership of the Barbour political family (true) and his employment by the Supreme Court (false: that was his
     father) are now under the name with the title;
   - his nationality, which the earlier graph held under both names, is now there once.
-- **The fourth edge gone** is a true one: *Philip Pendleton Barbour* `member_of` the Supreme Court of the United States. He
-  is still `employed_by` the Supreme Court in both graphs.
-- **The third new edge** is *LucasArts Entertainment Company LLC* `has_nationality` American. It has no verdict, so the rows
-  by verdict cover 52 of this branch's 53 edges.
+- **The third new edge** is a false one: *Ramesses II* `buried_in` Beit el-Wali. Its sentence says only that inscriptions
+  there commemorate his expeditions; the passage says he was buried in the Valley of the Kings.
+- **The fourth new edge** is *LucasArts Entertainment Company LLC* `has_nationality` American. It has no verdict, so the rows
+  by verdict cover 54 of this branch's 55 edges.
 - **The two edges under the new name** keep the verdicts of the same facts, from the same sentence, under the old one
   (`gold-exhaustive-NOTE.md`). The rows by triple compare names as written, so there they count as not matched.
+- **The newer engine adds one true edge and one false edge.** This page was first written for an earlier commit of this
+  branch's engine, `0146ee22`, whose graph had 53 edges. The commit pinned above keeps all 53 and adds two:
+  - a true one: *Philip Pendleton Barbour* `member_of` the Supreme Court of the United States, which the earlier version
+    also found;
+  - a false one: *Ramesses II* `buried_in` Beit el-Wali, described above.
+
+  With them, precision went from 0.66 to 0.654, recall from 0.633 to 0.653 and F1 from 0.646 to 0.653.
 - Eight passages show how the demo works; they do not measure one version against the other.
 
 ## Running the earlier version
@@ -261,7 +268,7 @@ PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.compiler.compile --instance $EDIT --out
 - **What it means:** "He" no longer stands for the passage's subject.
 - **Graph:** `graph.edited.json` was extracted beforehand with the bundle compiled from that copy, so step 4 of the
   default run above needs no second extraction.
-- **The result:** five edges disappear, each read from a sentence that calls its subject "He":
+- **The result:** six edges disappear, each read from a sentence that calls its subject "He":
 
   ```
   $ python demo.py compare graph.json graph.edited.json
@@ -271,10 +278,10 @@ PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.compiler.compile --instance $EDIT --out
   - [a6b03e0b61] new kingdom --founded_by--> ramesses ii   (ramesses-ii.txt)
         He is often regarded as the greatest, most celebrated, and most powerful pharaoh of the New Kingdom.
   ...
-  0 added, 5 removed, 48 unchanged
+  0 added, 6 removed, 49 unchanged
   ```
 
-- **The cue cuts both ways:** the gold judges two of the five true and three false.
+- **The cue cuts both ways:** the verdicts call two of the six true and four false.
 - **One fact survives the edit:** *Philip Pendleton Barbour* `member_of` Congress is then read from "Barbour returned to
   Congress in 1827…" instead of from the "He served…" sentence: the flows resolve the surname to the subject.
 
@@ -322,8 +329,9 @@ $PY demo.py compare graph.json /tmp/edit-graph.json
   - **Who wrote it:** an AI reader, under the written rules in `gold-exhaustive-NOTE.md`, with the extracted edges in
     view. A person then checked 23 of the 54 edges and 3 of the 17 gold facts the demo did not find. The person
     agreed with 21 of the 23 edge verdicts and changed 2 from ambiguous to true. The rest were not checked by a
-    person. These counts are of the earlier version's 54 edges; this branch's graph shares 50 of them,
-    and 2 more keep the verdict of the same fact under another name.
+    person. These counts are of the earlier version's 54 edges; this branch's graph shares 51 of them,
+    and 2 more edges keep the verdict of the same fact under another name. An AI reader judged one new edge by the same
+    rules (false, not checked by a person), and one has no verdict.
   - **Precision** = true edges / (true + false) edges; ambiguous edges are left out.
   - **Recall** = gold facts recovered by a true edge / gold facts.
   - An edge of a different graph with no verdict is counted as `edges_unjudged`.

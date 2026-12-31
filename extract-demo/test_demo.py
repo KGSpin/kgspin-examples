@@ -103,24 +103,24 @@ PINNED_SCORE = """\
 score: in-sample (training data); passages and gold facts are from the 2WikiMultihopQA training split
 gold: gold-exhaustive.json, written by an AI reader with the edges in view; 23 verdicts checked by a person
 gold_facts      49
-edges           53
-edges_true      33
-edges_false     17
+edges           55
+edges_true      34
+edges_false     18
 edges_ambiguous 2
 edges_unjudged  1
-gold_recovered  31
-precision       0.66   in-sample (training data)
-recall          0.633   in-sample (training data)
-f1              0.646   in-sample (training data)
+gold_recovered  32
+precision       0.654   in-sample (training data)
+recall          0.653   in-sample (training data)
+f1              0.653   in-sample (training data)
 
-note: 1 of this graph's 53 edges carry no verdict in gold-exhaustive.json (it judged the earlier graph's edges), so \
+note: 1 of this graph's 55 edges carry no verdict in gold-exhaustive.json (it judged the earlier graph's edges), so \
 the rows above undercount; scored by triple against its 49 gold facts instead:
 triple_gold_facts     49
-triple_edges_scored   53
-triple_matched        27
+triple_edges_scored   55
+triple_matched        28
 triple_precision      0.509   in-sample (training data)
-triple_recall         0.551   in-sample (training data)
-triple_f1             0.529   in-sample (training data)
+triple_recall         0.571   in-sample (training data)
+triple_f1             0.538   in-sample (training data)
 note: by triple, a true edge the 49 facts do not list counts against precision (a lower bound)
 """
 
@@ -137,7 +137,7 @@ def test_default_score_output_is_pinned():
                        capture_output=True, text=True, check=False)
     assert r.returncode == 0, r.stderr
     assert r.stdout == PINNED_SCORE
-    assert json.loads((HERE / "graph.saved.json").read_text(encoding="utf-8"))["content_sha256"].startswith("3ed6e023")
+    assert json.loads((HERE / "graph.saved.json").read_text(encoding="utf-8"))["content_sha256"].startswith("05dc4560")
 
 
 def _edge(i, s, p, o, passage="item1.txt", sentence="x"):
@@ -346,5 +346,5 @@ def test_score_adds_the_triple_rows_for_a_graph_with_unjudged_edges(tmp_path, ca
     demo.main(["score", str(f)])
     out = capsys.readouterr().out
     assert out.startswith(PINNED_SCORE.split("gold_facts")[0])
-    assert "edges_unjudged  53" in out and "carry no verdict" in out
+    assert "edges_unjudged  55" in out and "carry no verdict" in out
     assert "triple_gold_facts     49" in out and "triple_precision" in out

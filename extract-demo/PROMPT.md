@@ -30,8 +30,8 @@ git clone --branch experimental https://github.com/kgspin/kgspin-core.git
 git clone --branch experimental https://github.com/kgspin/kgspin-blueprint.git
 git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
 git clone --branch experimental https://github.com/kgspin/kgspin-examples.git
-git -C kgspin-core checkout -q 0146ee22259afc6c6671b086d43475f0656572fb
-git -C kgspin-blueprint checkout -q 6def48b42eb7f0267734b59131b750913db565f9
+git -C kgspin-core checkout -q cb65197cc82c856946b43eaa4063787d3ad17e96
+git -C kgspin-blueprint checkout -q 89206675c4185a5c0f5ad3199c84cffad0ca5230
 ```
 
 **2. Install the engine, with the client for the LLM provider:**

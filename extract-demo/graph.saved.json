@@ -1,12 +1,12 @@
 {
  "format": "deterministic-extract-demo-graph/1",
- "content_sha256": "3ed6e023f457fa20b06fc2e21f6fda90c2ca8b42cc9cfbd3988b7bc87408656b",
+ "content_sha256": "05dc456078818e3ca55ba5017c59258d5b812bbe38514c22aea604ac76b4b7a7",
  "bundle_sha256": "37862bf2409335cf404ed3b9f9fd3bd5c00c5463b76c441d8967361e9bc82cb7",
  "bundle_label": "native-6.3.55",
  "engine": {
   "package": "kgspin-core",
   "version": "0.3.3",
-  "commit": "0146ee22259afc6c6671b086d43475f0656572fb"
+  "commit": "cb65197cc82c856946b43eaa4063787d3ad17e96"
  },
  "flows": [
   "discovery_deep",
@@ -445,6 +445,17 @@
   },
   {
    "passage": "philip-pendleton-barbour.txt",
+   "name": "supreme court of the united states",
+   "surface": "Supreme Court of the United States",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
    "name": "united states district court for the eastern district of virginia",
    "surface": "United States District Court for the Eastern District of Virginia",
    "types": [
@@ -462,7 +473,19 @@
     "ORG"
    ],
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "ramesses-ii.txt",
+   "name": "beit el wali",
+   "surface": "Beit el-Wali",
+   "types": [
+    "NAMED_SITE"
+   ],
+   "flows": [
+    "fan_out_deep"
    ]
   },
   {
@@ -585,7 +608,8 @@
     "INDIVIDUAL_PERSON"
    ],
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ]
   },
   {
@@ -596,7 +620,8 @@
     "ORG"
    ],
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ]
   },
   {
@@ -2064,6 +2089,50 @@
    "ledger_event_id": "667d81b3c44c05c0"
   },
   {
+   "id": "9e40cf98c5",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "member_of",
+   "object": "supreme court of the united states",
+   "sentence": "Philip Pendleton Barbour (May 25, 1783 – February 25, 1841) was the tenth Speaker of the United States House of Representatives and an Associate Justice of the Supreme Court of the United States.",
+   "span": {
+    "char_start": 0,
+    "char_end": 195,
+    "surface_start": 0,
+    "surface_end": 194
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.6086,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.6086
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.3652,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.6086,
+      "weight": 0.6,
+      "mass": 0.3652
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "0eb5ec885fd865ab",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "0eb5ec885fd865ab"
+  },
+  {
    "id": "cf2134da8d",
    "passage": "philip-pendleton-barbour.txt",
    "subject": "philip pendleton barbour",
@@ -2077,7 +2146,8 @@
     "surface_end": 127
    },
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ],
    "confidence": 0.8849,
    "evidence": {
@@ -2238,6 +2308,50 @@
     "formation_step": "enrich_relation_model"
    },
    "ledger_event_id": "9c972f8fd4c92427"
+  },
+  {
+   "id": "815bccd40b",
+   "passage": "ramesses-ii.txt",
+   "subject": "ramesses ii",
+   "predicate": "buried_in",
+   "object": "beit el wali",
+   "sentence": "He also led expeditions to the south, into Nubia, commemorated in inscriptions at Beit el-Wali and Gerf Hussein.",
+   "span": {
+    "char_start": 648,
+    "char_end": 760,
+    "surface_start": 82,
+    "surface_end": 94
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.9169,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.9169
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.5501,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.9169,
+      "weight": 0.6,
+      "mass": 0.5501
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "732baa8425e0137e",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "732baa8425e0137e"
   },
   {
    "id": "774a35d56b",
@@ -2517,7 +2631,8 @@
     "surface_end": 162
    },
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ],
    "confidence": 0.7705,
    "evidence": {
@@ -2650,7 +2765,8 @@
     "surface_end": 162
    },
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ],
    "confidence": 0.7869,
    "evidence": {

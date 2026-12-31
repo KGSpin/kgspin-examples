@@ -51,13 +51,13 @@ diff -u $BP/examples/twowiki.yaml /tmp/edit-label.yaml
 
 ```bash
 (cd $BP && $PY -m scripts.compiler.compile --instance /tmp/edit-label.yaml --output /tmp/edit-label.json)
-$PY demo.py extract --out graph.json                                    # the default; hash 3ed6e023...
+$PY demo.py extract --out graph.json                                    # the default; hash 05dc4560...
 $PY demo.py extract --bundle /tmp/edit-label.json --out graph.label.json
 $PY demo.py diff graph.json graph.label.json
 $PY demo.py score graph.label.json
 ```
 
-**Our run.** The extract printed `sha256 05afb94c...` and 48 relationships; the default has 53. The diff:
+**Our run.** The extract printed `sha256 5eaf95ad...` and 50 relationships; the default has 55. The diff:
 
 ```text
 - [3f36c002f8] gary sinyor --member_of--> london critics circle   (gary-sinyor.txt)
@@ -65,7 +65,7 @@ $PY demo.py score graph.label.json
 - [74a44a956e] congress --founded_by--> andrew jackson   (philip-pendleton-barbour.txt)
 - [ba37d23c8f] congress --founded_by--> philip pendleton barbour   (philip-pendleton-barbour.txt)
 - [58c9c6c7bd] ramesses ii --member_of--> new kingdom   (ramesses-ii.txt)
-0 added, 5 removed, 48 unchanged
+0 added, 5 removed, 50 unchanged
 ```
 
 (`diff` also prints each edge's sentence; they are left out here.)
@@ -77,11 +77,11 @@ $PY demo.py score graph.label.json
 - **Four of the five are wrong, by the gold's verdicts:** the London Critics' Circle membership (an award, not a
   membership), the two "Congress founded by" edges, and "Ramesses II member of New Kingdom" (a period).
 - **One is right:** "Leon the Pig Farmer produced by Gary Sinyor" (gold fact g05).
-- **`score`:** precision 0.66 → 0.711, recall 0.633 → 0.612 (gold facts recovered 31 → 30). Both are in-sample,
+- **`score`:** precision 0.654 → 0.702, recall 0.653 → 0.633 (gold facts recovered 32 → 31). Both are in-sample,
   and leave out the one edge `gold-exhaustive.json` has no verdict on.
 
 **Every line of the diff is the edit's doing.** The deterministic pipelines give the same graph on every run: the
-default extract printed the same hash, `3ed6e023...`, each time we ran it on this branch. An agentic run
+default extract printed the same hash, `05dc4560...`, each time we ran it on this branch. An agentic run
 does not (section 2).
 
 **Two edits that do nothing here, and one the compiler refuses:**

@@ -2,14 +2,18 @@
 
 **Which graph it judges.** The verdicts below are for the earlier version's graph (54 edges, hash `c50e25e2…`, kgspin-core
 `v0.3.3`). `graph.saved.json` and `graph.edited.json` on this branch are the experimental engine's. The gold facts and
-the verdicts already given are unchanged. Of the new graph's 53 edges:
-- **50 carry a verdict by edge id.**
+the verdicts already given are unchanged. Of the new graph's 55 edges:
+- **51 carry a verdict by edge id.**
 - **2 keep the verdict of the same fact under another name.** The experimental graph names the passage's subject "dr sextus
   barbour", where the earlier one had "sextus barbour". The predicate, the object and the sentence are the same, and by the
   rules below an alias counts as the same entity. `7b539dbede` (`member_of` the Barbour political family, true, g49) takes
   the verdict of `96c0a1c438`; `d8334901c5` (`employed_by` the Supreme Court, false) takes that of `cc5de4e14a`. Both are
-  listed last in `edges`, marked `experimental graph only`, with the edge they come from in `verdict_from`. The `counts` in
-  the file, and those below, are still of the earlier graph.
+  listed near the end of `edges`, marked `experimental graph only`, with the edge they come from in `verdict_from`. The
+  `counts` in the file, and those below, are still of the earlier graph.
+- **1 is new and was judged by an AI reader,** by the rules below; no person has checked it. `815bccd40b`, *Ramesses II*
+  `buried_in` Beit el-Wali, is false with the reason "unstated": its sentence says only that inscriptions there commemorate
+  his expeditions, and the passage says he was buried in the Valley of the Kings (g32). It is listed last in `edges`, marked
+  `experimental graph only`.
 - **1 has no verdict:** `lucasarts entertainment company llc has_nationality american` (`80ce06e195`). The gold holds the fact
   (g16), but no edge stating it was ever judged. `score` says so and adds its rows by triple.
 

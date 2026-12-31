@@ -1,12 +1,12 @@
 {
  "format": "deterministic-extract-demo-graph/1",
- "content_sha256": "6a9ab34c8dfcb0c563b43dbedbe140803c95cd861e19e6e89e191f0041e3b907",
+ "content_sha256": "df443a0ebafa3b406108210cb92fad77a34a1a9d6ebbafd87c41283ba1b86494",
  "bundle_sha256": "f2cc5af15d13bb23da5f584399fb54789b5e2a4af5385d5cacf2c2b9846d0e55",
  "bundle_label": "native-6.3.55",
  "engine": {
   "package": "kgspin-core",
   "version": "0.3.3",
-  "commit": "0146ee22259afc6c6671b086d43475f0656572fb"
+  "commit": "cb65197cc82c856946b43eaa4063787d3ad17e96"
  },
  "flows": [
   "discovery_deep",
@@ -423,6 +423,17 @@
   },
   {
    "passage": "philip-pendleton-barbour.txt",
+   "name": "supreme court of the united states",
+   "surface": "Supreme Court of the United States",
+   "types": [
+    "ORG"
+   ],
+   "flows": [
+    "fan_out_deep"
+   ]
+  },
+  {
+   "passage": "philip-pendleton-barbour.txt",
    "name": "united states district court for the eastern district of virginia",
    "surface": "United States District Court for the Eastern District of Virginia",
    "types": [
@@ -440,7 +451,8 @@
     "ORG"
    ],
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ]
   },
   {
@@ -552,7 +564,8 @@
     "INDIVIDUAL_PERSON"
    ],
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ]
   },
   {
@@ -563,7 +576,8 @@
     "ORG"
    ],
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ]
   },
   {
@@ -1899,6 +1913,50 @@
    "ledger_event_id": "667d81b3c44c05c0"
   },
   {
+   "id": "9e40cf98c5",
+   "passage": "philip-pendleton-barbour.txt",
+   "subject": "philip pendleton barbour",
+   "predicate": "member_of",
+   "object": "supreme court of the united states",
+   "sentence": "Philip Pendleton Barbour (May 25, 1783 – February 25, 1841) was the tenth Speaker of the United States House of Representatives and an Associate Justice of the Supreme Court of the United States.",
+   "span": {
+    "char_start": 0,
+    "char_end": 195,
+    "surface_start": 0,
+    "surface_end": 194
+   },
+   "flows": [
+    "fan_out_deep"
+   ],
+   "confidence": 0.6086,
+   "evidence": {
+    "producers": {
+     "model_proposal": 0.6086
+    },
+    "source": "model_proposal",
+    "admission": {
+     "mass": 0.3652,
+     "floor": 0.3,
+     "admitted": true
+    },
+    "contributors": [
+     {
+      "producer": "model_proposal",
+      "confidence": 0.6086,
+      "weight": 0.6,
+      "mass": 0.3652
+     }
+    ]
+   },
+   "rule": {
+    "event_id": "0eb5ec885fd865ab",
+    "mechanism": "edge_admission",
+    "step": "admit",
+    "formation_step": "enrich_relation_model"
+   },
+   "ledger_event_id": "0eb5ec885fd865ab"
+  },
+  {
    "id": "cf2134da8d",
    "passage": "philip-pendleton-barbour.txt",
    "subject": "philip pendleton barbour",
@@ -1912,7 +1970,8 @@
     "surface_end": 127
    },
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ],
    "confidence": 0.8849,
    "evidence": {
@@ -2264,7 +2323,8 @@
     "surface_end": 162
    },
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ],
    "confidence": 0.7705,
    "evidence": {
@@ -2397,7 +2457,8 @@
     "surface_end": 162
    },
    "flows": [
-    "discovery_deep"
+    "discovery_deep",
+    "fan_out_deep"
    ],
    "confidence": 0.7869,
    "evidence": {
