@@ -48,8 +48,8 @@ git clone --branch experimental https://github.com/kgspin/kgspin-core.git
 git clone --branch experimental https://github.com/kgspin/kgspin-blueprint.git
 git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
 git clone --branch experimental https://github.com/kgspin/kgspin-examples.git
-git -C kgspin-core checkout -q 3a84627f84225bbeeebdbf820a78c849991c1fd9
-git -C kgspin-blueprint checkout -q a09a749b0bfe856d18b126e516e949ac157ad1b3
+git -C kgspin-core checkout -q 1638d366e8c3b02afd464516559ae6586bdeb4f2
+git -C kgspin-blueprint checkout -q 9d71230d45d9edaf3ea0e9b9e619233929a4e066
 cd kgspin-core && uv sync && cd ..
 cd kgspin-examples/extract-demo
 PY=$PWD/../../kgspin-core/.venv/bin/python
