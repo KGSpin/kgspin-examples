@@ -48,8 +48,8 @@ git clone --branch experimental https://github.com/kgspin/kgspin-core.git
 git clone --branch experimental https://github.com/kgspin/kgspin-blueprint.git
 git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
 git clone --branch experimental https://github.com/kgspin/kgspin-examples.git
-git -C kgspin-core checkout -q cb65197cc82c856946b43eaa4063787d3ad17e96
-git -C kgspin-blueprint checkout -q 89206675c4185a5c0f5ad3199c84cffad0ca5230
+git -C kgspin-core checkout -q 3a84627f84225bbeeebdbf820a78c849991c1fd9
+git -C kgspin-blueprint checkout -q a09a749b0bfe856d18b126e516e949ac157ad1b3
 cd kgspin-core && uv sync && cd ..
 cd kgspin-examples/extract-demo
 PY=$PWD/../../kgspin-core/.venv/bin/python
@@ -98,10 +98,10 @@ $PY demo.py diff graph.json graph.resolved.json                           # 8. (
 ```
 $ python demo.py extract
 loading models and running discovery_deep + fan_out_deep on 8 passages (in parallel) ...
-    25.2s  discovery_deep  gary-sinyor                      6 entities    4 relationships
-    26.0s  fan_out_deep    gary-sinyor                     11 entities   10 relationships
+    20.4s  discovery_deep  gary-sinyor                      6 entities    4 relationships
+    20.7s  fan_out_deep    gary-sinyor                     11 entities   10 relationships
     ...
-    38.7s  fan_out_deep    the-adventurer-magazine          0 entities    0 relationships
+    32.6s  fan_out_deep    the-adventurer-magazine          0 entities    0 relationships
 graph   graph.json
 sha256  05dc456078818e3ca55ba5017c59258d5b812bbe38514c22aea604ac76b4b7a7
 passages                      8
@@ -111,7 +111,7 @@ distinct_entities             53
 relationships                 55
 distinct_predicates           14
 edges_with_source_span        1.0
-wall_s                        39.2
+wall_s                        32.8
 
 $ python demo.py compare graph.saved.json graph.json
 graph.saved.json         sha256 05dc456078818e3ca55ba5017c59258d5b812bbe38514c22aea604ac76b4b7a7
@@ -209,7 +209,7 @@ each engine refuses the other's compiled bundles.
 - **The header:**
   - the graph hash (`content_sha256`);
   - the bundle's sha256 and the engine's label for it;
-    - Recompiling the YAML with this branch's kgspin-core gives the shipped bundle (`37862bf2…`) byte for byte. The bundle
+    - Recompiling the YAML with this branch's kgspin-core gives the shipped bundle (`a2ce28ca…`) byte for byte. The bundle
       records the engine it was compiled with in `compile_provenance.engine`: its version, and its commit only when
       that kgspin-core was installed from a git URL; compiled with another kgspin-core, its sha256 differs.
     - The graph's content hash is unaffected (`compare` still says IDENTICAL); to compare two bundles, compare their
@@ -290,14 +290,14 @@ PYTHONDONTWRITEBYTECODE=1 $PY -m scripts.compiler.compile --instance $EDIT --out
 a second, names the key, exits 2 and writes nothing:
 
 ```
-REFUSING to compile edit.yaml: compile.check: 1 error(s) against schema 6.3.55, the errors `lint` reports:
-  ERROR  edit.yaml/relationships/spouse_of/symmetric: key.undeclared: `relationships.spouse_of.symmetric` is not declared in schema 6.3.55
+REFUSING to compile edit.yaml: compile.check: 1 error(s) against schema 6.3.57, the errors `lint` reports:
+  ERROR  edit.yaml/relationships/spouse_of/symmetric: key.undeclared: `relationships.spouse_of.symmetric` is not declared in schema 6.3.57
   no output written to /tmp/edit.json
 ```
 
 A misspelt key (`defintion` for `definition`) is refused the same way, by both commands:
 - the linter (`scripts.compiler.conformance`) exits 1 with
-  ``ERROR  edit.yaml/relationships/spouse_of/defintion: key.undeclared: `relationships.spouse_of.defintion` is not declared in schema 6.3.55``;
+  ``ERROR  edit.yaml/relationships/spouse_of/defintion: key.undeclared: `relationships.spouse_of.defintion` is not declared in schema 6.3.57``;
 - the compiler exits 2 with the same `key.undeclared` line and writes nothing.
 
 Both commands run the same check first and list every problem it finds in the file at once; the compiler refuses
@@ -490,7 +490,7 @@ extraction run can resolve its entities to canonical records in the same pass, w
 ## How it works
 
 `demo.py` runs kgspin-core's own extractor on the passages in `passages/` and writes one graph:
-- **Bundle:** the compiled 2Wiki bundle `examples/twowiki.compiled.json` in kgspin-blueprint, at schema 6.3.55, with 12 self-reference words (*he*, *she*,
+- **Bundle:** the compiled 2Wiki bundle `examples/twowiki.compiled.json` in kgspin-blueprint, at schema 6.3.57, with 12 self-reference words (*he*, *she*,
   *his*, *her*, *him*, *the film*, *the album*, *the song*, *the band*, *the series*, *the novel*, *the company*). These
   let a pronoun or "the film" stand for the passage's subject.
 - **Subject:** each passage's title is passed to the engine as the passage's subject, minus a trailing parenthetical,

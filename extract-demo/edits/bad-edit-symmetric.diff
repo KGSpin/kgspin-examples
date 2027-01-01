@@ -1,6 +1,6 @@
 --- twowiki.yaml
 +++ twowiki.yaml
-@@ -1455,6 +1455,7 @@
+@@ -1470,6 +1470,7 @@
      cue_fold: []
      contradictors: []
    spouse_of:

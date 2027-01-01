@@ -3,7 +3,7 @@
 Runnable examples for [kgspin-core](https://github.com/kgspin/kgspin-core), the KGSpin extraction engine, and [kgspin-blueprint](https://github.com/kgspin/kgspin-blueprint), its schemas, flows and example bundles.
 
 **This is the `experimental` branch.** It runs on the `experimental` branches of kgspin-core and kgspin-blueprint (bundle
-schema 6.3.55, compiled bundle format 5). The earlier version, the one in the demo video, runs on kgspin-core `v0.3.3`
+schema 6.3.57, compiled bundle format 5). The earlier version, the one in the demo video, runs on kgspin-core `v0.3.3`
 and kgspin-blueprint `v0.2.2`: see
 [Running the earlier version](extract-demo/README.md#running-the-earlier-version).
 

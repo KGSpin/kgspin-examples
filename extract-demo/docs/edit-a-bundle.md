@@ -36,7 +36,7 @@ diff -u $BP/examples/twowiki.yaml /tmp/edit-label.yaml
 ```
 
 ```diff
-@@ -1753,7 +1753,7 @@
+@@ -1768,7 +1768,7 @@
      confidence_floor:
        mass: 0.2
      anchors: []
@@ -112,7 +112,7 @@ diff -u $BP/examples/twowiki.yaml /tmp/edit-examples.yaml
 ```
 
 ```diff
-@@ -1438,6 +1438,14 @@
+@@ -1453,6 +1453,14 @@
          lineage: bootstrap
      confidence_floor:
        mass: 0.05
@@ -127,7 +127,7 @@ diff -u $BP/examples/twowiki.yaml /tmp/edit-examples.yaml
      anchors: []
      model_label: child of
      formation: {structural_token_endpoint: true, enumeration: disabled, subject_gate: disabled,
-@@ -1752,6 +1760,13 @@
+@@ -1767,6 +1775,13 @@
          lineage: bootstrap
      confidence_floor:
        mass: 0.2

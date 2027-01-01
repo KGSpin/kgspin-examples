@@ -201,7 +201,7 @@ diff -u $BP/examples/financial.yaml /tmp/workday-edit.yaml
 ```
 
 ```diff
-@@ -825,7 +825,5 @@
+@@ -830,7 +830,5 @@
          weight: 1.0
        - token: offers
          weight: 1.0

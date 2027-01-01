@@ -34,7 +34,7 @@ import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-BUNDLE = "examples/twowiki.compiled.json"                   # in kgspin-blueprint: schema 6.3.55, 12 self-reference words
+BUNDLE = "examples/twowiki.compiled.json"                   # in kgspin-blueprint: schema 6.3.57, 12 self-reference words
 GENRE = "references/genres/news_article.GENRE.yaml"         # in kgspin-blueprint
 #: the two deep flows, merged in this order (the first flow's copy of a duplicate is kept)
 FLOWS = ("discovery_deep", "fan_out_deep")

@@ -1,6 +1,6 @@
 --- twowiki.yaml
 +++ twowiki.yaml
-@@ -2131,7 +2131,6 @@
+@@ -2146,7 +2146,6 @@
    declared_name_min_chars: 2
    self_reference:
    - tokens:

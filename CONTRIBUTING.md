@@ -48,8 +48,8 @@ git clone --branch experimental https://github.com/kgspin/kgspin-core.git
 git clone --branch experimental https://github.com/kgspin/kgspin-blueprint.git
 git clone --branch v0.1.1 https://github.com/kgspin/kgspin-loom.git
 git clone --branch experimental https://github.com/kgspin/kgspin-examples.git
-git -C kgspin-core checkout -q cb65197cc82c856946b43eaa4063787d3ad17e96
-git -C kgspin-blueprint checkout -q 89206675c4185a5c0f5ad3199c84cffad0ca5230
+git -C kgspin-core checkout -q 3a84627f84225bbeeebdbf820a78c849991c1fd9
+git -C kgspin-blueprint checkout -q a09a749b0bfe856d18b126e516e949ac157ad1b3
 cd kgspin-core && uv sync --extra dev && cd ..   # --extra dev adds pytest to kgspin-core's environment
 ```
 
