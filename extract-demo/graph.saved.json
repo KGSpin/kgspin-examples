@@ -6,7 +6,7 @@
  "engine": {
   "package": "kgspin-core",
   "version": "0.3.3",
-  "commit": "1638d366e8c3b02afd464516559ae6586bdeb4f2"
+  "commit": "d5a38c16dde219aa1a5c0e0e50842f3f8621fd42"
  },
  "flows": [
   "discovery_deep",
